@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T06:47:15.423Z",
+  "generatedAt": "2026-11-29T20:14:43.265Z",
   "count": 290,
   "sources": [
     "Decrypt",
@@ -18,6 +18,36 @@
     "Chips and Cheese"
   ],
   "items": [
+    {
+      "id": "https://blog.bytebytego.com/p/last-call-cyber-monday-sale-on-bytebytego",
+      "title": "Last Call: Cyber Monday Sale on ByteByteGo Live Courses Ends Soon",
+      "link": "https://blog.bytebytego.com/p/last-call-cyber-monday-sale-on-bytebytego",
+      "source": "ByteByteGo",
+      "weight": 0,
+      "date": "2026-11-29T17:26:33.000Z",
+      "summary": "Our biggest sale of the year is live!",
+      "importance": "medium"
+    },
+    {
+      "id": "https://decrypt.co/?p=384229",
+      "title": "Bitcoin ETFs Shatter Monthly Outflow Record With $5.5 Billion Exit in November",
+      "link": "https://decrypt.co/384229/bitcoin-etfs-worst-month-ever-outflows-top-5-billion",
+      "source": "Decrypt",
+      "weight": 2,
+      "date": "2026-11-29T17:01:02.000Z",
+      "summary": "U.S. spot Bitcoin ETFs have shed about $5.5 billion in November, surpassing June’s record of $4.51 billion, after an eighth straight day of outflows on Friday.",
+      "importance": "important"
+    },
+    {
+      "id": "https://decrypt.co/?p=384225",
+      "title": "What Is Qwen? A Guide to Alibaba’s AI Model Family",
+      "link": "https://decrypt.co/resources/what-is-qwen-guide-alibaba-ai-model-family",
+      "source": "Decrypt",
+      "weight": 2,
+      "date": "2026-11-29T16:01:02.000Z",
+      "summary": "Alibaba’s Qwen family powers everything from pocket-sized chatbots to trillion-parameter AI agents. Here’s how it overtook Meta’s Llama, how its models work, and which ones you should use right now.",
+      "importance": "important"
+    },
     {
       "id": "https://decrypt.co/?p=384204",
       "title": "AI Usage Is Soaring But Spending Has Stalled. Here's What It Means",
@@ -417,26 +447,6 @@
       "date": "2026-11-25T21:42:28.000Z",
       "summary": "Apologies for the visual to those who know what a colonoscopy actually is, but after about a week of exploring the new version, it’s the best description for the testing I’ve done. Hopefully reading this won’t be as unpleasant as the actual experience. For perspective, VMAF, the quality metric, has become integral to how we … The post VMAF 1.0 – The Colonoscopy first appeared on Streaming Learning",
       "importance": "medium"
-    },
-    {
-      "id": "https://decrypt.co/?p=384002",
-      "title": "The 1Password Breach Didn’t Touch Your Vault. The Phishing Emails Might",
-      "link": "https://decrypt.co/384002/1password-breach-vaults-phishing-emails",
-      "source": "Decrypt",
-      "weight": 2,
-      "date": "2026-11-25T21:16:02.000Z",
-      "summary": "An attacker compromised an employee’s GitHub account to reach 1Password’s backend and copy customer names and emails, but the company says vault contents, encryption keys and your Secret Key were never exposed.",
-      "importance": "important"
-    },
-    {
-      "id": "https://decrypt.co/?p=383999",
-      "title": "Another Bitcoin Mining Firm Flags 'Hashrate Hijacking' Attacks That Reroute Rewards",
-      "link": "https://decrypt.co/383999/another-bitcoin-mining-firm-hashrate-hijacking-attacks",
-      "source": "Decrypt",
-      "weight": 2,
-      "date": "2026-11-25T20:36:03.000Z",
-      "summary": "Braiins says an attacker exploited the unencrypted Stratum V1 protocol and internet route hijacking to impersonate mining pools, striking over 1,000 sites in a single second.",
-      "importance": "important"
     },
     {
       "id": "https://simonwillison.net/2026/Nov/25/datasette-charts/",
@@ -1186,16 +1196,6 @@
       "weight": 1,
       "date": "2026-11-03T16:58:22.000Z",
       "summary": "We invited readers to write about how building software changed, in an essay challenge. Many of you took part, and today we’re sharing the winning piece from a strong set of entries",
-      "importance": "medium"
-    },
-    {
-      "id": "https://blog.bytebytego.com/p/how-netflix-uses-ai-agents-for-performance",
-      "title": "How Netflix Uses AI Agents for Performance Engineering",
-      "link": "https://blog.bytebytego.com/p/how-netflix-uses-ai-agents-for-performance",
-      "source": "ByteByteGo",
-      "weight": 0,
-      "date": "2026-11-03T16:31:10.000Z",
-      "summary": "The Netflix engineering team has developed an autonomous performance agent system. In this article, we’ll be learning more about it.",
       "importance": "medium"
     },
     {
