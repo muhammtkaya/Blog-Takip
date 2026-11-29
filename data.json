@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T23:30:24.159Z",
+  "generatedAt": "2026-11-29T06:47:15.423Z",
   "count": 290,
   "sources": [
     "Decrypt",
@@ -56,6 +56,16 @@
       "weight": 2,
       "date": "2026-11-28T14:01:02.000Z",
       "summary": "A Russian neurotechnology company is taking commercial orders for brain-implanted pigeons that it says can follow remote commands and fly for more than 10 hours.",
+      "importance": "important"
+    },
+    {
+      "id": "https://simonwillison.net/2026/Nov/28/datasette-charts-pie/",
+      "title": "datasette-charts-pie 0.1a0",
+      "link": "https://simonwillison.net/2026/Nov/28/datasette-charts-pie/",
+      "source": "Simon Willison",
+      "weight": 1,
+      "date": "2026-11-28T06:28:23.000Z",
+      "summary": "Release: datasette-charts-pie 0.1a0 I don't like pie charts or donut charts, so I left them out of datasette-charts - but then I needed to build a plugin to exercise the ability to add new chart types... and here we are! Here are live demos (in Datasette Lite) of Pie , Donut , Sunburst , Rose . Tags: datasette-charts , datasette , visualization",
       "importance": "important"
     },
     {
@@ -837,16 +847,6 @@
       "date": "2026-11-17T20:24:27.000Z",
       "summary": "Quad9's forced withdrawal from France highlights the dangers of mandating DNS-level blocking. We explore why forcing public resolvers to act as content filters is technically flawed and threatens the open Internet.",
       "importance": "medium"
-    },
-    {
-      "id": "https://simonwillison.net/2026/Nov/17/datasette-lite/",
-      "title": "Running the full server-side Datasette Python app in the browser with service workers and Pyodide",
-      "link": "https://simonwillison.net/2026/Nov/17/datasette-lite/",
-      "source": "Simon Willison",
-      "weight": 1,
-      "date": "2026-11-17T16:48:33.000Z",
-      "summary": "Datasette Lite is my port of the Datasette Python application to run directly in the browser using WebAssembly and Pyodide . I've released a complete rewrite of Datasette Lite using service workers, and it's now almost indistinguishable from the real server-side application. You can now do all of the following, using a carefully crafted URL to lite.datasette.io : Load client-side Datasette to brow",
-      "importance": "important"
     },
     {
       "id": "https://blog.bytebytego.com/p/why-thinking-more-can-make-an-llm",
