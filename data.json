@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T07:29:48.751Z",
+  "generatedAt": "2026-12-01T01:36:33.604Z",
   "count": 290,
   "sources": [
     "Decrypt",
@@ -18,6 +18,206 @@
     "Chips and Cheese"
   ],
   "items": [
+    {
+      "id": "01M8QHTG2X8919VMG9FHJMCABJ",
+      "title": "Post-quantum cryptography is still safe",
+      "link": "https://blog.cloudflare.com/pq-is-still-safe/",
+      "source": "Cloudflare Blog",
+      "weight": 1,
+      "date": "2026-12-01T01:04:14.000Z",
+      "summary": "Anthropic published new math on the lattice problems behind post-quantum cryptography. The attacks need quantum computers that don't exist, and runtimes longer than the life of the galaxy. Your encrypted data and Internet connections are still safe. Here's what the research shows.",
+      "importance": "medium"
+    },
+    {
+      "id": "https://decrypt.co/?p=384286",
+      "title": "Bitcoin Researchers Propose Quantum-Resistant Signatures That Preserve Wallet Features",
+      "link": "https://decrypt.co/384286/bitcoin-researchers-propose-quantum-resistant-signatures",
+      "source": "Decrypt",
+      "weight": 2,
+      "date": "2026-11-30T23:26:02.000Z",
+      "summary": "A new signature scheme would allow Bitcoin users to monitor funds without exposing spending keys and receive payments more privately, at the cost of significantly larger transactions on the blockchain.",
+      "importance": "important"
+    },
+    {
+      "id": "https://decrypt.co/?p=384276",
+      "title": "This AI Chatbot Can Process Encrypted Prompts—But Don't Share Your Secrets With It Just Yet",
+      "link": "https://decrypt.co/384276/ai-chatbot-process-encrypted-prompts-dont-share-your-secrets",
+      "source": "Decrypt",
+      "weight": 2,
+      "date": "2026-11-30T22:46:03.000Z",
+      "summary": "Belfort Labs' new chatbot uses fully homomorphic encryption to process data without decrypting it, although its public research preview still lacks the privacy guarantees needed to handle sensitive personal information.",
+      "importance": "important"
+    },
+    {
+      "id": "https://decrypt.co/?p=384277",
+      "title": "Jensen Huang Survived His Affair Scandal. Nvidia’s Board May Not Be So Lucky",
+      "link": "https://decrypt.co/384277/jensen-huang-affair-scandal-nvidia-board-could-lose-seats",
+      "source": "Decrypt",
+      "weight": 2,
+      "date": "2026-11-30T22:19:34.000Z",
+      "summary": "The chipmaker is reportedly weighing changes to its board just one week after reinstating its CEO amid a scandal involving extramarital affairs and U.S. national security concerns over chip exports.",
+      "importance": "important"
+    },
+    {
+      "id": "https://decrypt.co/?p=384274",
+      "title": "Anthropic Delays Its Next AI Model’s Training, Puts Speed Limit on Self-Improving AI",
+      "link": "https://decrypt.co/384274/anthropic-delays-next-ai-models-training-puts-speed-limit-self-improving-ai",
+      "source": "Decrypt",
+      "weight": 2,
+      "date": "2026-11-30T21:26:02.000Z",
+      "summary": "The Claude developer is postponing its next major training run until January and introducing a two-week waiting period before new frontier models can help build even more capable AI systems.",
+      "importance": "important"
+    },
+    {
+      "id": "https://decrypt.co/?p=384267",
+      "title": "Bitcoin Heads for Worst Month Since June 2022 as Price Crashes 25% in November",
+      "link": "https://decrypt.co/384267/bitcoin-worst-month-since-june-2022-price-crashes",
+      "source": "Decrypt",
+      "weight": 2,
+      "date": "2026-11-30T20:26:02.000Z",
+      "summary": "Bitcoin has shed a quarter of its value in November as record withdrawals from spot ETFs and mounting pressure in derivatives markets threaten to extend the cryptocurrency's slide into December.",
+      "importance": "important"
+    },
+    {
+      "id": "https://simonwillison.net/2026/Nov/30/week-progress/",
+      "title": "Week Progress",
+      "link": "https://simonwillison.net/2026/Nov/30/week-progress/",
+      "source": "Simon Willison",
+      "weight": 1,
+      "date": "2026-11-30T19:57:27.000Z",
+      "summary": "Tool: Week Progress Another extremely specific tool: my Anthropic subscription limits reset every Wednesday at 11am, but Claude Code reports quotas in terms of percentages. I'm currently 72% of the way through my allowance and it's Monday at 2:30pm - so I built this tool to visualize my progress through the week as a percentage that I can compare with my Anthropic allowance. Tags: anthropic , tool",
+      "importance": "medium"
+    },
+    {
+      "id": "https://decrypt.co/?p=384265",
+      "title": "This AI System Automatically Finds Ways to Beat Nation-State Internet Censorship",
+      "link": "https://decrypt.co/384265/ai-system-circumvolve-beat-nation-state-internet-censorship",
+      "source": "Decrypt",
+      "weight": 2,
+      "date": "2026-11-30T19:36:02.000Z",
+      "summary": "Called CircumVolve, the system uses AI agents to probe national internet filters and “evolve” workarounds in minutes—tested against real censors in China, Iran, Pakistan and Kazakhstan.",
+      "importance": "important"
+    },
+    {
+      "id": "https://decrypt.co/?p=384262",
+      "title": "SpaceX-Tesla Merger Is Getting Closer—And With It, a $1.8 Billion Bitcoin Pile",
+      "link": "https://decrypt.co/384262/spacex-tesla-merger-getting-closer-1-8-billion-bitcoin-pile",
+      "source": "Decrypt",
+      "weight": 2,
+      "date": "2026-11-30T18:48:50.000Z",
+      "summary": "The all-stock deal, which could close by year’s end and create a roughly $3.5 trillion entity, would consolidate Tesla’s and SpaceX’s combined 30,000-plus BTC.",
+      "importance": "important"
+    },
+    {
+      "id": "https://decrypt.co/?p=384260",
+      "title": "Tom Lee’s Bitmine Adds $12.5M in Ethereum, Citing Fears Encryption May Be Cracked",
+      "link": "https://decrypt.co/384260/tom-lee-bitmine-ethereum-fears-encryption-may-be-cracked",
+      "source": "Decrypt",
+      "weight": 2,
+      "date": "2026-11-30T17:46:02.000Z",
+      "summary": "Chairman Tom Lee pointed to fears that AI may be breaking encryption like 2048-bit RSA to argue institutions will flock to blockchain settlement—but cryptographers say the underlying result doesn’t threaten Bitcoin or Ethereum.",
+      "importance": "important"
+    },
+    {
+      "id": "https://decrypt.co/?p=384257",
+      "title": "House Democrats Plan Bill to Ban President, Lawmakers and Justices From Prediction Markets",
+      "link": "https://decrypt.co/384257/house-democrats-plan-bill-to-ban-president-lawmakers-and-justices-from-prediction-markets",
+      "source": "Decrypt",
+      "weight": 2,
+      "date": "2026-11-30T17:11:58.000Z",
+      "summary": "Reps. Jason Crow and Mike Levin's bill would also bar senior officials and federal candidates from betting on political outcomes.",
+      "importance": "important"
+    },
+    {
+      "id": "https://decrypt.co/?p=384254",
+      "title": "Anthropic’s Rumored Crypto Breakthrough Is Real, But Bitcoin Is Safe, Cryptographer Says",
+      "link": "https://decrypt.co/384254/anthropic-crypto-breakthrough-real-bitcoin-safe-cryptography",
+      "source": "Decrypt",
+      "weight": 2,
+      "date": "2026-11-30T16:36:27.000Z",
+      "summary": "Applied cryptographer Nadim Kobeissi says Anthropic’s forthcoming cryptanalysis result is real and “very significant,” but doesn’t involve RSA or threaten Bitcoin or Ethereum as they’re deployed today.",
+      "importance": "important"
+    },
+    {
+      "id": "https://blog.bytebytego.com/p/airbnbs-same-day-bug-fix-pipeline",
+      "title": "Airbnb’s Same-Day Bug Fix Pipeline for Prod LLMs",
+      "link": "https://blog.bytebytego.com/p/airbnbs-same-day-bug-fix-pipeline",
+      "source": "ByteByteGo",
+      "weight": 0,
+      "date": "2026-11-30T16:30:57.000Z",
+      "summary": "In this article, we’ll look at how the Airbnb engineering team built such a solution.",
+      "importance": "medium"
+    },
+    {
+      "id": "https://decrypt.co/?p=384250",
+      "title": "'We're Entering Endgame': GTA 6 PC Ports Are Nearly Playable",
+      "link": "https://decrypt.co/384250/were-entering-endgame-gta-6-pc-ports-are-nearly-playable",
+      "source": "Decrypt",
+      "weight": 2,
+      "date": "2026-11-30T16:07:17.000Z",
+      "summary": "A new build called ReVIctory has vibe coders saying a playable GTA 6 on PC is close, despite Take-Two's takedown spree.",
+      "importance": "important"
+    },
+    {
+      "id": "https://decrypt.co/?p=384248",
+      "title": "Strategy Buys $71.5M in Bitcoin as It Faces Removal From MSCI Stock Indexes",
+      "link": "https://decrypt.co/384248/strategy-buys-71-5m-in-bitcoin-as-it-faces-removal-from-msci-stock-indexes",
+      "source": "Decrypt",
+      "weight": 2,
+      "date": "2026-11-30T13:37:59.000Z",
+      "summary": "MSCI is removing Strategy's shares from its benchmarks after Monday's close, which could squeeze a key source of its Bitcoin funding.",
+      "importance": "important"
+    },
+    {
+      "id": "https://jack-clark.net/2026/11/30/import-ai-483-googles-self-healing-datacenter-autonomous-electrical-engineering-ai-and-the-scientific-method/",
+      "title": "Import AI 483: Google’s self-healing datacenter; autonomous electrical engineering; AI and the scientific method",
+      "link": "https://jack-clark.net/2026/11/30/import-ai-483-googles-self-healing-datacenter-autonomous-electrical-engineering-ai-and-the-scientific-method/",
+      "source": "Import AI",
+      "weight": 2,
+      "date": "2026-11-30T13:31:36.000Z",
+      "summary": "Welcome to Import AI, a newsletter about AI research. Import AI runs on arXiv, cappuccinos, and feedback from readers. Subscribe now WorldLeague says powerful AI systems are beginning to get good at general-purpose robotics:…Once AI systems are generally good at robots, the singularity will really get going…Researchers with the National University of Singapore have built […]",
+      "importance": "important"
+    },
+    {
+      "id": "https://decrypt.co/?p=384245",
+      "title": "Morning Minute: AI Encryption Panic—Real or FUD?",
+      "link": "https://decrypt.co/384245/morning-minute-ai-encryption-panic-real-or-fud",
+      "source": "Decrypt",
+      "weight": 2,
+      "date": "2026-11-30T13:05:45.000Z",
+      "summary": "Fear spread over the holiday weekend that “crypto is cracked” culminating in the stealth CIRG launch—but do the concerns have any merit?",
+      "importance": "important"
+    },
+    {
+      "id": "https://decrypt.co/?p=384242",
+      "title": "Coinbase CEO Says Bitcoin Has 'Probably' Bottomed as It Heads for Worst Month Since 2022",
+      "link": "https://decrypt.co/384242/coinbase-ceo-says-bitcoin-has-probably-bottomed-as-it-heads-for-worst-month-since-2022",
+      "source": "Decrypt",
+      "weight": 2,
+      "date": "2026-11-30T12:42:26.000Z",
+      "summary": "Bitcoin is hovering near $60,000 after a 23% monthly drop, as analysts see stabilization rather than a confirmed reversal.",
+      "importance": "important"
+    },
+    {
+      "id": "https://decrypt.co/?p=384239",
+      "title": "Lagging Governments Risk Becoming 'Part of the Threat' on Crypto Crime: RUSI",
+      "link": "https://decrypt.co/384239/lagging-governments-risk-becoming-part-of-the-threat-on-crypto-crime-rusi",
+      "source": "Decrypt",
+      "weight": 2,
+      "date": "2026-11-30T11:34:13.000Z",
+      "summary": "A RUSI paper warns that drug dealers, sanctions evaders and spies increasingly rely on the same crypto infrastructure to move money.",
+      "importance": "important"
+    },
+    {
+      "id": "https://decrypt.co/?p=384236",
+      "title": "What Happened to WLFI? Trump-Backed Token Halves in Weekend Plunge",
+      "link": "https://decrypt.co/384236/what-happened-to-wlfi-trump-backed-token-halves-in-weekend-plunge",
+      "source": "Decrypt",
+      "weight": 2,
+      "date": "2026-11-30T10:29:56.000Z",
+      "summary": "World Liberty blamed Binance's automatic closure of WLFI futures positions for the crash, while Justin Sun accused insiders of cashing out.",
+      "importance": "important"
+    },
     {
       "id": "https://simonwillison.net/2026/Nov/29/lennys-podcast/",
       "title": "Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison",
@@ -239,26 +439,6 @@
       "importance": "important"
     },
     {
-      "id": "https://decrypt.co/?p=384118",
-      "title": "Kalshi Courts Small Businesses With 'Microinsurance' as State Crackdowns Bite",
-      "link": "https://decrypt.co/384118/kalshi-courts-small-businesses-with-microinsurance-as-state-crackdowns-bite",
-      "source": "Decrypt",
-      "weight": 2,
-      "date": "2026-11-27T11:19:47.000Z",
-      "summary": "Kalshi says about 500 businesses have used it to hedge risks such as tariffs and bad weather, as legal fights weigh on its sports markets.",
-      "importance": "important"
-    },
-    {
-      "id": "https://decrypt.co/?p=384104",
-      "title": "Ethereum Sets December 15 Date for Delayed Glamsterdam Testnet Upgrade",
-      "link": "https://decrypt.co/384104/ethereum-sets-december-15-date-for-delayed-glamsterdam-testnet-upgrade",
-      "source": "Decrypt",
-      "weight": 2,
-      "date": "2026-11-27T10:15:51.000Z",
-      "summary": "Core developers will ship Glamsterdam's contested gas changes unaltered, after security concerns halted the Hoodi fork in October.",
-      "importance": "important"
-    },
-    {
       "id": "https://simonwillison.net/2026/Nov/27/datasette-mcp/",
       "title": "datasette-mcp 0.4",
       "link": "https://simonwillison.net/2026/Nov/27/datasette-mcp/",
@@ -266,56 +446,6 @@
       "weight": 1,
       "date": "2026-11-27T00:26:17.000Z",
       "summary": "Release: datasette-mcp 0.4 Fixed for compatibility with Datasette 1.0a44 . Tags: model-context-protocol , datasette",
-      "importance": "important"
-    },
-    {
-      "id": "https://decrypt.co/?p=384061",
-      "title": "Vibecoded GTA 6 PC Ports Are Now Rendering In-Game Graphics Despite Take-Two Crackdown",
-      "link": "https://decrypt.co/384061/vibecoded-gta-6-pc-ports-are-now-rendering-in-game-graphics-despite-take-two-crackdown",
-      "source": "Decrypt",
-      "weight": 2,
-      "date": "2026-11-26T22:01:02.000Z",
-      "summary": "Some unofficial ports now hit around 20 frames per second, as developers move their work into private communities to dodge takedowns.",
-      "importance": "important"
-    },
-    {
-      "id": "https://decrypt.co/?p=383986",
-      "title": "What Is Self-Custody? How to Hold Your Own Crypto Keys",
-      "link": "https://decrypt.co/resources/what-is-self-custody-how-to-hold-your-own-crypto-keys",
-      "source": "Decrypt",
-      "weight": 2,
-      "date": "2026-11-26T21:01:03.000Z",
-      "summary": "Self-custody means holding your own crypto instead of trusting an exchange. Here's how it works, the wallets involved and the risks.",
-      "importance": "important"
-    },
-    {
-      "id": "https://decrypt.co/?p=384066",
-      "title": "Before the Sell-Off, AI Stocks Showed Dot-Com-Level Bubble Signals: Study",
-      "link": "https://decrypt.co/384066/before-the-sell-off-ai-stocks-showed-dot-com-level-bubble-signals-study",
-      "source": "Decrypt",
-      "weight": 2,
-      "date": "2026-11-26T19:01:02.000Z",
-      "summary": "A study of 170 years of financial journalism suggests AI stocks rivaled dot-com bubble levels, but estimates vary.",
-      "importance": "important"
-    },
-    {
-      "id": "https://decrypt.co/?p=384079",
-      "title": "Bitcoin Holds Above $60K as Death Cross Clouds Thanksgiving Recovery",
-      "link": "https://decrypt.co/384079/bitcoin-holds-above-60k-as-death-cross-clouds-thanksgiving-recovery",
-      "source": "Decrypt",
-      "weight": 2,
-      "date": "2026-11-26T18:15:29.000Z",
-      "summary": "Bitcoin and major altcoins rose slightly on Thanksgiving, but a bearish death cross suggests crypto remains weaker than stocks.",
-      "importance": "important"
-    },
-    {
-      "id": "https://decrypt.co/?p=384063",
-      "title": "Spain Lets Its Financial Intelligence Unit Freeze Crypto Accounts Without a Court Order",
-      "link": "https://decrypt.co/384063/spain-lets-its-financial-intelligence-unit-freeze-crypto-accounts-without-a-court-order",
-      "source": "Decrypt",
-      "weight": 2,
-      "date": "2026-11-26T16:43:02.000Z",
-      "summary": "Sepblac can now suspend crypto, bank and payment accounts for up to five working days, with courts deciding on any extension.",
       "importance": "important"
     },
     {
@@ -329,16 +459,6 @@
       "importance": "medium"
     },
     {
-      "id": "https://decrypt.co/?p=384053",
-      "title": "OpenAI Fixes ChatGPT Billing Error, Promises to Make it 40% Worse",
-      "link": "https://decrypt.co/384053/openai-fixes-chatgpt-billing-error-promises-to-make-it-40-worse",
-      "source": "Decrypt",
-      "weight": 2,
-      "date": "2026-11-26T15:11:14.000Z",
-      "summary": "OpenAI says a billing mistake made its new AI models cheaper to use than intended. Subscribers will now burn through their allowances faster, but get a free one-time usage reset.",
-      "importance": "important"
-    },
-    {
       "id": "https://simonwillison.net/2026/Nov/26/jack-despain-zhou/",
       "title": "Quoting Jack Despain Zhou",
       "link": "https://simonwillison.net/2026/Nov/26/jack-despain-zhou/",
@@ -347,66 +467,6 @@
       "date": "2026-11-26T15:09:31.000Z",
       "summary": "Among the many already existing effects of AI has been a great de-individualization. I open a YouTube video, and I hear Claude. I sit in a conference presentation, and I hear Claude. I open my email inbox, and I find pitches and articles from ostensibly serious people with ostensibly serious credentials attached to ostensibly serious institutions who want to publish things attached to their reputa",
       "importance": "medium"
-    },
-    {
-      "id": "https://decrypt.co/?p=384043",
-      "title": "Elon Musk Says ‘Multiplanetary’ SpaceX Could Be Worth $118 Quintillion. Yes, Quintillion",
-      "link": "https://decrypt.co/384043/elon-musk-says-multiplanetary-spacex-could-be-worth-118-quintillion-yes-quintillion",
-      "source": "Decrypt",
-      "weight": 2,
-      "date": "2026-11-26T14:38:55.000Z",
-      "summary": "The SpaceX founder claims the firm could one day be worth a million times the global economy, as he pledges free shares to American children.",
-      "importance": "important"
-    },
-    {
-      "id": "https://decrypt.co/?p=384036",
-      "title": "Cournot Raises $5M to Build AI-Native Oracle for Verifiable Intelligence",
-      "link": "https://decrypt.co/384036/cournot-raises-5m-to-build-ai-native-oracle-for-verifiable-intelligence",
-      "source": "Decrypt",
-      "weight": 2,
-      "date": "2026-11-26T14:26:22.000Z",
-      "summary": "The startup uses AI to interpret real-world events for onchain apps and agents, recording evidence and reasoning so outcomes can be audited.",
-      "importance": "important"
-    },
-    {
-      "id": "https://decrypt.co/?p=384033",
-      "title": "Standard Chartered's Zodia Custody Says Hackers Accessed Client Contact Details",
-      "link": "https://decrypt.co/384033/standard-chartereds-zodia-custody-says-hackers-accessed-client-contact-details",
-      "source": "Decrypt",
-      "weight": 2,
-      "date": "2026-11-26T13:13:19.000Z",
-      "summary": "The crypto custodian said an unauthorized party accessed some client and staff names and emails, but found no unauthorized transactions.",
-      "importance": "important"
-    },
-    {
-      "id": "https://decrypt.co/?p=384030",
-      "title": "Galaxy Research Withdraws Call That Bitcoin's Bear Market Is Over",
-      "link": "https://decrypt.co/384030/galaxy-research-withdraws-call-that-bitcoins-bear-market-is-over",
-      "source": "Decrypt",
-      "weight": 2,
-      "date": "2026-11-26T12:26:08.000Z",
-      "summary": "A month after saying Bitcoin had bottomed in June, Galaxy now says a daily close below $58,525 would signal a materially lower low.",
-      "importance": "important"
-    },
-    {
-      "id": "https://decrypt.co/?p=384027",
-      "title": "UK Regulator Cites Binance Hack as It Plans Tougher DeFi Rules Than US and EU: Report",
-      "link": "https://decrypt.co/384027/uk-regulator-cites-binance-hack-as-it-plans-tougher-defi-rules-than-us-and-eu-report",
-      "source": "Decrypt",
-      "weight": 2,
-      "date": "2026-11-26T11:50:23.000Z",
-      "summary": "The FCA plans to require DeFi platforms to be authorized and to keep regulated exchanges from routing UK retail trades to them.",
-      "importance": "important"
-    },
-    {
-      "id": "https://decrypt.co/?p=384025",
-      "title": "New York Wins $1.37B Judgment Against NovaTech Founders Who Fled the US",
-      "link": "https://decrypt.co/384025/new-york-wins-1-37b-judgment-against-novatech-founders-who-fled-the-us",
-      "source": "Decrypt",
-      "weight": 2,
-      "date": "2026-11-26T11:25:58.000Z",
-      "summary": "The couple fled the U.S. before a default ruling in 2025, so victims of the scheme may struggle to recover their money.",
-      "importance": "important"
     },
     {
       "id": "https://simonwillison.net/2026/Nov/26/sqlite3-rsync/",
@@ -449,33 +509,13 @@
       "importance": "medium"
     },
     {
-      "id": "https://decrypt.co/?p=384015",
-      "title": "China's Google Just Released Its Fast New AI Model for Free",
-      "link": "https://decrypt.co/384015/china-google-released-fast-new-ai-model-free-baidu-ernie",
-      "source": "Decrypt",
-      "weight": 2,
-      "date": "2026-11-25T22:38:09.000Z",
-      "summary": "Baidu has released the weights of its new high-speed reasoning model, giving developers a commercially usable alternative to proprietary AI services from OpenAI, Google, and Anthropic",
-      "importance": "important"
-    },
-    {
-      "id": "https://decrypt.co/?p=384001",
-      "title": "What Happened to Alice Huang, the Woman at the Center of Nvidia’s Scandal?",
-      "link": "https://decrypt.co/384001/what-happened-alice-huang-nvidia-spy-scandal",
-      "source": "Decrypt",
-      "weight": 2,
-      "date": "2026-11-25T21:46:02.000Z",
-      "summary": "U.S. intelligence found no evidence that Beijing directed Alice Huang to spy on Nvidia’s CEO, but the former Megaspeed executive still faces entry bans and scrutiny of business ties.",
-      "importance": "important"
-    },
-    {
       "id": "https://streaminglearningcenter.com/?p=22473",
-      "title": "VMAF 1.0  – The Colonoscopy",
+      "title": "VMAF v1  – The Colonoscopy",
       "link": "https://streaminglearningcenter.com/articles/vmaf-1-0-the-colonoscopy.html",
       "source": "Streaming Learning Center",
       "weight": 0,
       "date": "2026-11-25T21:42:28.000Z",
-      "summary": "Apologies for the visual to those who know what a colonoscopy actually is, but after about a week of exploring the new version, it’s the best description for the testing I’ve done. Hopefully reading this won’t be as unpleasant as the actual experience. For perspective, VMAF, the quality metric, has become integral to how we … The post VMAF 1.0 – The Colonoscopy first appeared on Streaming Learning",
+      "summary": "Apologies for the visual to those who know what a colonoscopy actually is, but after about a week of exploring the new version, it’s the best description for the testing I’ve done. Hopefully reading this won’t be as unpleasant as the actual experience. For perspective, VMAF, the quality metric, has become integral to how we … The post VMAF v1 – The Colonoscopy first appeared on Streaming Learning ",
       "importance": "medium"
     },
     {
@@ -819,16 +859,6 @@
       "importance": "medium"
     },
     {
-      "id": "https://simonwillison.net/2026/Nov/18/daniel-stenberg/",
-      "title": "Quoting Daniel Stenberg",
-      "link": "https://simonwillison.net/2026/Nov/18/daniel-stenberg/",
-      "source": "Simon Willison",
-      "weight": 1,
-      "date": "2026-11-18T15:58:27.000Z",
-      "summary": "During the time these agents converted 185,000 lines of C code into 340,000 lines of Rust code (I counted), we merged over 300 commits in the actual curl project. We actually improved curl during these a little more than three weeks. A little over 200 bugfixes actually. 200 bugfixes that none of those rust rewrites have. We also fixed a few vulnerabilities. In another month we have done another 20",
-      "importance": "important"
-    },
-    {
       "id": "01M7QERD06VJ8ESJENBCYJESX5",
       "title": "How Cloudflare WAF helps protect against Java4Shell (CVE-2026-114938)",
       "link": "https://blog.cloudflare.com/java4shell-waf-protection/",
@@ -1169,16 +1199,6 @@
       "importance": "medium"
     },
     {
-      "id": "https://blog.bytebytego.com/p/how-anthropic-redesigned-source-control",
-      "title": "How Anthropic Redesigned Source Control",
-      "link": "https://blog.bytebytego.com/p/how-anthropic-redesigned-source-control",
-      "source": "ByteByteGo",
-      "weight": 0,
-      "date": "2026-11-04T16:30:59.000Z",
-      "summary": "In this article, we’ll look at the architecture behind Scion.",
-      "importance": "medium"
-    },
-    {
       "id": "01M6HZ245M2MBZAF7ZQXKC85X6",
       "title": "See the agents, set the terms: New visibility and control for personal agents",
       "link": "https://blog.cloudflare.com/personal-agents-visibility-control/",
@@ -1246,16 +1266,6 @@
       "weight": 0,
       "date": "2026-11-02T00:00:00.000Z",
       "summary": "When we looked at how well agents used test/verification techniques in August1, we saw that GPT-5.6 Sol generally did what you might call a caricature of various techniques when asked to use a technique or library such as TDD, QuickCheck, Lean 4, etc.; not specifying any particular test method (which we'll call Default) resulted in many worthless unit tests, which was one of the best performing co",
-      "importance": "important"
-    },
-    {
-      "id": "01M66XYRNK559YY01V2P37EBD7",
-      "title": "4 real? Tracking exploitation and patching of eMudhra’s weak keys",
-      "link": "https://blog.cloudflare.com/emudhra-patching/",
-      "source": "Cloudflare Blog",
-      "weight": 1,
-      "date": "2026-10-30T17:38:50.000Z",
-      "summary": "Four, just four: that’s the key to break into any unpatched connection on the Internet that is using eMudhra certificates. Here’s how we quickly patched Cloudflare, what evidence we can see of attempted exploitation, and how much of the rest of the Internet remains exposed.",
       "importance": "important"
     },
     {
@@ -1526,16 +1536,6 @@
       "weight": 0,
       "date": "2026-09-24T01:36:58.000Z",
       "summary": "The IETF’s MoQ Transport draft is on its 21th version. According to Michal Hošna of CDN77, who I interviewed in Prague before IBC 2026, the working group has been predicting completion “in six months” for two years. He now hopes for something final by the end of this year. CDN77 expects to launch a public … The post Media over QUIC (MoQ), What It Takes to Deploy It, and When It Matters (From CDN77",
-      "importance": "important"
-    },
-    {
-      "id": "https://jack-clark.net/2026/09/21/import-ai-473-the-uss-superintelligence-strategy-human-brain-in-a-mouse-skull-and-machine-hermeneutics/",
-      "title": "Import AI 473: The US’s superintelligence strategy; human brain in a mouse skull; and machine hermeneutics",
-      "link": "https://jack-clark.net/2026/09/21/import-ai-473-the-uss-superintelligence-strategy-human-brain-in-a-mouse-skull-and-machine-hermeneutics/",
-      "source": "Import AI",
-      "weight": 2,
-      "date": "2026-09-21T12:31:04.000Z",
-      "summary": "Welcome to Import AI, a newsletter about AI research. Import AI runs on arXiv, cappuccinos, and feedback from readers. If you’d like to support this, please subscribe. Subscribe now RAND thinks the best AI strategy for the US is to keep all options open:…It’s not clear exactly what is optimal, so the US should spend […]",
       "importance": "important"
     },
     {
