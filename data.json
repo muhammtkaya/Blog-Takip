@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T01:36:33.604Z",
+  "generatedAt": "2026-12-02T01:50:57.724Z",
   "count": 290,
   "sources": [
     "Decrypt",
@@ -19,6 +19,216 @@
   ],
   "items": [
     {
+      "id": "https://simonwillison.net/2026/Dec/1/large-csv-imports-in-datasette-datasette-advent-day-1/",
+      "title": "Large CSV imports in Datasette (Datasette Advent Day 1)",
+      "link": "https://simonwillison.net/2026/Dec/1/large-csv-imports-in-datasette-datasette-advent-day-1/",
+      "source": "Simon Willison",
+      "weight": 1,
+      "date": "2026-12-01T23:59:01.000Z",
+      "summary": "Large CSV imports in Datasette (Datasette Advent Day 1) My open source project Datasette has accumulated a lot of new features this year that I haven't done a great job in explaining. I've decided to fix that this December through an advent calendar format: every day up to Christmas I'll be publishing a short video demonstrating a new feature of Datasette or the wider Datasette plugin ecosystem. T",
+      "importance": "medium"
+    },
+    {
+      "id": "https://simonwillison.net/2026/Dec/1/datasette-2/",
+      "title": "datasette 1.0a46",
+      "link": "https://simonwillison.net/2026/Dec/1/datasette-2/",
+      "source": "Simon Willison",
+      "weight": 1,
+      "date": "2026-12-01T23:08:10.000Z",
+      "summary": "Release: datasette 1.0a46 The big new feature in this alpha is large CSV imports, which I demonstrate in the first video in a new advent calendar series that I'm planning on running up to Christmas. Also in this release: row pages now list incoming many-to-one foreign key rows, in a similar format to the new many-to-many feature , e.g. at the bottom of this legislators database page for Alexandria",
+      "importance": "important"
+    },
+    {
+      "id": "https://decrypt.co/?p=384375",
+      "title": "OpenAI Wants to Limit How Much Smarter AI Can Get Than Humans",
+      "link": "https://decrypt.co/384375/openai-wants-limit-how-much-smarter-ai-than-humans",
+      "source": "Decrypt",
+      "weight": 2,
+      "date": "2026-12-01T22:36:03.000Z",
+      "summary": "The ChatGPT maker wants AI labs to agree on how far machines can surpass human intelligence and prove they can keep them under control before building even more powerful models.",
+      "importance": "important"
+    },
+    {
+      "id": "https://simonwillison.net/2026/Dec/1/ty/",
+      "title": "ty 1.0",
+      "link": "https://simonwillison.net/2026/Dec/1/ty/",
+      "source": "Simon Willison",
+      "weight": 1,
+      "date": "2026-12-01T21:53:09.000Z",
+      "summary": "ty 1.0 Astral's fast type checker for Python has hit 1.0, and they now \"recommend it for production use\". ty is now the default and most widely-deployed type checker at OpenAI, providing coverage for many millions of lines of critical Python. Internally, migrating to ty resulted in a median 24x speedup and 73% reduction in peak memory usage . It has built-in support for Django provided the django-",
+      "importance": "medium"
+    },
+    {
+      "id": "https://decrypt.co/?p=384382",
+      "title": "Amazon Unveils Ergo, a Massive Open AI Model for Agentic Coding",
+      "link": "https://decrypt.co/384382/amazon-unveils-ergo-massive-open-ai-model-agentic-coding",
+      "source": "Decrypt",
+      "weight": 2,
+      "date": "2026-12-01T21:46:03.000Z",
+      "summary": "Amazon’s new frontier model targets software engineering and autonomous workflows, offering open weights and high-speed inference on AWS Trainium3.",
+      "importance": "important"
+    },
+    {
+      "id": "https://decrypt.co/?p=384379",
+      "title": "Nvidia’s Jensen Huang Tells Congress He Didn’t Believe Alice Huang Was a Chinese Spy",
+      "link": "https://decrypt.co/384379/nvidia-jensen-huang-congress-didnt-believe-alice-huang-was-chinese-spy",
+      "source": "Decrypt",
+      "weight": 2,
+      "date": "2026-12-01T20:57:25.000Z",
+      "summary": "In his first congressional appearance since being ousted and reinstated, the Nvidia CEO testified under oath that he never knowingly gave Alice Huang sensitive information.",
+      "importance": "important"
+    },
+    {
+      "id": "https://simonwillison.net/2026/Dec/1/at-protocol-spaces/",
+      "title": "AT Protocol: The Spaces Public Beta is Now Live",
+      "link": "https://simonwillison.net/2026/Dec/1/at-protocol-spaces/",
+      "source": "Simon Willison",
+      "weight": 1,
+      "date": "2026-12-01T20:48:54.000Z",
+      "summary": "AT Protocol: The Spaces Public Beta is Now Live Huge new feature for AT Protocol, the open protocol standard and network used by Bluesky. Up until now everything you publish on AT Protocol has been public (and extensively mirrored across the public network). This new work introduces a model for private and selectively shared data: Spaces expands the open social internet by introducing a way to bui",
+      "importance": "medium"
+    },
+    {
+      "id": "https://decrypt.co/?p=384377",
+      "title": "Binance Kept an Executive Who Moved Money Linked to Drug Traffickers for Over a Year: NYT",
+      "link": "https://decrypt.co/384377/binance-executive-moved-money-drug-traffickers-nyt",
+      "source": "Decrypt",
+      "weight": 2,
+      "date": "2026-12-01T20:36:03.000Z",
+      "summary": "José David Roa Santana traded hundreds of thousands of dollars with users sending funds to Tren de Aragua, the New York Times reported, yet Binance kept him on for more than a year after U.S. authorities flagged his account.",
+      "importance": "important"
+    },
+    {
+      "id": "https://decrypt.co/?p=384360",
+      "title": "Anthropic Found a Way to Break Cryptography. Here’s Why Nobody’s Panicking",
+      "link": "https://decrypt.co/384360/anthropic-break-cryptography-why-nobody-panicking",
+      "source": "Decrypt",
+      "weight": 2,
+      "date": "2026-12-01T20:16:02.000Z",
+      "summary": "Anthropic's AI found a theoretical attack on post-quantum crypto. But experts aren't worried... for now at least.",
+      "importance": "important"
+    },
+    {
+      "id": "https://decrypt.co/?p=384367",
+      "title": "Canada Detects Suspected AI-Powered Cyberattacks on Government Networks, Confirms Data Theft",
+      "link": "https://decrypt.co/384367/canada-detects-ai-powered-cyberattacks-government-networks",
+      "source": "Decrypt",
+      "weight": 2,
+      "date": "2026-12-01T19:36:03.000Z",
+      "summary": "Canadian authorities may temporarily shut down public services to patch security vulnerabilities as investigators assess the damage from suspected AI-assisted cyberattacks.",
+      "importance": "important"
+    },
+    {
+      "id": "https://decrypt.co/?p=384364",
+      "title": "Nvidia Takes Aim at the Frontier AI Race With Nemotron 4 Open Models",
+      "link": "https://decrypt.co/384364/nvidia-frontier-ai-race-nemotron-4-open-models",
+      "source": "Decrypt",
+      "weight": 2,
+      "date": "2026-12-01T18:06:51.000Z",
+      "summary": "The chipmaker is preparing a new generation of open AI models designed to compete with leading Chinese alternatives, promising faster performance and lower operating costs for businesses deploying autonomous AI agents.",
+      "importance": "important"
+    },
+    {
+      "id": "https://decrypt.co/?p=384358",
+      "title": "Anthropic’s Cryptography Breakthrough Turns Out to Be More Theory Than Real Life",
+      "link": "https://decrypt.co/384358/anthropic-cryptography-breakthrough-academic-theory",
+      "source": "Decrypt",
+      "weight": 2,
+      "date": "2026-12-01T17:00:54.000Z",
+      "summary": "After days of speculation about broken encryption, Anthropic published four research papers that pose no practical threat to existing security systems. We've seen this kind of AI research hype before.",
+      "importance": "important"
+    },
+    {
+      "id": "https://blog.bytebytego.com/p/how-pinterest-built-llm-powered-search",
+      "title": "How Pinterest Built LLM-Powered Search in 20 Languages With Minimal Training",
+      "link": "https://blog.bytebytego.com/p/how-pinterest-built-llm-powered-search",
+      "source": "ByteByteGo",
+      "weight": 0,
+      "date": "2026-12-01T16:30:38.000Z",
+      "summary": "In this article, we’ll try to understand the design behind this approach.",
+      "importance": "medium"
+    },
+    {
+      "id": "https://decrypt.co/?p=384292",
+      "title": "Inside The Community Racing to Port GTA 6 to PC",
+      "link": "https://decrypt.co/384292/inside-the-community-racing-to-port-gta6-to-pc",
+      "source": "Decrypt",
+      "weight": 2,
+      "date": "2026-12-01T16:23:36.000Z",
+      "summary": "Welcome to Whiplash: the 100,000-member server racing to get GTA 6 running on PC, where the memes never stop.",
+      "importance": "important"
+    },
+    {
+      "id": "https://newsletter.pragmaticengineer.com/p/inside-ramps-ai-transformation",
+      "title": "Inside Ramp's AI Transformation",
+      "link": "https://newsletter.pragmaticengineer.com/p/inside-ramps-ai-transformation",
+      "source": "Pragmatic Engineer",
+      "weight": 1,
+      "date": "2026-12-01T16:17:11.000Z",
+      "summary": "Overview of seven key decisions that turned a finance company “AI-native” within two years. Could it be a blueprint for success in the AI era? Deepdive",
+      "importance": "medium"
+    },
+    {
+      "id": "https://simonwillison.net/2026/Dec/1/josh-dunsterville/",
+      "title": "Quoting Josh Dunsterville",
+      "link": "https://simonwillison.net/2026/Dec/1/josh-dunsterville/",
+      "source": "Simon Willison",
+      "weight": 1,
+      "date": "2026-12-01T16:10:18.000Z",
+      "summary": "Grok Build (previously Cursor, not to be confused with the previous Grok Build, now the Grok Build terminal) by SpaceXSI (previously SpaceXAI, previously xAI, aka XAI Corp, owner of X (previously Twitter) by X Corp) by SpaceX &mdash; Josh Dunsterville , responding to Cursor is now Grok Build Tags: grok , ai , cursor",
+      "importance": "medium"
+    },
+    {
+      "id": "https://decrypt.co/?p=384288",
+      "title": "Fireblocks Pitches a Quantum-Safe Bitcoin Fix That Needs No Network Upgrade",
+      "link": "https://decrypt.co/384288/fireblocks-quantum-safe-bitcoin-fix-needs-no-network-upgrade",
+      "source": "Decrypt",
+      "weight": 2,
+      "date": "2026-12-01T14:01:03.000Z",
+      "summary": "Developed by researcher Oren Yomtov, the open-source technique cuts the cost of a quantum-safe Bitcoin transaction from about $60 to $3 and meets a NIST post-quantum benchmark—without any change to Bitcoin’s consensus rules.",
+      "importance": "important"
+    },
+    {
+      "id": "https://decrypt.co/?p=384302",
+      "title": "Morning Minute: Anthropic Publishes Its Incident Review and Crypto Is Safe",
+      "link": "https://decrypt.co/384302/morning-minute-anthropic-publishes-its-incident-review-and-crypto-is-safe",
+      "source": "Decrypt",
+      "weight": 2,
+      "date": "2026-12-01T13:21:13.000Z",
+      "summary": "The Cryptography Incident Review Group published its first statement and crypto as we know it is safe (for now).",
+      "importance": "important"
+    },
+    {
+      "id": "https://decrypt.co/?p=384300",
+      "title": "Jensen Huang to Face Congress Amid Reports Megaspeed Booked $13B for Nvidia Hardware",
+      "link": "https://decrypt.co/384300/jensen-huang-to-face-congress-amid-reports-megaspeed-booked-13b-for-nvidia-hardware",
+      "source": "Decrypt",
+      "weight": 2,
+      "date": "2026-12-01T13:14:14.000Z",
+      "summary": "The Nvidia CEO will answer questions under oath about alleged chip smuggling to China and his affair with Megaspeed's ex-boss Alice Huang.",
+      "importance": "important"
+    },
+    {
+      "id": "https://decrypt.co/?p=384297",
+      "title": "Bitcoin 'Looks Like a Market Near a Bottom' as It Reclaims $61K",
+      "link": "https://decrypt.co/384297/bitcoin-looks-like-a-market-near-a-bottom-as-it-reclaims-61k",
+      "source": "Decrypt",
+      "weight": 2,
+      "date": "2026-12-01T11:50:50.000Z",
+      "summary": "More than half of Bitcoin's supply is held at a loss, a level that marked past bottoms, but analysts say demand has yet to return.",
+      "importance": "important"
+    },
+    {
+      "id": "https://decrypt.co/?p=384290",
+      "title": "Las Vegas Man Gets 12 Years for $24M Ponzi Built on Fake AI Crypto Mining",
+      "link": "https://decrypt.co/384290/las-vegas-man-gets-12-years-for-24m-ponzi-built-on-fake-ai-crypto-mining",
+      "source": "Decrypt",
+      "weight": 2,
+      "date": "2026-12-01T10:28:51.000Z",
+      "summary": "Brent Kovar told investors his company, Profit Connect, used AI software on a supercomputer to mine crypto. It was a Ponzi scheme.",
+      "importance": "important"
+    },
+    {
       "id": "01M8QHTG2X8919VMG9FHJMCABJ",
       "title": "Post-quantum cryptography is still safe",
       "link": "https://blog.cloudflare.com/pq-is-still-safe/",
@@ -27,6 +237,16 @@
       "date": "2026-12-01T01:04:14.000Z",
       "summary": "Anthropic published new math on the lattice problems behind post-quantum cryptography. The attacks need quantum computers that don't exist, and runtimes longer than the life of the galaxy. Your encrypted data and Internet connections are still safe. Here's what the research shows.",
       "importance": "medium"
+    },
+    {
+      "id": "https://simonwillison.net/2026/Dec/1/datasette/",
+      "title": "datasette 1.0a45",
+      "link": "https://simonwillison.net/2026/Dec/1/datasette/",
+      "source": "Simon Willison",
+      "weight": 1,
+      "date": "2026-12-01T00:04:32.000Z",
+      "summary": "Release: datasette 1.0a45 This alpha introduces a major new feature: many-to-many relationship display and editing across both tables and row pages. The documentation has details and screenshots, or you can watch a demo video in the PR for the new feature . Here's what it looks like on a table: Tags: datasette",
+      "importance": "important"
     },
     {
       "id": "https://decrypt.co/?p=384286",
@@ -219,13 +439,23 @@
       "importance": "important"
     },
     {
+      "id": "http://brooker.co.za/blog/2026/11/30/correctness",
+      "title": "A Correctness Approach for Modern Systems Software",
+      "link": "http://brooker.co.za/blog/2026/11/30/correctness.html",
+      "source": "Marc Brooker",
+      "weight": 0,
+      "date": "2026-11-30T00:00:00.000Z",
+      "summary": "A Correctness Approach for Modern Systems Software In 2026. Next year, who knows? When I speak to AWS customers, especially developers and technology leaders, the most common question I get is: how do I ship high quality code now? Or it’s variants: how do I avoid shipping slop? What does testing look like now? Do I still need code review for quality? Etc. This is an important question for software",
+      "importance": "medium"
+    },
+    {
       "id": "https://simonwillison.net/2026/Nov/29/lennys-podcast/",
-      "title": "Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison",
+      "title": "Lenny's Podcast: Coding is solved—now what do we do?",
       "link": "https://simonwillison.net/2026/Nov/29/lennys-podcast/",
       "source": "Simon Willison",
       "weight": 1,
       "date": "2026-11-29T23:58:09.000Z",
-      "summary": "Lenny&#x27;s Podcast: Coding is solved—now what do we do? - Simon Willison I made my second appearance on Lenny Rachitsky's podcast this morning (recorded on the 16th of November), a follow-up to our conversation back in April . We talked about what has changed in software engineering over the past twelve months thanks to widespread adoption of coding agents. At one point Lenny asked me if I think",
+      "summary": "I made my second appearance on Lenny Rachitsky's podcast this morning (recorded on the 16th of November), a follow-up to our conversation back in April . We talked about what has changed in software engineering over the past twelve months thanks to widespread adoption of coding agents. At one point Lenny asked me if I think we will continue to need experienced engineers, and I said: There are so m",
       "importance": "medium"
     },
     {
@@ -249,36 +479,6 @@
       "importance": "medium"
     },
     {
-      "id": "https://decrypt.co/?p=384229",
-      "title": "Bitcoin ETFs Shatter Monthly Outflow Record With $5.5 Billion Exit in November",
-      "link": "https://decrypt.co/384229/bitcoin-etfs-worst-month-ever-outflows-top-5-billion",
-      "source": "Decrypt",
-      "weight": 2,
-      "date": "2026-11-29T17:01:02.000Z",
-      "summary": "U.S. spot Bitcoin ETFs have shed about $5.5 billion in November, surpassing June’s record of $4.51 billion, after an eighth straight day of outflows on Friday.",
-      "importance": "important"
-    },
-    {
-      "id": "https://decrypt.co/?p=384225",
-      "title": "What Is Qwen? A Guide to Alibaba’s AI Model Family",
-      "link": "https://decrypt.co/resources/what-is-qwen-guide-alibaba-ai-model-family",
-      "source": "Decrypt",
-      "weight": 2,
-      "date": "2026-11-29T16:01:02.000Z",
-      "summary": "Alibaba’s Qwen family powers everything from pocket-sized chatbots to trillion-parameter AI agents. Here’s how it overtook Meta’s Llama, how its models work, and which ones you should use right now.",
-      "importance": "important"
-    },
-    {
-      "id": "https://decrypt.co/?p=384204",
-      "title": "AI Usage Is Soaring But Spending Has Stalled. Here's What It Means",
-      "link": "https://decrypt.co/384204/ai-usage-soaring-spending-stalled-openrouter",
-      "source": "Decrypt",
-      "weight": 2,
-      "date": "2026-11-28T18:01:02.000Z",
-      "summary": "Paid AI token usage on OpenRouter has soared this year as prices plunged, but spending has barely grown since October, challenging a key assumption behind the AI infrastructure investment boom.",
-      "importance": "important"
-    },
-    {
       "id": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
       "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
       "link": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
@@ -286,26 +486,6 @@
       "weight": 1,
       "date": "2026-11-28T17:45:40.000Z",
       "summary": "An interesting trend in frontier LLMs released in the second half of 2026 is that they tend to be much better at visual reasoning and creative \"design\" than their predecessors. If you ask these text-output models to create a 2D image (or a 3D model, as discussed here previously ), you're very likely to get a useful result, and you may even get one that's aesthetically impressive. Most importantly,",
-      "importance": "important"
-    },
-    {
-      "id": "https://decrypt.co/?p=384221",
-      "title": "Bank of Japan Explores Bringing Stablecoins and Tokenized Finance Into Traditional Banking",
-      "link": "https://decrypt.co/384221/bank-of-japan-stablecoins-tokenized-finance-banking",
-      "source": "Decrypt",
-      "weight": 2,
-      "date": "2026-11-28T17:01:02.000Z",
-      "summary": "Japan’s central bank is exploring how blockchain-based money could work with conventional payment systems, as officials weigh the risks of stablecoins and the potential benefits of faster settlement between banks.",
-      "importance": "important"
-    },
-    {
-      "id": "https://decrypt.co/?p=384126",
-      "title": "Russia Is Turning Pigeons Into Cyborg Drones—and You Can Now Hire Them",
-      "link": "https://decrypt.co/384126/russia-pigeons-icyborg-drones-you-can-now-hire-them",
-      "source": "Decrypt",
-      "weight": 2,
-      "date": "2026-11-28T14:01:02.000Z",
-      "summary": "A Russian neurotechnology company is taking commercial orders for brain-implanted pigeons that it says can follow remote commands and fly for more than 10 hours.",
       "importance": "important"
     },
     {
@@ -339,76 +519,6 @@
       "importance": "important"
     },
     {
-      "id": "https://decrypt.co/?p=384222",
-      "title": "OpenAI Turns the Tables on Apple With Its Own Trade-Secret Theft Claims",
-      "link": "https://decrypt.co/384222/openai-countersuit-apple-trade-secret-theft-claims",
-      "source": "Decrypt",
-      "weight": 2,
-      "date": "2026-11-27T21:46:03.000Z",
-      "summary": "The ChatGPT maker’s counterclaims flip the script on a dispute Apple started in July, alleging the iPhone maker took its trade secrets and pressured shared hardware suppliers to freeze it out of the AI-device race.",
-      "importance": "important"
-    },
-    {
-      "id": "https://decrypt.co/?p=384218",
-      "title": "Could AI Break Bitcoin? Not Yet, Research Firm K33 Says",
-      "link": "https://decrypt.co/384218/could-ai-break-bitcoin-not-yet-research-firm-k33-says",
-      "source": "Decrypt",
-      "weight": 2,
-      "date": "2026-11-27T20:46:02.000Z",
-      "summary": "A draft AI-assisted proof of the Riemann Hypothesis renewed worries about the math securing Bitcoin, but K33 says no cryptographic compromise has been demonstrated.",
-      "importance": "important"
-    },
-    {
-      "id": "https://decrypt.co/?p=384177",
-      "title": "4 Scary Bitcoin Charts That Suggest This Bear Market Is Different",
-      "link": "https://decrypt.co/384177/bitcoin-4-scary-charts-crypto-winter-bear-market",
-      "source": "Decrypt",
-      "weight": 2,
-      "date": "2026-11-27T19:46:02.000Z",
-      "summary": "Bitcoin is trading below several of its most popular long-term price models, breaking historical support levels that previously helped investors anticipate the cryptocurrency's eventual recovery from prolonged, painful bear markets.",
-      "importance": "important"
-    },
-    {
-      "id": "https://decrypt.co/?p=384154",
-      "title": "$7 Billion in Bitcoin Options Just Expired: Here’s What It Means",
-      "link": "https://decrypt.co/384154/7-billion-bitcoin-options-just-expired-what-it-means",
-      "source": "Decrypt",
-      "weight": 2,
-      "date": "2026-11-27T18:16:03.000Z",
-      "summary": "Bitcoin’s largest options expiry this month comes as traders increasingly seek protection against further losses, with some hedging against a potential drop to $40,000 before the end of the year.",
-      "importance": "important"
-    },
-    {
-      "id": "https://decrypt.co/?p=384174",
-      "title": "Hackers Hit US Air Force Cloud System Running Air-Defense and Munitions Data",
-      "link": "https://decrypt.co/384174/us-air-force-hack-cloud-system-air-defense-munitions-data",
-      "source": "Decrypt",
-      "weight": 2,
-      "date": "2026-11-27T17:43:29.000Z",
-      "summary": "The intrusion at Cloud One, discovered during a system upgrade, has prompted a Cyber Command damage assessment and disrupted the platform that runs air-defense radar feeds, munitions tracking and personnel data.",
-      "importance": "important"
-    },
-    {
-      "id": "https://decrypt.co/?p=384153",
-      "title": "Nvidia's Blackwell Chips Turn Up in China as Trump Floats Government Stake",
-      "link": "https://decrypt.co/384153/nvidias-blackwell-chips-turn-up-in-china-as-trump-floats-government-stake",
-      "source": "Decrypt",
-      "weight": 2,
-      "date": "2026-11-27T17:09:30.000Z",
-      "summary": "Banned Nvidia racks were found at a Shanghai data center tied to Alice Huang, as Trump said the U.S. could still take a stake in the firm.",
-      "importance": "important"
-    },
-    {
-      "id": "https://decrypt.co/?p=384138",
-      "title": "AI-Powered GTA 6 PC Ports Now Have Multiplayer as Modders Unlock 30 and 60 FPS",
-      "link": "https://decrypt.co/384138/ai-powered-gta-6-pc-ports-now-have-multiplayer-as-modders-unlock-30-and-60-fps",
-      "source": "Decrypt",
-      "weight": 2,
-      "date": "2026-11-27T16:21:40.000Z",
-      "summary": "Modders have added multiplayer to an unofficial PC port and unlocked higher frame rates on jailbroken consoles.",
-      "importance": "important"
-    },
-    {
       "id": "https://blog.bytebytego.com/p/limited-time-offer-all-in-one-interview-33c",
       "title": "⏳ LIMITED TIME OFFER: All in One Interview Prep Black Friday Sale",
       "link": "https://blog.bytebytego.com/p/limited-time-offer-all-in-one-interview-33c",
@@ -417,26 +527,6 @@
       "date": "2026-11-27T15:30:45.000Z",
       "summary": "Yearly Black Friday sale is now live!",
       "importance": "medium"
-    },
-    {
-      "id": "https://decrypt.co/?p=362597",
-      "title": "What's on the Ethereum Roadmap: Glamsterdam, Hegotá and Beyond",
-      "link": "https://decrypt.co/resources/whats-on-ethereum-roadmap-glamsterdam-hegota-beyond",
-      "source": "Decrypt",
-      "weight": 2,
-      "date": "2026-11-27T13:50:04.000Z",
-      "summary": "Ethereum has rolled out a steady stream of upgrades since 2022. Here’s how those changes fit together—and what’s still ahead.",
-      "importance": "important"
-    },
-    {
-      "id": "https://decrypt.co/?p=384121",
-      "title": "Binance Fully Lifts Withdrawal Suspension Four Weeks After $6.4B Hack",
-      "link": "https://decrypt.co/384121/binance-fully-lifts-withdrawal-suspension-four-weeks-after-6-4b-hack",
-      "source": "Decrypt",
-      "weight": 2,
-      "date": "2026-11-27T13:24:17.000Z",
-      "summary": "Binance has restored all withdrawals after October's hack, as the U.S. says it has helped freeze, seize or return $2.9 billion of the funds.",
-      "importance": "important"
     },
     {
       "id": "https://simonwillison.net/2026/Nov/27/datasette-mcp/",
@@ -629,6 +719,16 @@
       "importance": "important"
     },
     {
+      "id": "https://simonwillison.net/2026/Nov/23/llm-glm/",
+      "title": "llm-glm 0.1",
+      "link": "https://simonwillison.net/2026/Nov/23/llm-glm/",
+      "source": "Simon Willison",
+      "weight": 1,
+      "date": "2026-11-23T20:19:15.000Z",
+      "summary": "Release: llm-glm 0.1 See my coverage of GLM 5.4 . Tags: llm , generative-ai , glm , ai , ai-in-china , llms",
+      "importance": "important"
+    },
+    {
       "id": "https://blog.bytebytego.com/p/doordash-dispatch-building-a-lightning",
       "title": "DoorDash Dispatch: Building a Lightning-Fast Delivery System",
       "link": "https://blog.bytebytego.com/p/doordash-dispatch-building-a-lightning",
@@ -669,6 +769,16 @@
       "importance": "important"
     },
     {
+      "id": "https://simonwillison.net/2026/Nov/23/datasette/",
+      "title": "datasette 1.0a44",
+      "link": "https://simonwillison.net/2026/Nov/23/datasette/",
+      "source": "Simon Willison",
+      "weight": 1,
+      "date": "2026-11-23T00:00:40.000Z",
+      "summary": "Release: datasette 1.0a44 Alpha release that settles a great deal of the outstanding JSON and internal APIs needed prior to the stable 1.0 release. Tags: datasette",
+      "importance": "important"
+    },
+    {
       "id": "https://simonwillison.net/2026/Nov/22/select-styling/",
       "title": "Select Styling Specimens",
       "link": "https://simonwillison.net/2026/Nov/22/select-styling/",
@@ -676,16 +786,6 @@
       "weight": 1,
       "date": "2026-11-22T19:45:06.000Z",
       "summary": "Tool: Select Styling Specimens I got frustrated at how HTML &lt;select&gt; boxes default to looking different in different browsers, and are (I think) quite ugly in Chrome: So I had Claude Fable 5.2 build me this page showing all of the ways they can be styled: Build an HTML page that shows all of the ways a select box can be styled, I plan to take screenshots in every desktop and mobile browser A",
-      "importance": "medium"
-    },
-    {
-      "id": "https://simonwillison.net/2026/Nov/21/muru/",
-      "title": "Muru",
-      "link": "https://simonwillison.net/2026/Nov/21/muru/",
-      "source": "Simon Willison",
-      "weight": 1,
-      "date": "2026-11-21T23:56:28.000Z",
-      "summary": "Muru Graham Dumpleton started mod_wsgi 20 years ago, and has been thinking about the ideal way to serve Python web applications in production ever since. Muru is his new, AI-assisted Rust server that aims to provide the best possible tools for running ASGI and WSGI Python apps both in development and production. As he did with wrapture , he's been publishing an extraordinarily detailed account of ",
       "importance": "medium"
     },
     {
@@ -719,46 +819,6 @@
       "importance": "important"
     },
     {
-      "id": "https://simonwillison.net/2026/Nov/20/ravi-vakil/",
-      "title": "Quoting Ravi Vakil",
-      "link": "https://simonwillison.net/2026/Nov/20/ravi-vakil/",
-      "source": "Simon Willison",
-      "weight": 1,
-      "date": "2026-11-20T19:21:49.000Z",
-      "summary": "Alessandro Masullo has a proposed proof of [Generalized Riemann Hypothesis], and Brian Conrad has been looking closely at it for months and gave extensive feedback which is being incorporated, and it is so far looking good. It is all human, with no AI. The hope was to bring Alessandro to Stanford for a year to polish the writing and then announce it after running it by enough people. Now it seems ",
-      "importance": "important"
-    },
-    {
-      "id": "https://simonwillison.net/2026/Nov/20/levent-alpoge/",
-      "title": "Quoting Levent Alpöge",
-      "link": "https://simonwillison.net/2026/Nov/20/levent-alpoge/",
-      "source": "Simon Willison",
-      "weight": 1,
-      "date": "2026-11-20T16:30:48.000Z",
-      "summary": "I believe I have, working with Claude, discovered a proof of the Riemann Hypothesis. In fact, the method easily extends much further, resolving the so-called Generalized Riemann Hypothesis, and I expect, with more time, the Extended Riemann Hypothesis too. Claude and I have also formalized the arguments without assumptions. It is natural to feel that this is an end, in my case a loss of a principa",
-      "importance": "medium"
-    },
-    {
-      "id": "https://simonwillison.net/2026/Nov/20/llm-gemini/",
-      "title": "llm-gemini 0.38.1",
-      "link": "https://simonwillison.net/2026/Nov/20/llm-gemini/",
-      "source": "Simon Willison",
-      "weight": 1,
-      "date": "2026-11-20T03:01:57.000Z",
-      "summary": "Release: llm-gemini 0.38.1 Gemini 4 Carbon only supports low , medium and high reasoning levels - but Gemini 4 Hydrogen and Gemini 4 Neon both have an extra xhigh level. I missed that when I added those models to the llm-gemini plugin, which is now fixed in this dot release. The xhigh setting for Hydrogen makes a significant difference. I updated my Gemini 4 comparison grid - note how Hydrogen at ",
-      "importance": "important"
-    },
-    {
-      "id": "https://simonwillison.net/2026/Nov/20/token-fraud-is-here-and-its-bad/",
-      "title": "Token fraud is here and it’s BAD (YouTube)",
-      "link": "https://simonwillison.net/2026/Nov/20/token-fraud-is-here-and-its-bad/",
-      "source": "Simon Willison",
-      "weight": 1,
-      "date": "2026-11-20T02:49:57.000Z",
-      "summary": "Token fraud is here and it’s BAD (YouTube) Claire Vo runs ChatPRD , an AI platform that helps product managers \"turn an idea into a spec\". The product has been live since the GPT-4 era, and Claire has been building it in public for much of that time. In this YouTube video (see also the accompanying Twitter post ) Claire describes the flood of token fraud she has seen from groups abusing the produc",
-      "importance": "important"
-    },
-    {
       "id": "01M7V6MST3Z48AB8DBH1WGS8EX",
       "title": "nginx2root: Five new nginx vulnerabilities, and how Cloudflare protects origins from the worst of them",
       "link": "https://blog.cloudflare.com/nginx2root/",
@@ -766,16 +826,6 @@
       "weight": 1,
       "date": "2026-11-20T01:58:29.000Z",
       "summary": "Five memory corruption bugs in nginx, called nginx2root, can let an unauthenticated attacker run code on a server. Here’s how they work, and why origins behind Cloudflare's proxy are shielded from the most serious of these bugs.",
-      "importance": "important"
-    },
-    {
-      "id": "https://simonwillison.net/2026/Nov/19/postgresql-19/",
-      "title": "PostgreSQL 19 Released",
-      "link": "https://simonwillison.net/2026/Nov/19/postgresql-19/",
-      "source": "Simon Willison",
-      "weight": 1,
-      "date": "2026-11-19T20:43:57.000Z",
-      "summary": "PostgreSQL 19 Released Most years PostgreSQL ships a new release in September, but this year's release came two months later thanks mainly to the flurry of issues that the PostgreSQL team needed to address as part of the ongoing AI-reported vulnerability apocalypse. This release was definitely worth the wait. My favorite new feature is this one: For applications that send reads to standbys, Postgr",
       "importance": "important"
     },
     {
@@ -809,16 +859,6 @@
       "importance": "medium"
     },
     {
-      "id": "https://simonwillison.net/2026/Nov/18/llm-gemini/",
-      "title": "llm-gemini 0.38",
-      "link": "https://simonwillison.net/2026/Nov/18/llm-gemini/",
-      "source": "Simon Willison",
-      "weight": 1,
-      "date": "2026-11-18T23:59:20.000Z",
-      "summary": "Release: llm-gemini 0.38 Today Google introduced Gemini 4 Neon . I wrote recently about how confusing the pricing for the Gemini 4 series was - Neon has somehow made this even worse. Previously the Gemini 4 lineup was Hydrogen, Argon, and Carbon - where Argon and Carbon were the same price , and Hydrogen was 3/4 of that price now but will be 1/4 of that price when the other two double an 1st Decem",
-      "importance": "important"
-    },
-    {
       "id": "01M7R89D5X67THE8N5T2YSWARZ",
       "title": "An updated Clairic and Clairic-flash are now open-weight, from the new Workers AI Superintelligence team",
       "link": "https://blog.cloudflare.com/open-clairic/",
@@ -837,16 +877,6 @@
       "date": "2026-11-18T18:08:52.000Z",
       "summary": "CodeRabbit CEO Harjot Gill explains how he shipped over 5,000 pull requests in a month, why he believes human code review is dead, and what he gets from spending $250,000 a month on AI.",
       "importance": "medium"
-    },
-    {
-      "id": "https://simonwillison.net/2026/Nov/18/datasette-arrows/",
-      "title": "datasette-arrows 0.1a0",
-      "link": "https://simonwillison.net/2026/Nov/18/datasette-arrows/",
-      "source": "Simon Willison",
-      "weight": 1,
-      "date": "2026-11-18T17:09:59.000Z",
-      "summary": "Release: datasette-arrows 0.1a0 Datasette 1.0a43 added the ability for plugins to implement streaming export formats. Datasette core supports streaming CSV and TSV - you can export millions of lines of data from a table without needing to load it all into memory, because those two file formats support streaming data in chunks. The register_output_renderer() plugin hook can now be used to implement",
-      "importance": "important"
     },
     {
       "id": "https://blog.bytebytego.com/p/evals-for-ai-engineers",
@@ -1179,16 +1209,6 @@
       "importance": "medium"
     },
     {
-      "id": "https://blog.bytebytego.com/p/the-hidden-work-behind-every-database",
-      "title": "The Hidden Work Behind Every Database Request",
-      "link": "https://blog.bytebytego.com/p/the-hidden-work-behind-every-database",
-      "source": "ByteByteGo",
-      "weight": 0,
-      "date": "2026-11-05T16:31:07.000Z",
-      "summary": "Read amplification, write amplification, and space amplification show the differences between logical work and physical cost.",
-      "importance": "medium"
-    },
-    {
       "id": "https://newsletter.pragmaticengineer.com/p/scaling-slack-and-github-with-maude",
       "title": "Scaling Slack and GitHub with Maude Lemaire",
       "link": "https://newsletter.pragmaticengineer.com/p/scaling-slack-and-github-with-maude",
@@ -1416,16 +1436,6 @@
       "weight": 1,
       "date": "2026-10-14T17:06:56.000Z",
       "summary": "Uber Distinguished Engineer Uday Kiran Medisetty shares how Uber builds internal developer tools, integrates AI agents into engineering workflows, and measures their impact on productivity.",
-      "importance": "medium"
-    },
-    {
-      "id": "https://newsletter.pragmaticengineer.com/p/building-resilient-systems",
-      "title": "Building resilient AI-powered software, and planning for when things go wrong",
-      "link": "https://newsletter.pragmaticengineer.com/p/building-resilient-systems",
-      "source": "Pragmatic Engineer",
-      "weight": 1,
-      "date": "2026-10-13T16:03:33.000Z",
-      "summary": "How to handle uncertainty with AI vendors and disaster recovery (DR) approaches to consider. An excerpt from the book Building Resilient Distributed Systems by Sam Newman",
       "importance": "medium"
     },
     {
@@ -2286,16 +2296,6 @@
       "weight": 1,
       "date": "2025-08-20T04:56:35.000Z",
       "summary": "Frontier model training has pushed GPUs and AI systems to their absolute limits, making cost, efficiency, power, performance per TCO, and reliability central to the discussion on effective training. The Hopper vs Blackwell comparisons are not as simple as Nvidia would have you believe. In this report, we will start by present the results of […]",
-      "importance": "medium"
-    },
-    {
-      "id": "http://brooker.co.za/blog/2025/08/15/dynamo-dynamodb-dsql",
-      "title": "Dynamo, DynamoDB, and Aurora DSQL",
-      "link": "http://brooker.co.za/blog/2025/08/15/dynamo-dynamodb-dsql.html",
-      "source": "Marc Brooker",
-      "weight": 0,
-      "date": "2025-08-15T00:00:00.000Z",
-      "summary": "Dynamo, DynamoDB, and Aurora DSQL Names are hard, ok? People often ask me about the architectural relationship between Amazon Dynamo (as described in the classic 2007 SOSP paper), Amazon DynamoDB (the serverless distributed NoSQL database from AWS), and Aurora DSQL (the serverless distributed SQL database from AWS). There’s a ton to say on the topic, but I’ll start off on comparing how the systems",
       "importance": "medium"
     },
     {
