@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T07:40:05.914Z",
+  "generatedAt": "2026-12-04T20:35:08.453Z",
   "count": 290,
   "sources": [
     "Decrypt",
@@ -18,6 +18,116 @@
     "Chips and Cheese"
   ],
   "items": [
+    {
+      "id": "https://decrypt.co/?p=384602",
+      "title": "Cathie Wood’s ARK Buys $37 Million in Crypto Stocks, Bitcoin ETF as Market Crashes",
+      "link": "https://decrypt.co/384602/cathie-woods-ark-buys-37-million-crypto-stocks-bitcoin-etf",
+      "source": "Decrypt",
+      "weight": 2,
+      "date": "2026-12-04T20:06:06.000Z",
+      "summary": "ARK Invest increased its exposure to Coinbase, Circle, and Bitcoin as fears over advances in cryptography sent crypto markets tumbling and developers accelerated plans for a quantum-resistant upgrade.",
+      "importance": "important"
+    },
+    {
+      "id": "https://simonwillison.net/2026/Dec/4/november/",
+      "title": "November sponsors-only newsletter",
+      "link": "https://simonwillison.net/2026/Dec/4/november/",
+      "source": "Simon Willison",
+      "weight": 1,
+      "date": "2026-12-04T18:48:52.000Z",
+      "summary": "I just sent the November edition of my sponsors-only monthly newsletter . If you are a sponsor (or start a sponsorship now) you can access it here . This month: LLM inflection points at AIE Code Summit Engineering impact of LLMs on Lenny's Podcast My month of Claude Fable 5.2 External sandboxing for coding agents Claude helped solve the Riemann hypothesis Model releases in November My October news",
+      "importance": "important"
+    },
+    {
+      "id": "https://decrypt.co/?p=384578",
+      "title": "Bitcoin Crashes Below $50K as Crypto Fear Hits Record Low: What's Next?",
+      "link": "https://decrypt.co/384578/bitcoin-price-crashes-below-50k-crypto-fear-hits-record-low",
+      "source": "Decrypt",
+      "weight": 2,
+      "date": "2026-12-04T18:44:59.000Z",
+      "summary": "Bitcoin has lost more than 60% of its value since its all-time high, as cryptographic security fears and deteriorating macroeconomic conditions deepen an already brutal crypto winter.",
+      "importance": "important"
+    },
+    {
+      "id": "https://decrypt.co/?p=384573",
+      "title": "Elon Musk Says Bitcoin Faces 'No Immediate Risk' From AI as Crypto Security Fears Mount",
+      "link": "https://decrypt.co/384573/elon-muskbitcoin-faces-no-immediate-risk-ai-crypto-security-fears",
+      "source": "Decrypt",
+      "weight": 2,
+      "date": "2026-12-04T18:15:47.000Z",
+      "summary": "Tesla CEO Elon Musk defended Bitcoin’s long-term prospects after warnings about AI’s ability to compromise cryptography sent the cryptocurrency market tumbling to its lowest levels in more than two years.",
+      "importance": "important"
+    },
+    {
+      "id": "https://decrypt.co/?p=384571",
+      "title": "Mark Cuban Turns Bearish on Bitcoin, But Holds Millions 'Just in Case'",
+      "link": "https://decrypt.co/384571/mark-cuban-bearish-bitcoin-holds-millions-just-in-case",
+      "source": "Decrypt",
+      "weight": 2,
+      "date": "2026-12-04T17:36:03.000Z",
+      "summary": "The billionaire investor says crypto never delivered the apps he expected, but he's keeping a smaller stake in case he's wrong.",
+      "importance": "important"
+    },
+    {
+      "id": "https://decrypt.co/?p=384555",
+      "title": "Google to Block Certain Elliptic Curve Cryptography Certificates: What It Means for Bitcoin",
+      "link": "https://decrypt.co/384555/google-block-elliptic-curve-cryptography-what-means-bitcoin",
+      "source": "Decrypt",
+      "weight": 2,
+      "date": "2026-12-04T16:57:10.000Z",
+      "summary": "Google plans to stop trusting certain digital certificates in March as quantum fears rattle crypto markets. Bitcoin uses a different mathematical curve with the same underlying digital signature algorithm.",
+      "importance": "important"
+    },
+    {
+      "id": "https://blog.bytebytego.com/p/were-hiring-at-bytebytego",
+      "title": "We're hiring at ByteByteGo",
+      "link": "https://blog.bytebytego.com/p/were-hiring-at-bytebytego",
+      "source": "ByteByteGo",
+      "weight": 0,
+      "date": "2026-12-04T16:02:11.000Z",
+      "summary": "We’re hiring at ByteByteGo!",
+      "importance": "medium"
+    },
+    {
+      "id": "https://decrypt.co/?p=384551",
+      "title": "Standard Chartered Halves Long-Term Bitcoin Forecasts Over AI, Quantum Risks",
+      "link": "https://decrypt.co/384551/standard-chartered-halves-long-term-bitcoin-forecasts-over-ai-quantum-risks",
+      "source": "Decrypt",
+      "weight": 2,
+      "date": "2026-12-04T15:45:42.000Z",
+      "summary": "The bank now sees Bitcoin ending 2026 at $60,000, as holders lock in what Glassnode called \"the largest capitulation day ever.\"",
+      "importance": "important"
+    },
+    {
+      "id": "https://decrypt.co/?p=384548",
+      "title": "Morning Minute: Bitcoin Core Developers Promise Quantum Proposals by End of January",
+      "link": "https://decrypt.co/384548/morning-minute-bitcoin-core-developers-promise-quantum-proposals-by-end-of-january",
+      "source": "Decrypt",
+      "weight": 2,
+      "date": "2026-12-04T13:17:47.000Z",
+      "summary": "The NSA forced Bitcoin core devs' hands, now moving up their post quantum timeline; plus Vitalik, Justin Drake and Brian Armstrong weigh in.",
+      "importance": "important"
+    },
+    {
+      "id": "https://decrypt.co/?p=384545",
+      "title": "Metaplanet Could Sell 15% of Its Bitcoin, Ditches 100,000 BTC Target",
+      "link": "https://decrypt.co/384545/metaplanet-could-sell-15-of-its-bitcoin-ditches-100000-btc-target",
+      "source": "Decrypt",
+      "weight": 2,
+      "date": "2026-12-04T12:27:35.000Z",
+      "summary": "The Tokyo-listed Bitcoin treasury firm says it may sell part of its stack to fund share buybacks, as Bitcoin slumps to two-year lows.",
+      "importance": "important"
+    },
+    {
+      "id": "https://decrypt.co/?p=384542",
+      "title": "'What Was the First Clue, Sherlock?': Senators Grill Jensen Huang Over China Chips",
+      "link": "https://decrypt.co/384542/what-was-the-first-clue-sherlock-senators-grill-jensen-huang-over-china-chips",
+      "source": "Decrypt",
+      "weight": 2,
+      "date": "2026-12-04T10:36:15.000Z",
+      "summary": "Nvidia's CEO conceded chips were being smuggled into China, as Elizabeth Warren accused him of lying to Congress and Trump hedged his support.",
+      "importance": "important"
+    },
     {
       "id": "https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry/",
       "title": "Creating tables and data entry in Datasette (Datasette Advent Day 3)",
@@ -319,26 +429,6 @@
       "importance": "important"
     },
     {
-      "id": "https://decrypt.co/?p=384432",
-      "title": "You've Been Served: Binance Sends Court Orders to Hackers Using Bitcoin Dust",
-      "link": "https://decrypt.co/384432/binance-sends-court-orders-hackers-using-bitcoin-dust",
-      "source": "Decrypt",
-      "weight": 2,
-      "date": "2026-12-02T17:36:03.000Z",
-      "summary": "The crypto exchange used tiny Bitcoin transactions to deliver legal notices to thousands of addresses linked to its October hack, but a court order cannot move the stolen coins itself.",
-      "importance": "important"
-    },
-    {
-      "id": "https://decrypt.co/?p=384419",
-      "title": "Bitcoin Slips Below $60K as Extreme Fear Persists and Fed Rate Hike Looms",
-      "link": "https://decrypt.co/384419/bitcoin-price-slips-extreme-fear-persists-fed-rate-hike-looms",
-      "source": "Decrypt",
-      "weight": 2,
-      "date": "2026-12-02T17:06:03.000Z",
-      "summary": "Bitcoin slipped below $60,000 as Treasury yields climbed above 5%, while onchain data suggests that investors may be approaching capitulation without a clear sign of a sustained recovery just yet.",
-      "importance": "important"
-    },
-    {
       "id": "https://newsletter.pragmaticengineer.com/p/how-ramp-builds-with-ai",
       "title": "How Ramp builds with AI",
       "link": "https://newsletter.pragmaticengineer.com/p/how-ramp-builds-with-ai",
@@ -347,16 +437,6 @@
       "date": "2026-12-02T16:56:36.000Z",
       "summary": "Ramp’s CTO and Head of Applied AI explain how the fintech built its own coding agent, automated code review, and turned internal AI tools into products.",
       "importance": "medium"
-    },
-    {
-      "id": "https://decrypt.co/?p=384417",
-      "title": "Why GTA 6's Unofficial PC Ports Only Run Well on High-End Machines",
-      "link": "https://decrypt.co/384417/why-gta-6s-unofficial-pc-ports-only-run-well-on-high-end-machines",
-      "source": "Decrypt",
-      "weight": 2,
-      "date": "2026-12-02T16:41:10.000Z",
-      "summary": "Amateur vibe coders have GTA 6 running on PC, but only on top-end rigs. Developers say real optimization could take much longer.",
-      "importance": "important"
     },
     {
       "id": "https://blog.bytebytego.com/p/how-llms-see-a-picture",
@@ -379,36 +459,6 @@
       "importance": "medium"
     },
     {
-      "id": "https://decrypt.co/?p=384414",
-      "title": "Morning Minute: Amazon and Google Release Open-Sourced Frontier AI on the Same Day",
-      "link": "https://decrypt.co/384414/morning-minute-amazon-and-google-release-open-sourced-frontier-ai-on-the-same-day",
-      "source": "Decrypt",
-      "weight": 2,
-      "date": "2026-12-02T13:33:23.000Z",
-      "summary": "Both companies are opting to go open-source, with Amazon focused on agentic coding and Google focused on curing cancer.",
-      "importance": "important"
-    },
-    {
-      "id": "https://decrypt.co/?p=384410",
-      "title": "FBI Warns Fake European VCs Are Luring US Startups Into Crypto Scams",
-      "link": "https://decrypt.co/384410/fbi-warns-fake-european-vcs-are-luring-us-startups-into-crypto-scams",
-      "source": "Decrypt",
-      "weight": 2,
-      "date": "2026-12-02T11:56:48.000Z",
-      "summary": "Scammers posing as venture capitalists spend months negotiating deals, then ask founders in Europe to prove they hold crypto, the FBI said.",
-      "importance": "important"
-    },
-    {
-      "id": "https://decrypt.co/?p=384406",
-      "title": "OCC to 'Look Into' World Liberty's USD1 Depeg, Comptroller Tells Congress",
-      "link": "https://decrypt.co/384406/occ-to-look-into-world-libertys-usd1-depeg-comptroller-tells-congress",
-      "source": "Decrypt",
-      "weight": 2,
-      "date": "2026-12-02T10:53:15.000Z",
-      "summary": "Jonathan Gould said the regulator would examine the Trump-linked stablecoin's slide to $0.94, as lawmakers also questioned its bank charter.",
-      "importance": "important"
-    },
-    {
       "id": "https://simonwillison.net/2026/Dec/1/large-csv-imports-in-datasette-datasette-advent-day-1/",
       "title": "Large CSV imports in Datasette (Datasette Advent Day 1)",
       "link": "https://simonwillison.net/2026/Dec/1/large-csv-imports-in-datasette-datasette-advent-day-1/",
@@ -429,16 +479,6 @@
       "importance": "important"
     },
     {
-      "id": "https://decrypt.co/?p=384375",
-      "title": "OpenAI Wants to Limit How Much Smarter AI Can Get Than Humans",
-      "link": "https://decrypt.co/384375/openai-wants-limit-how-much-smarter-ai-than-humans",
-      "source": "Decrypt",
-      "weight": 2,
-      "date": "2026-12-01T22:36:03.000Z",
-      "summary": "The ChatGPT maker wants AI labs to agree on how far machines can surpass human intelligence and prove they can keep them under control before building even more powerful models.",
-      "importance": "important"
-    },
-    {
       "id": "https://simonwillison.net/2026/Dec/1/ty/",
       "title": "ty 1.0",
       "link": "https://simonwillison.net/2026/Dec/1/ty/",
@@ -447,26 +487,6 @@
       "date": "2026-12-01T21:53:09.000Z",
       "summary": "ty 1.0 Astral's fast type checker for Python has hit 1.0, and they now \"recommend it for production use\". ty is now the default and most widely-deployed type checker at OpenAI, providing coverage for many millions of lines of critical Python. Internally, migrating to ty resulted in a median 24x speedup and 73% reduction in peak memory usage . It has built-in support for Django provided the django-",
       "importance": "medium"
-    },
-    {
-      "id": "https://decrypt.co/?p=384382",
-      "title": "Amazon Unveils Ergo, a Massive Open AI Model for Agentic Coding",
-      "link": "https://decrypt.co/384382/amazon-unveils-ergo-massive-open-ai-model-agentic-coding",
-      "source": "Decrypt",
-      "weight": 2,
-      "date": "2026-12-01T21:46:03.000Z",
-      "summary": "Amazon’s new frontier model targets software engineering and autonomous workflows, offering open weights and high-speed inference on AWS Trainium3.",
-      "importance": "important"
-    },
-    {
-      "id": "https://decrypt.co/?p=384379",
-      "title": "Nvidia’s Jensen Huang Tells Congress He Didn’t Believe Alice Huang Was a Chinese Spy",
-      "link": "https://decrypt.co/384379/nvidia-jensen-huang-congress-didnt-believe-alice-huang-was-chinese-spy",
-      "source": "Decrypt",
-      "weight": 2,
-      "date": "2026-12-01T20:57:25.000Z",
-      "summary": "In his first congressional appearance since being ousted and reinstated, the Nvidia CEO testified under oath that he never knowingly gave Alice Huang sensitive information.",
-      "importance": "important"
     },
     {
       "id": "https://simonwillison.net/2026/Dec/1/at-protocol-spaces/",
@@ -817,16 +837,6 @@
       "date": "2026-11-24T03:45:57.000Z",
       "summary": "Release: datasette-agent 0.7a1 A small improvement to Datasette Agent : chat sessions could already open an iframe side panel that could then navigate to different pages. This version improves navigation by fragment hashes, for deeper integration with other Datasette plugins that update fragment hashes when the user interacts with the plugin in a way that changes state. I built this in order to fi",
       "importance": "important"
-    },
-    {
-      "id": "https://simonwillison.net/2026/Nov/23/glm-54/",
-      "title": "GLM-5.4: Toward Generalized Coding with Our First Loop Transformer",
-      "link": "https://simonwillison.net/2026/Nov/23/glm-54/",
-      "source": "Simon Willison",
-      "weight": 1,
-      "date": "2026-11-23T23:40:49.000Z",
-      "summary": "GLM-5.4: Toward Generalized Coding with Our First Loop Transformer GLM 5.4 is now available from Chinese AI lab Z.ai. It's their first model to use a looped transformer architecture, which they describe like this: In a standard Transformer, each layer runs once per forward pass. In a Loop Transformer, a group of weight-shared layers runs for multiple iterations, refining the hidden states from the",
-      "importance": "medium"
     },
     {
       "id": "https://blog.bytebytego.com/p/doordash-dispatch-building-a-lightning",
@@ -1186,16 +1196,6 @@
       "weight": 1,
       "date": "2026-11-10T17:00:10.000Z",
       "summary": "Hello you fine Internet folks,",
-      "importance": "medium"
-    },
-    {
-      "id": "https://blog.bytebytego.com/p/how-github-used-ai-to-port-copilot",
-      "title": "How GitHub Used AI to Port Copilot From TypeScript to Rust in Record Time",
-      "link": "https://blog.bytebytego.com/p/how-github-used-ai-to-port-copilot",
-      "source": "ByteByteGo",
-      "weight": 0,
-      "date": "2026-11-10T16:30:55.000Z",
-      "summary": "In this article, we’ll look at how this porting was done and the learnings along the way.",
       "importance": "medium"
     },
     {
