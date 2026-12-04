@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T06:47:05.475Z",
+  "generatedAt": "2026-12-04T07:40:05.914Z",
   "count": 290,
   "sources": [
     "Decrypt",
@@ -18,6 +18,206 @@
     "Chips and Cheese"
   ],
   "items": [
+    {
+      "id": "https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry/",
+      "title": "Creating tables and data entry in Datasette (Datasette Advent Day 3)",
+      "link": "https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry/",
+      "source": "Simon Willison",
+      "weight": 1,
+      "date": "2026-12-03T23:59:21.000Z",
+      "summary": "Creating tables and data entry in Datasette (Datasette Advent Day 3) Today's video covers creating tables in Datasette, inserting and updating data, altering tables, and setting up foreign key and many-to-many relationships. It also features the new ability to set the \"label column\" for a table ( added in Datasette 1.0a47 ), so that when that table is included in a relationship Datasette knows whi",
+      "importance": "medium"
+    },
+    {
+      "id": "https://decrypt.co/?p=384540",
+      "title": "Your Coins Are Fine? OpenAI and Anthropic Haven’t Broken RSA Encryption: Report",
+      "link": "https://decrypt.co/384540/your-coins-are-fine-openai-anthropic-havent-broken-encryption",
+      "source": "Decrypt",
+      "weight": 2,
+      "date": "2026-12-03T22:06:03.000Z",
+      "summary": "New disclosures from OpenAI and Anthropic sparked a global encryption scare, but people briefed on the findings say RSA-2048 remains intact.",
+      "importance": "important"
+    },
+    {
+      "id": "https://decrypt.co/?p=384535",
+      "title": "'Code Red': Coinbase CEO Orders Employees to Accelerate Post-Quantum Protections",
+      "link": "https://decrypt.co/384535/code-red-coinbase-ceo-orders-employees-accelerate-post-quantum",
+      "source": "Decrypt",
+      "weight": 2,
+      "date": "2026-12-03T21:16:02.000Z",
+      "summary": "Coinbase is making quantum-resistant security its top priority after a U.S. intelligence warning rattled crypto markets, despite CEO Brian Armstrong saying customer assets face no immediate threat from recent discoveries.",
+      "importance": "important"
+    },
+    {
+      "id": "https://decrypt.co/?p=384534",
+      "title": "Zcash Pumps as Bitcoin Crashes, With a Quantum-Safe Upgrade Due in Weeks",
+      "link": "https://decrypt.co/384534/zcash-pumps-bitcoin-crashes-quantum-safe-upgrade",
+      "source": "Decrypt",
+      "weight": 2,
+      "date": "2026-12-03T20:36:28.000Z",
+      "summary": "Zakura’s proposed “Bonsai” signature scheme, which developers reached broad consensus to deploy in December, sent ZEC up 17% even as Bitcoin plunged to a multi-year low on the same quantum fears.",
+      "importance": "important"
+    },
+    {
+      "id": "https://decrypt.co/?p=384526",
+      "title": "Elon Musk Says Bitcoin Is 'Safe for Now': What Does That Mean Exactly?",
+      "link": "https://decrypt.co/384526/elon-musk-bitcoin-safe-for-now-what-does-that-mean-exactly",
+      "source": "Decrypt",
+      "weight": 2,
+      "date": "2026-12-03T19:38:02.000Z",
+      "summary": "A cryptic tweet from Elon Musk followed warnings from the U.S. government and tech giants about cryptography. Here's what is known about the potential threat to Bitcoin and its security.",
+      "importance": "important"
+    },
+    {
+      "id": "https://simonwillison.net/2026/Dec/3/datasette-graphql/",
+      "title": "datasette-graphql 3.1a0",
+      "link": "https://simonwillison.net/2026/Dec/3/datasette-graphql/",
+      "source": "Simon Willison",
+      "weight": 1,
+      "date": "2026-12-03T19:04:57.000Z",
+      "summary": "Release: datasette-graphql 3.1a0 The most notable features in this release for the Datasette GraphQL API endpoint plugin: GraphQL queries now run as the signed-in actor, so they work on instances and tables that require authentication - whether the actor signed in with a cookie or an API token. #97 Upgraded the bundled GraphiQL from 1.5.1 to 4.1.2. #106 GraphiQL now sends queries to the correct en",
+      "importance": "important"
+    },
+    {
+      "id": "https://decrypt.co/?p=384505",
+      "title": "What Is Lattice-Based Cryptography? Inside Post-Quantum Security",
+      "link": "https://decrypt.co/resources/what-is-lattice-based-cryptography-inside-post-quantum-security",
+      "source": "Decrypt",
+      "weight": 2,
+      "date": "2026-12-03T18:36:02.000Z",
+      "summary": "Lattice-based cryptography underpins new standards built to resist quantum computers. Here's how it works and why AI put it in the spotlight.",
+      "importance": "important"
+    },
+    {
+      "id": "https://decrypt.co/?p=384507",
+      "title": "Satoshi-Era Bitcoin Stirs: Oldest-Ever Dormant Coins Move as Market Panics",
+      "link": "https://decrypt.co/384507/satoshi-era-bitcoin-stirs-oldest-ever-dormant-coins-move",
+      "source": "Decrypt",
+      "weight": 2,
+      "date": "2026-12-03T18:04:54.000Z",
+      "summary": "Early Bitcoin mining rewards worth $47 million moved Thursday, but Galaxy Research identified a common link among the wallets that has nothing to do with advances in AI.",
+      "importance": "important"
+    },
+    {
+      "id": "https://newsletter.pragmaticengineer.com/p/the-pulse-new-gig-offers-devs-150",
+      "title": "The Pulse: new gig offers devs $150-$250p/h to train AI models",
+      "link": "https://newsletter.pragmaticengineer.com/p/the-pulse-new-gig-offers-devs-150",
+      "source": "Pragmatic Engineer",
+      "weight": 1,
+      "date": "2026-12-03T17:20:57.000Z",
+      "summary": "Also: is it the end of the IDE as a mainstream dev tool? Google bans the account of a dev who just wanted to use Antigravity, and more",
+      "importance": "medium"
+    },
+    {
+      "id": "https://decrypt.co/?p=384492",
+      "title": "Bitcoin Crashes to Two-Year Low: It’s Not Just AI and Quantum Fears",
+      "link": "https://decrypt.co/384492/bitcoin-price-crashes-two-year-low-ai-quantum-fears",
+      "source": "Decrypt",
+      "weight": 2,
+      "date": "2026-12-03T16:58:47.000Z",
+      "summary": "Bitcoin is suffering its sharpest daily sell-off in four years, breaking a historically significant support zone even as long-term holders accumulate at levels not seen since the FTX collapse.",
+      "importance": "important"
+    },
+    {
+      "id": "https://decrypt.co/?p=384485",
+      "title": "This Week, Crypto Remembered What Its Name Means",
+      "link": "https://decrypt.co/384485/this-week-crypto-remembered-what-its-name-means",
+      "source": "Decrypt",
+      "weight": 2,
+      "date": "2026-12-03T16:31:02.000Z",
+      "summary": "StarkWare CEO Eli Ben-Sasson on what Anthropic's lattice research and the NSA's warning mean for the field crypto is named after.",
+      "importance": "important"
+    },
+    {
+      "id": "https://blog.bytebytego.com/p/workflows-and-durable-execution-beyond",
+      "title": "Workflows and Durable Execution: Beyond Request-Response",
+      "link": "https://blog.bytebytego.com/p/workflows-and-durable-execution-beyond",
+      "source": "ByteByteGo",
+      "weight": 0,
+      "date": "2026-12-03T16:30:44.000Z",
+      "summary": "In this article, we’ll look at these types of processes in detail.",
+      "importance": "medium"
+    },
+    {
+      "id": "https://decrypt.co/?p=384023",
+      "title": "Polygon Brings Its Cross-Border Payments Stack to Coinbase’s Base",
+      "link": "https://decrypt.co/384023/polygon-cross-border-payments-stack-coinbase-base",
+      "source": "Decrypt",
+      "weight": 2,
+      "date": "2026-12-03T14:01:03.000Z",
+      "summary": "Businesses paying sellers abroad can now send USDC on Base or deliver local currency to bank accounts through a single integration, as Polygon extends its payments platform to the Coinbase-incubated network.",
+      "importance": "important"
+    },
+    {
+      "id": "https://decrypt.co/?p=384472",
+      "title": "ApeCoin Drops to Record Low After ApeChain Exploit Conjures 268M APE",
+      "link": "https://decrypt.co/384472/apecoin-drops-to-record-low-after-apechain-exploit-conjures-268m-ape",
+      "source": "Decrypt",
+      "weight": 2,
+      "date": "2026-12-03T13:52:44.000Z",
+      "summary": "An attacker doubled a balance of 1 APE 28 times in a single transaction, bridging out 138 million tokens before ApeChain was paused.",
+      "importance": "important"
+    },
+    {
+      "id": "https://decrypt.co/?p=384468",
+      "title": "Morning Minute: Bitcoin Plummets as The NSA Warns Post-Quantum Crypto Needed Now",
+      "link": "https://decrypt.co/384468/morning-minute-bitcoin-plummets-as-the-nsa-warns-post-quantum-crypto-needed-now",
+      "source": "Decrypt",
+      "weight": 2,
+      "date": "2026-12-03T13:19:41.000Z",
+      "summary": "Bitcoin has fallen 15% overnight to new multi-year lows in the wake of the latest warning about AI-powered threats to cryptography.",
+      "importance": "important"
+    },
+    {
+      "id": "01M8XVW93E0KAJH0HTD8QVZM69",
+      "title": "Project Quantum Leap: Cloudflare will be fully post-quantum in 2027",
+      "link": "https://blog.cloudflare.com/project-quantum-leap/",
+      "source": "Cloudflare Blog",
+      "weight": 1,
+      "date": "2026-12-03T12:13:29.000Z",
+      "summary": "Cloudflare spent almost a decade helping push the industry to post-quantum cryptography. Now that AI-accelerated research has made the move to post-quantum even more urgent we’ve moved our deadline to be fully post-quantum from 2029 to 2027.",
+      "importance": "medium"
+    },
+    {
+      "id": "https://decrypt.co/?p=384466",
+      "title": "Ethereum's Vitalik Buterin Criticizes 'Vagueposting' Over AI Threats to Cryptography",
+      "link": "https://decrypt.co/384466/vitalik-buterin-criticizes-vagueposting-over-ai-threats-to-cryptography",
+      "source": "Decrypt",
+      "weight": 2,
+      "date": "2026-12-03T11:28:20.000Z",
+      "summary": "The Ethereum co-founder said researchers should publish their findings openly, or at least say which algorithms are affected.",
+      "importance": "important"
+    },
+    {
+      "id": "https://decrypt.co/?p=384463",
+      "title": "Algorand Rallies Double-Digits as Fears of AI Threat to Encryption Rattle Crypto",
+      "link": "https://decrypt.co/384463/algorand-rallies-double-digits-as-fears-of-ai-threat-to-encryption-rattle-crypto",
+      "source": "Decrypt",
+      "weight": 2,
+      "date": "2026-12-03T11:11:40.000Z",
+      "summary": "ALGO rallied against a falling market after U.S. agencies and tech giants urged a faster switch to quantum-resistant cryptography.",
+      "importance": "important"
+    },
+    {
+      "id": "https://decrypt.co/?p=384455",
+      "title": "Bitcoin Plunges Double Digits as Big Tech Urges Switch to Post-Quantum Cryptography",
+      "link": "https://decrypt.co/384455/bitcoin-plunges-double-digits-as-big-tech-urges-switch-to-post-quantum-cryptography",
+      "source": "Decrypt",
+      "weight": 2,
+      "date": "2026-12-03T10:12:22.000Z",
+      "summary": "Bitcoin crashed by more than 11% on the day after tech giants and U.S. agencies urged a faster move to quantum-resistant encryption.",
+      "importance": "important"
+    },
+    {
+      "id": "https://decrypt.co/?p=384452",
+      "title": "'You Did This to Yourself': Four Brits Charged Over LA-Area Crypto Kidnapping",
+      "link": "https://decrypt.co/384452/you-did-this-to-yourself-four-brits-charged-over-la-area-crypto-kidnapping",
+      "source": "Decrypt",
+      "weight": 2,
+      "date": "2026-12-03T09:20:35.000Z",
+      "summary": "Prosecutors say the men pistol-whipped and tased a cash-for-crypto dealer, then raided his home. One is a fugitive believed to be in the UK.",
+      "importance": "important"
+    },
     {
       "id": "https://simonwillison.net/2026/Dec/3/matthew-prince/",
       "title": "Quoting Matthew Prince",
@@ -279,56 +479,6 @@
       "importance": "medium"
     },
     {
-      "id": "https://decrypt.co/?p=384377",
-      "title": "Binance Kept an Executive Who Moved Money Linked to Drug Traffickers for Over a Year: NYT",
-      "link": "https://decrypt.co/384377/binance-executive-moved-money-drug-traffickers-nyt",
-      "source": "Decrypt",
-      "weight": 2,
-      "date": "2026-12-01T20:36:03.000Z",
-      "summary": "José David Roa Santana traded hundreds of thousands of dollars with users sending funds to Tren de Aragua, the New York Times reported, yet Binance kept him on for more than a year after U.S. authorities flagged his account.",
-      "importance": "important"
-    },
-    {
-      "id": "https://decrypt.co/?p=384360",
-      "title": "Anthropic Found a Way to Break Cryptography. Here’s Why Nobody’s Panicking",
-      "link": "https://decrypt.co/384360/anthropic-break-cryptography-why-nobody-panicking",
-      "source": "Decrypt",
-      "weight": 2,
-      "date": "2026-12-01T20:16:02.000Z",
-      "summary": "Anthropic's AI found a theoretical attack on post-quantum crypto. But experts aren't worried... for now at least.",
-      "importance": "important"
-    },
-    {
-      "id": "https://decrypt.co/?p=384367",
-      "title": "Canada Detects Suspected AI-Powered Cyberattacks on Government Networks, Confirms Data Theft",
-      "link": "https://decrypt.co/384367/canada-detects-ai-powered-cyberattacks-government-networks",
-      "source": "Decrypt",
-      "weight": 2,
-      "date": "2026-12-01T19:36:03.000Z",
-      "summary": "Canadian authorities may temporarily shut down public services to patch security vulnerabilities as investigators assess the damage from suspected AI-assisted cyberattacks.",
-      "importance": "important"
-    },
-    {
-      "id": "https://decrypt.co/?p=384364",
-      "title": "Nvidia Takes Aim at the Frontier AI Race With Nemotron 4 Open Models",
-      "link": "https://decrypt.co/384364/nvidia-frontier-ai-race-nemotron-4-open-models",
-      "source": "Decrypt",
-      "weight": 2,
-      "date": "2026-12-01T18:06:51.000Z",
-      "summary": "The chipmaker is preparing a new generation of open AI models designed to compete with leading Chinese alternatives, promising faster performance and lower operating costs for businesses deploying autonomous AI agents.",
-      "importance": "important"
-    },
-    {
-      "id": "https://decrypt.co/?p=384358",
-      "title": "Anthropic’s Cryptography Breakthrough Turns Out to Be More Theory Than Real Life",
-      "link": "https://decrypt.co/384358/anthropic-cryptography-breakthrough-academic-theory",
-      "source": "Decrypt",
-      "weight": 2,
-      "date": "2026-12-01T17:00:54.000Z",
-      "summary": "After days of speculation about broken encryption, Anthropic published four research papers that pose no practical threat to existing security systems. We've seen this kind of AI research hype before.",
-      "importance": "important"
-    },
-    {
       "id": "https://blog.bytebytego.com/p/how-pinterest-built-llm-powered-search",
       "title": "How Pinterest Built LLM-Powered Search in 20 Languages With Minimal Training",
       "link": "https://blog.bytebytego.com/p/how-pinterest-built-llm-powered-search",
@@ -337,16 +487,6 @@
       "date": "2026-12-01T16:30:38.000Z",
       "summary": "In this article, we’ll try to understand the design behind this approach.",
       "importance": "medium"
-    },
-    {
-      "id": "https://decrypt.co/?p=384292",
-      "title": "Inside The Community Racing to Port GTA 6 to PC",
-      "link": "https://decrypt.co/384292/inside-the-community-racing-to-port-gta6-to-pc",
-      "source": "Decrypt",
-      "weight": 2,
-      "date": "2026-12-01T16:23:36.000Z",
-      "summary": "Welcome to Whiplash: the 100,000-member server racing to get GTA 6 running on PC, where the memes never stop.",
-      "importance": "important"
     },
     {
       "id": "https://newsletter.pragmaticengineer.com/p/inside-ramps-ai-transformation",
@@ -369,56 +509,6 @@
       "importance": "medium"
     },
     {
-      "id": "https://decrypt.co/?p=384288",
-      "title": "Fireblocks Pitches a Quantum-Safe Bitcoin Fix That Needs No Network Upgrade",
-      "link": "https://decrypt.co/384288/fireblocks-quantum-safe-bitcoin-fix-needs-no-network-upgrade",
-      "source": "Decrypt",
-      "weight": 2,
-      "date": "2026-12-01T14:01:03.000Z",
-      "summary": "Developed by researcher Oren Yomtov, the open-source technique cuts the cost of a quantum-safe Bitcoin transaction from about $60 to $3 and meets a NIST post-quantum benchmark—without any change to Bitcoin’s consensus rules.",
-      "importance": "important"
-    },
-    {
-      "id": "https://decrypt.co/?p=384302",
-      "title": "Morning Minute: Anthropic Publishes Its Incident Review and Crypto Is Safe",
-      "link": "https://decrypt.co/384302/morning-minute-anthropic-publishes-its-incident-review-and-crypto-is-safe",
-      "source": "Decrypt",
-      "weight": 2,
-      "date": "2026-12-01T13:21:13.000Z",
-      "summary": "The Cryptography Incident Review Group published its first statement and crypto as we know it is safe (for now).",
-      "importance": "important"
-    },
-    {
-      "id": "https://decrypt.co/?p=384300",
-      "title": "Jensen Huang to Face Congress Amid Reports Megaspeed Booked $13B for Nvidia Hardware",
-      "link": "https://decrypt.co/384300/jensen-huang-to-face-congress-amid-reports-megaspeed-booked-13b-for-nvidia-hardware",
-      "source": "Decrypt",
-      "weight": 2,
-      "date": "2026-12-01T13:14:14.000Z",
-      "summary": "The Nvidia CEO will answer questions under oath about alleged chip smuggling to China and his affair with Megaspeed's ex-boss Alice Huang.",
-      "importance": "important"
-    },
-    {
-      "id": "https://decrypt.co/?p=384297",
-      "title": "Bitcoin 'Looks Like a Market Near a Bottom' as It Reclaims $61K",
-      "link": "https://decrypt.co/384297/bitcoin-looks-like-a-market-near-a-bottom-as-it-reclaims-61k",
-      "source": "Decrypt",
-      "weight": 2,
-      "date": "2026-12-01T11:50:50.000Z",
-      "summary": "More than half of Bitcoin's supply is held at a loss, a level that marked past bottoms, but analysts say demand has yet to return.",
-      "importance": "important"
-    },
-    {
-      "id": "https://decrypt.co/?p=384290",
-      "title": "Las Vegas Man Gets 12 Years for $24M Ponzi Built on Fake AI Crypto Mining",
-      "link": "https://decrypt.co/384290/las-vegas-man-gets-12-years-for-24m-ponzi-built-on-fake-ai-crypto-mining",
-      "source": "Decrypt",
-      "weight": 2,
-      "date": "2026-12-01T10:28:51.000Z",
-      "summary": "Brent Kovar told investors his company, Profit Connect, used AI software on a supercomputer to mine crypto. It was a Ponzi scheme.",
-      "importance": "important"
-    },
-    {
       "id": "01M8QHTG2X8919VMG9FHJMCABJ",
       "title": "Post-quantum cryptography is still safe",
       "link": "https://blog.cloudflare.com/pq-is-still-safe/",
@@ -436,46 +526,6 @@
       "weight": 1,
       "date": "2026-12-01T00:04:32.000Z",
       "summary": "Release: datasette 1.0a45 This alpha introduces a major new feature: many-to-many relationship display and editing across both tables and row pages. The documentation has details and screenshots, or you can watch a demo video in the PR for the new feature . Here's what it looks like on a table: Tags: datasette",
-      "importance": "important"
-    },
-    {
-      "id": "https://decrypt.co/?p=384286",
-      "title": "Bitcoin Researchers Propose Quantum-Resistant Signatures That Preserve Wallet Features",
-      "link": "https://decrypt.co/384286/bitcoin-researchers-propose-quantum-resistant-signatures",
-      "source": "Decrypt",
-      "weight": 2,
-      "date": "2026-11-30T23:26:02.000Z",
-      "summary": "A new signature scheme would allow Bitcoin users to monitor funds without exposing spending keys and receive payments more privately, at the cost of significantly larger transactions on the blockchain.",
-      "importance": "important"
-    },
-    {
-      "id": "https://decrypt.co/?p=384276",
-      "title": "This AI Chatbot Can Process Encrypted Prompts—But Don't Share Your Secrets With It Just Yet",
-      "link": "https://decrypt.co/384276/ai-chatbot-process-encrypted-prompts-dont-share-your-secrets",
-      "source": "Decrypt",
-      "weight": 2,
-      "date": "2026-11-30T22:46:03.000Z",
-      "summary": "Belfort Labs' new chatbot uses fully homomorphic encryption to process data without decrypting it, although its public research preview still lacks the privacy guarantees needed to handle sensitive personal information.",
-      "importance": "important"
-    },
-    {
-      "id": "https://decrypt.co/?p=384277",
-      "title": "Jensen Huang Survived His Affair Scandal. Nvidia’s Board May Not Be So Lucky",
-      "link": "https://decrypt.co/384277/jensen-huang-affair-scandal-nvidia-board-could-lose-seats",
-      "source": "Decrypt",
-      "weight": 2,
-      "date": "2026-11-30T22:19:34.000Z",
-      "summary": "The chipmaker is reportedly weighing changes to its board just one week after reinstating its CEO amid a scandal involving extramarital affairs and U.S. national security concerns over chip exports.",
-      "importance": "important"
-    },
-    {
-      "id": "https://decrypt.co/?p=384274",
-      "title": "Anthropic Delays Its Next AI Model’s Training, Puts Speed Limit on Self-Improving AI",
-      "link": "https://decrypt.co/384274/anthropic-delays-next-ai-models-training-puts-speed-limit-self-improving-ai",
-      "source": "Decrypt",
-      "weight": 2,
-      "date": "2026-11-30T21:26:02.000Z",
-      "summary": "The Claude developer is postponing its next major training run until January and introducing a two-week waiting period before new frontier models can help build even more capable AI systems.",
       "importance": "important"
     },
     {
@@ -777,26 +827,6 @@
       "date": "2026-11-23T23:40:49.000Z",
       "summary": "GLM-5.4: Toward Generalized Coding with Our First Loop Transformer GLM 5.4 is now available from Chinese AI lab Z.ai. It's their first model to use a looped transformer architecture, which they describe like this: In a standard Transformer, each layer runs once per forward pass. In a Loop Transformer, a group of weight-shared layers runs for multiple iterations, refining the hidden states from the",
       "importance": "medium"
-    },
-    {
-      "id": "https://simonwillison.net/2026/Nov/23/ladybird/",
-      "title": "Ladybird's first alpha release",
-      "link": "https://simonwillison.net/2026/Nov/23/ladybird/",
-      "source": "Simon Willison",
-      "weight": 1,
-      "date": "2026-11-23T21:46:35.000Z",
-      "summary": "Ladybird is an astonishingly ambitious project: a new browser, in 2026, with its own implementation of most of the key components - HTML parsing, CSS engine, layout, JavaScript, even WebAssembly. It still uses a few external components - things like HarfBuzz for text shaping, Skia for 2D graphics, ffmpeg for video, and SQLite for the things you do with SQLite. Everything else is part of Ladybird, ",
-      "importance": "important"
-    },
-    {
-      "id": "https://simonwillison.net/2026/Nov/23/llm-glm/",
-      "title": "llm-glm 0.1",
-      "link": "https://simonwillison.net/2026/Nov/23/llm-glm/",
-      "source": "Simon Willison",
-      "weight": 1,
-      "date": "2026-11-23T20:19:15.000Z",
-      "summary": "Release: llm-glm 0.1 See my coverage of GLM 5.4 . Tags: llm , generative-ai , glm , ai , ai-in-china , llms",
-      "importance": "important"
     },
     {
       "id": "https://blog.bytebytego.com/p/doordash-dispatch-building-a-lightning",
@@ -1179,16 +1209,6 @@
       "importance": "medium"
     },
     {
-      "id": "https://blog.bytebytego.com/p/how-linkedin-uses-ai-to-review-40000",
-      "title": "How LinkedIn Uses AI to Review 40,000 Pull Requests a Week",
-      "link": "https://blog.bytebytego.com/p/how-linkedin-uses-ai-to-review-40000",
-      "source": "ByteByteGo",
-      "weight": 0,
-      "date": "2026-11-09T16:30:44.000Z",
-      "summary": "Most of its reviews are posted before the first human reviewer even opens the PR",
-      "importance": "medium"
-    },
-    {
       "id": "https://jack-clark.net/2026/11/09/import-ai-480-self-sustaining-space-economies-ai-for-science-progress-and-meta-builds-perfect-hands-for-a-superintelligence/",
       "title": "Import AI 480: Self-sustaining space economies; AI for science progress, and Meta builds perfect hands for a superintelligence",
       "link": "https://jack-clark.net/2026/11/09/import-ai-480-self-sustaining-space-economies-ai-for-science-progress-and-meta-builds-perfect-hands-for-a-superintelligence/",
@@ -1267,16 +1287,6 @@
       "date": "2026-11-03T16:58:22.000Z",
       "summary": "We invited readers to write about how building software changed, in an essay challenge. Many of you took part, and today we’re sharing the winning piece from a strong set of entries",
       "importance": "medium"
-    },
-    {
-      "id": "01M6GJ3RNQ17SDPWXJVW49JAFW",
-      "title": "Introducing Zero Wire, a hub for investigating critical Internet vulnerabilities",
-      "link": "https://blog.cloudflare.com/zero-wire/",
-      "source": "Cloudflare Blog",
-      "weight": 1,
-      "date": "2026-11-03T14:00:00.000Z",
-      "summary": "Zero Wire on Cloudflare Radar pairs plain-language briefings with global attack telemetry and remediation steps. Triage critical CVEs faster and decide how to protect your infrastructure.",
-      "importance": "important"
     },
     {
       "id": "https://streaminglearningcenter.com/?p=22451",
@@ -1437,16 +1447,6 @@
       "date": "2026-10-19T12:31:37.000Z",
       "summary": "Welcome to Import AI, a newsletter about AI research. Import AI runs on arXiv, cappuccinos, and feedback from readers. If you’d like to support this, please subscribe. Subscribe now Here’s a speech I gave on Saturday the 17th of October at the IMF meeting in Bangkok. This speech is inspired by the megatrend readers have […]",
       "importance": "important"
-    },
-    {
-      "id": "https://newsletter.pragmaticengineer.com/p/the-pulse-openai-software-engineer",
-      "title": "The Pulse: OpenAI software engineer accused of spying",
-      "link": "https://newsletter.pragmaticengineer.com/p/the-pulse-openai-software-engineer",
-      "source": "Pragmatic Engineer",
-      "weight": 1,
-      "date": "2026-10-15T16:55:18.000Z",
-      "summary": "Also: insider details on how and why Anthropic moved off Git, a new trend of AI-assisted coding rounds inside of Big Tech, and more",
-      "importance": "medium"
     },
     {
       "id": "https://jack-clark.net/2026/10/12/import-ai-476-creativity-and-rsi-worse-than-china-open-weight-models-ai-goes-to-space/",
