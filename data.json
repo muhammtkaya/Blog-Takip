@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T07:01:58.233Z",
+  "generatedAt": "2026-12-05T20:11:37.143Z",
   "count": 290,
   "sources": [
     "Decrypt",
@@ -18,6 +18,56 @@
     "Chips and Cheese"
   ],
   "items": [
+    {
+      "id": "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/",
+      "title": "Quoting Joint statement from OpenAI and Anthropic",
+      "link": "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/",
+      "source": "Simon Willison",
+      "weight": 1,
+      "date": "2026-12-05T18:13:53.000Z",
+      "summary": "In recent months, while testing unreleased models, researchers at OpenAI and Anthropic separately found weaknesses in some of the cryptography that protects the internet. The weaknesses are in the underlying mathematics and have always existed. These findings do not affect NIST’s post-quantum standards and they aren’t an immediate threat to the public. [...] We strongly support the government’s ca",
+      "importance": "important"
+    },
+    {
+      "id": "https://decrypt.co/?p=384641",
+      "title": "Ripple CEO Says 2028 'No Longer Soon Enough' for Quantum-Safe XRP",
+      "link": "https://decrypt.co/384641/ripple-ceo-2028-no-longer-soon-enough-quantum-safe-xrp",
+      "source": "Decrypt",
+      "weight": 2,
+      "date": "2026-12-05T17:01:02.000Z",
+      "summary": "Ripple is speeding up its plan to protect the XRP Ledger from future quantum computers, making it a top priority for 2027.",
+      "importance": "important"
+    },
+    {
+      "id": "https://blog.bytebytego.com/p/ep235-classic-rag-graphrag-and-agentic",
+      "title": "EP235: Classic RAG, GraphRAG & Agentic RAG",
+      "link": "https://blog.bytebytego.com/p/ep235-classic-rag-graphrag-and-agentic",
+      "source": "ByteByteGo",
+      "weight": 0,
+      "date": "2026-12-05T16:30:58.000Z",
+      "summary": "Over to you: Do you think GraphRAG or Agentic RAG is worth the additional complexity?",
+      "importance": "medium"
+    },
+    {
+      "id": "https://decrypt.co/?p=384639",
+      "title": "If an AI Helps Hack Your Company, Who Pays? Big Companies Don’t Really Know",
+      "link": "https://decrypt.co/384639/if-ai-helps-hack-your-company-who-pays-big-companies",
+      "source": "Decrypt",
+      "weight": 2,
+      "date": "2026-12-05T16:01:02.000Z",
+      "summary": "As AI makes cyberattacks cheaper and faster, businesses are questioning whether the companies developing these powerful models should also bear some financial responsibility for the damage they help cause.",
+      "importance": "important"
+    },
+    {
+      "id": "https://decrypt.co/?p=384554",
+      "title": "From Bitcoin to Zcash: How Crypto Projects Are Moving to Go Quantum-Safe",
+      "link": "https://decrypt.co/384554/from-bitcoin-to-zcash-how-crypto-projects-are-moving-to-go-quantum-safe",
+      "source": "Decrypt",
+      "weight": 2,
+      "date": "2026-12-05T14:01:04.000Z",
+      "summary": "Developers are fast-tracking post-quantum upgrades after this week's warnings—but some smaller networks already offer protection.",
+      "importance": "important"
+    },
     {
       "id": "https://simonwillison.net/2026/Dec/5/lawrence-lessig/",
       "title": "Quoting Lawrence Lessig",
@@ -45,7 +95,7 @@
       "source": "Simon Willison",
       "weight": 1,
       "date": "2026-12-04T23:34:10.000Z",
-      "summary": "Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4) Datasette Lite at at lite.datasette.io runs the server-side Datasette Python web application entirely in the browser, thanks to WebAssembly and Pyodide . Here's a video intro to what that can do and why it's useful. Also features data from the 2019 Squirrel Census ! Here are those squirrels on a map in Datasette Lite . See the ",
+      "summary": "Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4) Datasette Lite at lite.datasette.io runs the server-side Datasette Python web application entirely in the browser, thanks to WebAssembly and Pyodide . Here's a video intro to what that can do and why it's useful. Also features data from the 2019 Squirrel Census ! Here are those squirrels on a map in Datasette Lite . See the Dat",
       "importance": "medium"
     },
     {
@@ -416,36 +466,6 @@
       "weight": 2,
       "date": "2026-12-02T22:46:05.000Z",
       "summary": "The UK government’s toughest simulated hacking challenge took five months to build. OpenAI’s latest model beat it in just over five hours.",
-      "importance": "important"
-    },
-    {
-      "id": "https://decrypt.co/?p=384450",
-      "title": "NSA Urges Immediate Switch to Post-Quantum Cryptography After AI Discoveries",
-      "link": "https://decrypt.co/384450/nsa-urges-post-quantum-cryptography-ai-discoveries",
-      "source": "Decrypt",
-      "weight": 2,
-      "date": "2026-12-02T22:16:02.000Z",
-      "summary": "The U.S. intelligence agency is accelerating its push for quantum-resistant security after AI companies privately disclosed cryptographic discoveries, though officials say existing encryption faces no immediate, widespread threat from AI.",
-      "importance": "important"
-    },
-    {
-      "id": "https://decrypt.co/?p=384446",
-      "title": "The Record Bitcoin ETF Exodus Isn’t Entirely What It Looks Like, Analysts Say",
-      "link": "https://decrypt.co/384446/record-bitcoin-etf-exodus-isnt-entirely-what-it-looks-like-analysts",
-      "source": "Decrypt",
-      "weight": 2,
-      "date": "2026-12-02T21:16:04.000Z",
-      "summary": "Glassnode and Bitfinex each estimate that roughly 40% of the record ETF outflows reflects hedge funds unwinding a market-neutral “basis trade”—mechanical deleveraging, not a bearish bet on Bitcoin.",
-      "importance": "important"
-    },
-    {
-      "id": "https://decrypt.co/?p=384444",
-      "title": "Perplexity Fended Off an Autonomous AI Hacker Using Its Own AI",
-      "link": "https://decrypt.co/384444/perplexity-fended-off-autonomous-ai-hacker-using-ai",
-      "source": "Decrypt",
-      "weight": 2,
-      "date": "2026-12-02T20:36:04.000Z",
-      "summary": "The AI search company says its security controls blocked an automated campaign seeking access to advanced AI models, but two other companies weren't as fortunate, according to its own investigation.",
       "importance": "important"
     },
     {
@@ -829,16 +849,6 @@
       "importance": "small"
     },
     {
-      "id": "https://simonwillison.net/2026/Nov/24/astra-historical-mystery/",
-      "title": "GPT 6.2 Astra Solves a Historical Mystery",
-      "link": "https://simonwillison.net/2026/Nov/24/astra-historical-mystery/",
-      "source": "Simon Willison",
-      "weight": 1,
-      "date": "2026-11-24T16:53:59.000Z",
-      "summary": "GPT 6.2 Astra Solves a Historical Mystery Here's an interesting case-study in using GPT-6.2 Astra for historical research, from history professor Mark Humphries: With only minimal prompting, GPT-6.2 Astra was able to autonomously identify the creator of an anonymous 1808 sketchbook held at Yale’s Beinecke Library . It did so extremely quickly (in just 22 minutes), using publicly available primary ",
-      "importance": "important"
-    },
-    {
       "id": "https://blog.bytebytego.com/p/doordash-dispatch-building-a-lightning",
       "title": "DoorDash Dispatch: Building a Lightning-Fast Delivery System",
       "link": "https://blog.bytebytego.com/p/doordash-dispatch-building-a-lightning",
@@ -1167,16 +1177,6 @@
       "date": "2026-11-11T19:58:17.000Z",
       "summary": "Enrollment closes in 24 hours for Build Production Grade AI Systems. We kick off tomorrow, November 12, at 5pm PT.",
       "importance": "medium"
-    },
-    {
-      "id": "https://blog.bytebytego.com/p/the-roundup-by-bytebytego",
-      "title": "The Roundup by ByteByteGo",
-      "link": "https://blog.bytebytego.com/p/the-roundup-by-bytebytego",
-      "source": "ByteByteGo",
-      "weight": 0,
-      "date": "2026-11-11T16:30:53.000Z",
-      "summary": "The Roundup covers insights and trends from the world of software development.",
-      "importance": "small"
     },
     {
       "id": "01M742VWRK37TPYYPMXERSCWKN",
