@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T06:52:03.748Z",
+  "generatedAt": "2026-12-06T20:12:01.292Z",
   "count": 290,
   "sources": [
     "Decrypt",
@@ -18,6 +18,46 @@
     "Chips and Cheese"
   ],
   "items": [
+    {
+      "id": "https://decrypt.co/?p=384650",
+      "title": "This a16z-Backed Project Says It Can Shield Bitcoin From Quantum Attacks Today—With a Laptop",
+      "link": "https://decrypt.co/384650/a16z-espresso-shield-bitcoin-quantum-attacks",
+      "source": "Decrypt",
+      "weight": 2,
+      "date": "2026-12-06T16:01:03.000Z",
+      "summary": "Espresso Systems unveiled an experimental method that it says lets Bitcoin holders lock coins against future quantum attacks without a network upgrade.",
+      "importance": "important"
+    },
+    {
+      "id": "https://decrypt.co/?p=384656",
+      "title": "Tornado Cash Users Told to 'Calmly' Withdraw Funds as Ethereum Foundation Flags BN254 Flaw",
+      "link": "https://decrypt.co/384656/tornado-cash-users-told-to-calmly-withdraw-as-ethereum-foundation-flags-bn254-flaw",
+      "source": "Decrypt",
+      "weight": 2,
+      "date": "2026-12-06T15:18:20.000Z",
+      "summary": "The Ethereum Foundation says a curve used by Tornado Cash and other privacy tools is insecure, even against non-quantum attackers.",
+      "importance": "important"
+    },
+    {
+      "id": "https://decrypt.co/?p=384563",
+      "title": "What Is Amazon Ergo? The Open-Weights AI Model Built for Coding",
+      "link": "https://decrypt.co/resources/what-is-amazon-ergo-the-open-weights-ai-model-built-for-coding",
+      "source": "Decrypt",
+      "weight": 2,
+      "date": "2026-12-06T14:01:02.000Z",
+      "summary": "Amazon Ergo is a 1.1-trillion-parameter open-weights AI model for software engineering and AI agents. Here's how it works and what it can do.",
+      "importance": "important"
+    },
+    {
+      "id": "https://decrypt.co/?p=384652",
+      "title": "AI-Found Cryptography Weaknesses Not an 'Immediate Threat,' Say Anthropic and OpenAI",
+      "link": "https://decrypt.co/384652/ai-found-cryptography-weaknesses-not-an-immediate-threat-say-anthropic-and-openai",
+      "source": "Decrypt",
+      "weight": 2,
+      "date": "2026-12-06T11:37:58.000Z",
+      "summary": "The AI firms say their discoveries don't affect post-quantum standards, as Bitcoin holders lock in a record $9 billion in losses in two days.",
+      "importance": "important"
+    },
     {
       "id": "https://simonwillison.net/2026/Dec/5/datasette-agent/",
       "title": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)",
@@ -419,36 +459,6 @@
       "importance": "important"
     },
     {
-      "id": "https://decrypt.co/?p=384463",
-      "title": "Algorand Rallies Double-Digits as Fears of AI Threat to Encryption Rattle Crypto",
-      "link": "https://decrypt.co/384463/algorand-rallies-double-digits-as-fears-of-ai-threat-to-encryption-rattle-crypto",
-      "source": "Decrypt",
-      "weight": 2,
-      "date": "2026-12-03T11:11:40.000Z",
-      "summary": "ALGO rallied against a falling market after U.S. agencies and tech giants urged a faster switch to quantum-resistant cryptography.",
-      "importance": "important"
-    },
-    {
-      "id": "https://decrypt.co/?p=384455",
-      "title": "Bitcoin Plunges Double Digits as Big Tech Urges Switch to Post-Quantum Cryptography",
-      "link": "https://decrypt.co/384455/bitcoin-plunges-double-digits-as-big-tech-urges-switch-to-post-quantum-cryptography",
-      "source": "Decrypt",
-      "weight": 2,
-      "date": "2026-12-03T10:12:22.000Z",
-      "summary": "Bitcoin crashed by more than 11% on the day after tech giants and U.S. agencies urged a faster move to quantum-resistant encryption.",
-      "importance": "important"
-    },
-    {
-      "id": "https://decrypt.co/?p=384452",
-      "title": "'You Did This to Yourself': Four Brits Charged Over LA-Area Crypto Kidnapping",
-      "link": "https://decrypt.co/384452/you-did-this-to-yourself-four-brits-charged-over-la-area-crypto-kidnapping",
-      "source": "Decrypt",
-      "weight": 2,
-      "date": "2026-12-03T09:20:35.000Z",
-      "summary": "Prosecutors say the men pistol-whipped and tased a cash-for-crypto dealer, then raided his home. One is a fugitive believed to be in the UK.",
-      "importance": "important"
-    },
-    {
       "id": "https://simonwillison.net/2026/Dec/3/matthew-prince/",
       "title": "Quoting Matthew Prince",
       "link": "https://simonwillison.net/2026/Dec/3/matthew-prince/",
@@ -477,16 +487,6 @@
       "date": "2026-12-02T22:51:02.000Z",
       "summary": "When encoding for distribution, job number one for any encoder is to hit the bitrate target. In our recent testing, SVT-AV1 didn’t hit the targets. Specifically, when encoding 1-pass VBR with FFmpeg’s defaults, the 1080p top rung reached about 70% of its 3,000 kbps target on most of our test clips. Nothing in the FFmpeg … The post SVT-AV1 Undershoots Its Bitrate Targets in 1-Pass Mode. Here’s How ",
       "importance": "medium"
-    },
-    {
-      "id": "https://decrypt.co/?p=384448",
-      "title": "OpenAI’s GPT-6.2 Astra Cracked the UK’s Toughest Hacking Test in Five Hours for $50",
-      "link": "https://decrypt.co/384448/openai-gpt-6-2-astra-cracked-uk-toughest-hacking-test",
-      "source": "Decrypt",
-      "weight": 2,
-      "date": "2026-12-02T22:46:05.000Z",
-      "summary": "The UK government’s toughest simulated hacking challenge took five months to build. OpenAI’s latest model beat it in just over five hours.",
-      "importance": "important"
     },
     {
       "id": "https://simonwillison.net/2026/Dec/2/datasette/",
