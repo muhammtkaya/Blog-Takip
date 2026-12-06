@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T20:11:37.143Z",
+  "generatedAt": "2026-12-06T06:52:03.748Z",
   "count": 290,
   "sources": [
     "Decrypt",
@@ -18,6 +18,26 @@
     "Chips and Cheese"
   ],
   "items": [
+    {
+      "id": "https://simonwillison.net/2026/Dec/5/datasette-agent/",
+      "title": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)",
+      "link": "https://simonwillison.net/2026/Dec/5/datasette-agent/",
+      "source": "Simon Willison",
+      "weight": 1,
+      "date": "2026-12-05T23:57:34.000Z",
+      "summary": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4) A video introduction to Datasette Agent , the AI assistant for Datasette that can help analyze and explore data held in a SQLite database. This demo also shows Datasette Agent's integration with Datasette Charts , including asking the agent to add annotations to a chart to explain a gap in the visualized data. ",
+      "importance": "medium"
+    },
+    {
+      "id": "https://simonwillison.net/2026/Dec/5/datasette-llm/",
+      "title": "datasette-llm 0.2a0",
+      "link": "https://simonwillison.net/2026/Dec/5/datasette-llm/",
+      "source": "Simon Willison",
+      "weight": 1,
+      "date": "2026-12-05T23:12:52.000Z",
+      "summary": "Release: datasette-llm 0.2a0 Installing Datasette Agent always pulls in the datasette-llm dependency, which itself pulls in LLM . datasette-llm now adds a datasette llm sub-command to Datasette which makes all of the standard LLM commands available. This means that you can configure an API key like this: datasette llm keys set openai # Paste key here Previously you needed to use LLM directly, but ",
+      "importance": "important"
+    },
     {
       "id": "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/",
       "title": "Quoting Joint statement from OpenAI and Anthropic",
@@ -799,16 +819,6 @@
       "importance": "medium"
     },
     {
-      "id": "https://simonwillison.net/2026/Nov/25/datasette-charts/",
-      "title": "datasette-charts 0.3a0",
-      "link": "https://simonwillison.net/2026/Nov/25/datasette-charts/",
-      "source": "Simon Willison",
-      "weight": 1,
-      "date": "2026-11-25T18:16:50.000Z",
-      "summary": "Release: datasette-charts 0.3a0 I added chart annotations to datasette-charts ! You can now render a chart and then annotate it with lines, shaded areas, labels, or a combination of the three. A chart with annotations looks like this: Here's that same chart in Datasette Lite , where you can tweak the annotations using the chart builder UI: If you also install Datasette Agent the agent can build an",
-      "importance": "important"
-    },
-    {
       "id": "https://newsletter.pragmaticengineer.com/p/how-anthropic-builds-software-in",
       "title": "How Anthropic builds software in 2026 with Katelyn Lesse",
       "link": "https://newsletter.pragmaticengineer.com/p/how-anthropic-builds-software-in",
@@ -826,16 +836,6 @@
       "weight": 1,
       "date": "2026-11-25T14:00:00.000Z",
       "summary": "Flip one toggle to make your site searchable by AI agents — complete with automatic content indexing, a discoverable search API, and native HTTP QUERY support.",
-      "importance": "medium"
-    },
-    {
-      "id": "https://simonwillison.net/2026/Nov/24/llm-inflection-points/",
-      "title": "Three LLM inflection points in twelve months",
-      "link": "https://simonwillison.net/2026/Nov/24/llm-inflection-points/",
-      "source": "Simon Willison",
-      "weight": 1,
-      "date": "2026-11-24T23:02:07.000Z",
-      "summary": "I gave a keynote at the AI Engineer Code Summit a couple of weeks ago, constructed around the idea that there have been three significant inflection points in the abilities of LLMs and coding agents in the past twelve months. Here's the video of the talk. In this post I'm going to pull out the major inflection point theme and interrogate it more deeply. Coding agents in November 2025 Today, Novemb",
       "importance": "medium"
     },
     {
