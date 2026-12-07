@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T20:12:01.292Z",
+  "generatedAt": "2026-12-07T07:25:12.419Z",
   "count": 290,
   "sources": [
     "Decrypt",
@@ -18,6 +18,26 @@
     "Chips and Cheese"
   ],
   "items": [
+    {
+      "id": "https://simonwillison.net/2026/Dec/7/llm-ui-smells/",
+      "title": "LLM UI Smells & How to Avoid Them",
+      "link": "https://simonwillison.net/2026/Dec/7/llm-ui-smells/",
+      "source": "Simon Willison",
+      "weight": 1,
+      "date": "2026-12-07T05:33:18.000Z",
+      "summary": "LLM UI Smells &amp; How to Avoid Them Everyone is familiar with the tells of LLM-generated text - \"worth naming\", \"No X, no Y\", \"that's why X mattered\", etc . The more you lean into tools like Claude to help with UI design the more you start to notice the tells that show up in that context as well. Taylor Finley collected a bunch of these in this handy Gist. There are plenty that I've encountered ",
+      "importance": "medium"
+    },
+    {
+      "id": "https://simonwillison.net/2026/Dec/6/datasette-apps/",
+      "title": "Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6)",
+      "link": "https://simonwillison.net/2026/Dec/6/datasette-apps/",
+      "source": "Simon Willison",
+      "weight": 1,
+      "date": "2026-12-06T21:40:29.000Z",
+      "summary": "Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6) Datasette Apps are HTML+JavaScript applications that live inside Datasette, running in a sandbox that allows them controlled access to run queries against attached databases. In this video demo I use Datasette Apps to build a custom dashboard app against iNaturalist pelican sightings data. Read more ",
+      "importance": "medium"
+    },
     {
       "id": "https://decrypt.co/?p=384650",
       "title": "This a16z-Backed Project Says It Can Shield Bitcoin From Quantum Attacks Today—With a Laptop",
@@ -60,12 +80,12 @@
     },
     {
       "id": "https://simonwillison.net/2026/Dec/5/datasette-agent/",
-      "title": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)",
+      "title": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 5)",
       "link": "https://simonwillison.net/2026/Dec/5/datasette-agent/",
       "source": "Simon Willison",
       "weight": 1,
       "date": "2026-12-05T23:57:34.000Z",
-      "summary": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4) A video introduction to Datasette Agent , the AI assistant for Datasette that can help analyze and explore data held in a SQLite database. This demo also shows Datasette Agent's integration with Datasette Charts , including asking the agent to add annotations to a chart to explain a gap in the visualized data. ",
+      "summary": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 5) A video introduction to Datasette Agent , the AI assistant for Datasette that can help analyze and explore data held in a SQLite database. This demo also shows Datasette Agent's integration with Datasette Charts , including asking the agent to add annotations to a chart to explain a gap in the visualized data. ",
       "importance": "medium"
     },
     {
@@ -779,16 +799,6 @@
       "importance": "medium"
     },
     {
-      "id": "https://simonwillison.net/2026/Nov/26/hn-50651685/",
-      "title": "The New York Times warns photographers not to update Photoshop over AI features",
-      "link": "https://simonwillison.net/2026/Nov/26/hn-50651685/",
-      "source": "Simon Willison",
-      "weight": 1,
-      "date": "2026-11-26T05:08:46.000Z",
-      "summary": "My comment on The New York Times warns photographers not to update Photoshop over AI features &mdash; Hacker News. I had a NYT photographer take my picture at my home earlier this year (for a story about Moltbook, oddly enough). At one point I asked if they could fix things up if I had a stain on my shirt and they said absolutely not - they present photographs as they were taken, with cropping and",
-      "importance": "medium"
-    },
-    {
       "id": "https://chipsandcheese.com/p/qualcomms-oryon-3-reaches-the-top",
       "title": "Qualcomm’s Oryon 3 Reaches the Top",
       "link": "https://chipsandcheese.com/p/qualcomms-oryon-3-reaches-the-top",
@@ -796,16 +806,6 @@
       "weight": 1,
       "date": "2026-11-26T02:14:27.000Z",
       "summary": "Qualcomm’s laptop effort had humble beginnings.",
-      "importance": "medium"
-    },
-    {
-      "id": "https://simonwillison.net/2026/Nov/25/scott-aaronson/",
-      "title": "Quoting Scott Aaronson",
-      "link": "https://simonwillison.net/2026/Nov/25/scott-aaronson/",
-      "source": "Simon Willison",
-      "weight": 1,
-      "date": "2026-11-25T23:26:32.000Z",
-      "summary": "It’s now obvious that we’ll be getting, not one-off solutions to this or that complexity question, but a whole new continent of mathematical truth, one that we’d previously only glimpsed through fog. Picture van Leeuwenhoek first training a microscope on pondwater, or Galileo first training his telescope on the stars. That might give you some idea of how our resolution into the complexity-theoreti",
       "importance": "medium"
     },
     {
