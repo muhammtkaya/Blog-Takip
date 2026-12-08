@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T01:41:45.493Z",
+  "generatedAt": "2026-12-08T17:57:49.687Z",
   "count": 290,
   "sources": [
     "Decrypt",
@@ -18,6 +18,96 @@
     "Chips and Cheese"
   ],
   "items": [
+    {
+      "id": "https://decrypt.co/?p=384815",
+      "title": "ETH, HYPE, BTC, SILVER, NVDA: Most Traded Perps On Decrypt",
+      "link": "https://decrypt.co/384815/eth-hype-btc-silver-nvda-most-traded-perps-on-decrypt",
+      "source": "Decrypt",
+      "weight": 2,
+      "date": "2026-12-08T17:54:43.000Z",
+      "summary": "Cryptography fears sent Bitcoin to its lowest level since January 2024, while traders cashed swings in silver and scandal-hit Nvidia",
+      "importance": "important"
+    },
+    {
+      "id": "https://newsletter.pragmaticengineer.com/p/what-is-a-software-factory",
+      "title": "What’s a “software factory” anyway?",
+      "link": "https://newsletter.pragmaticengineer.com/p/what-is-a-software-factory",
+      "source": "Pragmatic Engineer",
+      "weight": 1,
+      "date": "2026-12-08T16:59:28.000Z",
+      "summary": "The term “software factory” is getting very popular – even though nobody’s building fully autonomous “factories”. Software factories were tried decades before: will things be different this time?",
+      "importance": "medium"
+    },
+    {
+      "id": "https://blog.bytebytego.com/p/how-can-a-small-llm-outsmart-a-bigger",
+      "title": "How Can a Small LLM Outsmart a Bigger Model",
+      "link": "https://blog.bytebytego.com/p/how-can-a-small-llm-outsmart-a-bigger",
+      "source": "ByteByteGo",
+      "weight": 0,
+      "date": "2026-12-08T16:30:50.000Z",
+      "summary": "How can a smaller model do so? How can we help a model use its limited capacity in an effective manner? This is what we’re going to understand in this article.",
+      "importance": "medium"
+    },
+    {
+      "id": "https://decrypt.co/?p=384824",
+      "title": "Bitcoin Holders Are $177 Billion Underwater, the Largest Paper Loss in History",
+      "link": "https://decrypt.co/384824/bitcoin-holders-underwater-btc-below-long-term-price-trend",
+      "source": "Decrypt",
+      "weight": 2,
+      "date": "2026-12-08T16:17:19.000Z",
+      "summary": "Bitcoin holders are sitting on record paper losses as the cryptocurrency trades below its 200-week exponential moving average for the second time this year, following a failed summer recovery attempt.",
+      "importance": "important"
+    },
+    {
+      "id": "https://decrypt.co/?p=384792",
+      "title": "MetaMask Wants to Be Where Your Paycheck Lands—Starting in Brazil and the US",
+      "link": "https://decrypt.co/384792/metamask-paycheck-stablecoins-brazil-us",
+      "source": "Decrypt",
+      "weight": 2,
+      "date": "2026-12-08T14:01:02.000Z",
+      "summary": "The self-custodial wallet is tapping MoonPay's rails to let people in Brazil and the U.S. receive salaries and client payments straight into a yield-bearing stablecoin balance.",
+      "importance": "important"
+    },
+    {
+      "id": "https://decrypt.co/?p=384812",
+      "title": "Morning Minute: The Institutions Back Bitcoin’s Quantum Defense Plan",
+      "link": "https://decrypt.co/384812/morning-minute-the-institutions-back-bitcoins-quantum-defense-plan",
+      "source": "Decrypt",
+      "weight": 2,
+      "date": "2026-12-08T13:18:00.000Z",
+      "summary": "The institutions are showing up for Bitcoin and so are ETF buyers, with the BTC ETFs seeing their biggest inflows since Oct 21.",
+      "importance": "important"
+    },
+    {
+      "id": "https://decrypt.co/?p=384809",
+      "title": "EU Proposes Ban on KuCoin in New Russia Sanctions Package: Report",
+      "link": "https://decrypt.co/384809/eu-proposes-ban-on-kucoin-in-new-russia-sanctions-package-report",
+      "source": "Decrypt",
+      "weight": 2,
+      "date": "2026-12-08T11:59:29.000Z",
+      "summary": "The European Commission says KuCoin has been \"significantly frustrating\" sanctions, a day after Austria's regulator halted its EU operations.",
+      "importance": "important"
+    },
+    {
+      "id": "https://decrypt.co/?p=384801",
+      "title": "Jack Dorsey-Backed Bitcoin Wallet Bitkey Hit by Shipping Partner Data Breach",
+      "link": "https://decrypt.co/384801/jack-dorsey-backed-bitcoin-wallet-bitkey-hit-by-shipping-partner-data-breach",
+      "source": "Decrypt",
+      "weight": 2,
+      "date": "2026-12-08T10:52:16.000Z",
+      "summary": "The Bitcoin wallet manufacturer said nearly 8,700 email addresses were exposed, but its app, hardware and users' keys were not affected.",
+      "importance": "important"
+    },
+    {
+      "id": "https://decrypt.co/?p=384794",
+      "title": "Anthropic, OpenAI Found Flaw in Weaker Version of Elliptic Curve Cryptography: Report",
+      "link": "https://decrypt.co/384794/anthropic-openai-found-flaw-in-weaker-version-of-elliptic-curve-cryptography-report",
+      "source": "Decrypt",
+      "weight": 2,
+      "date": "2026-12-08T10:12:57.000Z",
+      "summary": "The AI-discovered flaw does not require a quantum computer to exploit, though its severity and which curves it affects remain unclear.",
+      "importance": "important"
+    },
     {
       "id": "https://simonwillison.net/2026/Dec/7/llm/",
       "title": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)",
@@ -389,16 +479,6 @@
       "importance": "important"
     },
     {
-      "id": "https://decrypt.co/?p=384602",
-      "title": "Cathie Wood’s ARK Buys $37 Million in Crypto Stocks, Bitcoin ETF as Market Crashes",
-      "link": "https://decrypt.co/384602/cathie-woods-ark-buys-37-million-crypto-stocks-bitcoin-etf",
-      "source": "Decrypt",
-      "weight": 2,
-      "date": "2026-12-04T20:06:06.000Z",
-      "summary": "ARK Invest increased its exposure to Coinbase, Circle, and Bitcoin as fears over advances in cryptography sent crypto markets tumbling and developers accelerated plans for a quantum-resistant upgrade.",
-      "importance": "important"
-    },
-    {
       "id": "https://simonwillison.net/2026/Dec/4/november/",
       "title": "November sponsors-only newsletter",
       "link": "https://simonwillison.net/2026/Dec/4/november/",
@@ -406,46 +486,6 @@
       "weight": 1,
       "date": "2026-12-04T18:48:52.000Z",
       "summary": "I just sent the November edition of my sponsors-only monthly newsletter . If you are a sponsor (or start a sponsorship now) you can access it here . This month: LLM inflection points at AIE Code Summit Engineering impact of LLMs on Lenny's Podcast My month of Claude Fable 5.2 External sandboxing for coding agents Claude helped solve the Riemann hypothesis Model releases in November My October news",
-      "importance": "important"
-    },
-    {
-      "id": "https://decrypt.co/?p=384578",
-      "title": "Bitcoin Crashes Below $50K as Crypto Fear Hits Record Low: What's Next?",
-      "link": "https://decrypt.co/384578/bitcoin-price-crashes-below-50k-crypto-fear-hits-record-low",
-      "source": "Decrypt",
-      "weight": 2,
-      "date": "2026-12-04T18:44:59.000Z",
-      "summary": "Bitcoin has lost more than 60% of its value since its all-time high, as cryptographic security fears and deteriorating macroeconomic conditions deepen an already brutal crypto winter.",
-      "importance": "important"
-    },
-    {
-      "id": "https://decrypt.co/?p=384573",
-      "title": "Elon Musk Says Bitcoin Faces 'No Immediate Risk' From AI as Crypto Security Fears Mount",
-      "link": "https://decrypt.co/384573/elon-muskbitcoin-faces-no-immediate-risk-ai-crypto-security-fears",
-      "source": "Decrypt",
-      "weight": 2,
-      "date": "2026-12-04T18:15:47.000Z",
-      "summary": "Tesla CEO Elon Musk defended Bitcoin’s long-term prospects after warnings about AI’s ability to compromise cryptography sent the cryptocurrency market tumbling to its lowest levels in more than two years.",
-      "importance": "important"
-    },
-    {
-      "id": "https://decrypt.co/?p=384571",
-      "title": "Mark Cuban Turns Bearish on Bitcoin, But Holds Millions 'Just in Case'",
-      "link": "https://decrypt.co/384571/mark-cuban-bearish-bitcoin-holds-millions-just-in-case",
-      "source": "Decrypt",
-      "weight": 2,
-      "date": "2026-12-04T17:36:03.000Z",
-      "summary": "The billionaire investor says crypto never delivered the apps he expected, but he's keeping a smaller stake in case he's wrong.",
-      "importance": "important"
-    },
-    {
-      "id": "https://decrypt.co/?p=384555",
-      "title": "Google to Block Certain Elliptic Curve Cryptography Certificates: What It Means for Bitcoin",
-      "link": "https://decrypt.co/384555/google-block-elliptic-curve-cryptography-what-means-bitcoin",
-      "source": "Decrypt",
-      "weight": 2,
-      "date": "2026-12-04T16:57:10.000Z",
-      "summary": "Google plans to stop trusting certain digital certificates in March as quantum fears rattle crypto markets. Bitcoin uses a different mathematical curve with the same underlying digital signature algorithm.",
       "importance": "important"
     },
     {
@@ -457,26 +497,6 @@
       "date": "2026-12-04T16:02:11.000Z",
       "summary": "We’re hiring at ByteByteGo!",
       "importance": "medium"
-    },
-    {
-      "id": "https://decrypt.co/?p=384551",
-      "title": "Standard Chartered Halves Long-Term Bitcoin Forecasts Over AI, Quantum Risks",
-      "link": "https://decrypt.co/384551/standard-chartered-halves-long-term-bitcoin-forecasts-over-ai-quantum-risks",
-      "source": "Decrypt",
-      "weight": 2,
-      "date": "2026-12-04T15:45:42.000Z",
-      "summary": "The bank now sees Bitcoin ending 2026 at $60,000, as holders lock in what Glassnode called \"the largest capitulation day ever.\"",
-      "importance": "important"
-    },
-    {
-      "id": "https://decrypt.co/?p=384548",
-      "title": "Morning Minute: Bitcoin Core Developers Promise Quantum Proposals by End of January",
-      "link": "https://decrypt.co/384548/morning-minute-bitcoin-core-developers-promise-quantum-proposals-by-end-of-january",
-      "source": "Decrypt",
-      "weight": 2,
-      "date": "2026-12-04T13:17:47.000Z",
-      "summary": "The NSA forced Bitcoin core devs' hands, now moving up their post quantum timeline; plus Vitalik, Justin Drake and Brian Armstrong weigh in.",
-      "importance": "important"
     },
     {
       "id": "https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry/",
@@ -1169,16 +1189,6 @@
       "importance": "medium"
     },
     {
-      "id": "https://blog.bytebytego.com/p/top-types-of-hidden-coupling-and",
-      "title": "Top Types of Hidden Coupling and How to Deal With Them",
-      "link": "https://blog.bytebytego.com/p/top-types-of-hidden-coupling-and",
-      "source": "ByteByteGo",
-      "weight": 0,
-      "date": "2026-11-12T16:30:41.000Z",
-      "summary": "When you create an architecture diagram, you usually try to show the services, databases, queues, and the connections between these different components.",
-      "importance": "medium"
-    },
-    {
       "id": "https://chipsandcheese.com/p/talking-zen-6-with-mike-clark-at",
       "title": "Talking Zen 6 with Mike Clark at AMD In-Depth",
       "link": "https://chipsandcheese.com/p/talking-zen-6-with-mike-clark-at",
@@ -1426,16 +1436,6 @@
       "weight": 1,
       "date": "2026-10-21T16:58:21.000Z",
       "summary": "Will Larson, CTO of Imprint, explores how AI and shifting industry expectations are changing engineering management, career ladders, and the path from engineer to CTO.",
-      "importance": "medium"
-    },
-    {
-      "id": "https://newsletter.pragmaticengineer.com/p/whats-the-roi-of-software-engineers",
-      "title": "What’s the ROI of software engineers’ spending on AI?",
-      "link": "https://newsletter.pragmaticengineer.com/p/whats-the-roi-of-software-engineers",
-      "source": "Pragmatic Engineer",
-      "weight": 1,
-      "date": "2026-10-20T17:34:18.000Z",
-      "summary": "AI spending has greatly increased at most companies this year, but has it actually changed shipping velocity and PR output? We analyse data from 27 companies – with some interesting findings",
       "importance": "medium"
     },
     {
