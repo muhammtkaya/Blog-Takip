@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T07:25:12.419Z",
+  "generatedAt": "2026-12-08T01:41:45.493Z",
   "count": 290,
   "sources": [
     "Decrypt",
@@ -18,6 +18,196 @@
     "Chips and Cheese"
   ],
   "items": [
+    {
+      "id": "https://simonwillison.net/2026/Dec/7/llm/",
+      "title": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)",
+      "link": "https://simonwillison.net/2026/Dec/7/llm/",
+      "source": "Simon Willison",
+      "weight": 1,
+      "date": "2026-12-07T23:57:32.000Z",
+      "summary": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7) I've expanded the scope of my advent calendar series to include other projects in the wider Datasette ecosystem, so today's video is about LLM . I demonstrate the two biggest features to land in LLM this year, both from LLM 0.32 in August . The first is reasoning support: LLM can now display ",
+      "importance": "medium"
+    },
+    {
+      "id": "https://decrypt.co/?p=384774",
+      "title": "Bitcoin OG Who Called Craig Wright a Fraud Moves $714 Million as Dormant BTC Awakens",
+      "link": "https://decrypt.co/384774/bitcoin-og-craig-wright-fraud-moves-714-million-dormant-btc",
+      "source": "Decrypt",
+      "weight": 2,
+      "date": "2026-12-07T22:31:03.000Z",
+      "summary": "An early miner could move more than $1 billion in Bitcoin, according to Galaxy, as separate research shows only 9.7% of recently reactivated dormant coins reached identified cryptocurrency exchange wallets.",
+      "importance": "important"
+    },
+    {
+      "id": "https://simonwillison.net/2026/Dec/7/transcribe-2/",
+      "title": "A web app for running live transcription through Cohere Transcribe 2",
+      "link": "https://simonwillison.net/2026/Dec/7/transcribe-2/",
+      "source": "Simon Willison",
+      "weight": 1,
+      "date": "2026-12-07T21:46:56.000Z",
+      "summary": "Cohere released their new Transcribe 2 family of speech-to-text models this morning - two models, one full-sized and one \"nano\" variant, both under the Apache 2.0 license. I had Claude Opus 5.5 help build a web app for exercising the models which upgrades them to handle live transcription. The new models score well on the Hugging Face OpenASR leaderboard . The full model is 4.32GB while the Nano m",
+      "importance": "important"
+    },
+    {
+      "id": "https://decrypt.co/?p=384772",
+      "title": "Your Hisense TV Is Spying on What You Watch—And the Privacy Setting Is a Decoy",
+      "link": "https://decrypt.co/384772/your-hisense-tv-spying-privacy-setting",
+      "source": "Decrypt",
+      "weight": 2,
+      "date": "2026-12-07T21:36:04.000Z",
+      "summary": "A researcher found Hisense's smart TVs quietly send a \"fingerprint\" of whatever's on screen—including your PS5 games and streaming—to an ad firm, and the usual privacy toggle doesn't turn it off.",
+      "importance": "important"
+    },
+    {
+      "id": "https://decrypt.co/?p=384764",
+      "title": "Binance Moves $15 Billion in Bitcoin to New Wallets Amid AI, Quantum Security Fears",
+      "link": "https://decrypt.co/384764/binance-moves-15-billion-bitcoin-wallets-ai-quantum-security-fears",
+      "source": "Decrypt",
+      "weight": 2,
+      "date": "2026-12-07T20:33:41.000Z",
+      "summary": "Binance has moved more than 340,000 BTC into fresh addresses and pledged at least $10 million to help the crypto industry prepare for future threats from AI and quantum computing.",
+      "importance": "important"
+    },
+    {
+      "id": "https://decrypt.co/?p=384761",
+      "title": "Nestlé Probes Breach as Hackers Demand $80 Million in Bitcoin or Monero",
+      "link": "https://decrypt.co/384761/nestle-probes-breach-hackers-demand-80-million-bitcoin-monero",
+      "source": "Decrypt",
+      "weight": 2,
+      "date": "2026-12-07T19:33:43.000Z",
+      "summary": "Hackers threatened to leak the food giant's internal data unless it pays $80 million in Bitcoin or Monero, in an attack attributed to the same group blamed for last month's Holcim hack.",
+      "importance": "important"
+    },
+    {
+      "id": "https://decrypt.co/?p=384753",
+      "title": "Nvidia Shares Plunge as Secret China Deal Surfaces, Board Sued Over Jensen Huang’s Return",
+      "link": "https://decrypt.co/384753/nvidia-shares-plunge-secret-china-deal-board-sued-jensen-huang",
+      "source": "Decrypt",
+      "weight": 2,
+      "date": "2026-12-07T19:02:09.000Z",
+      "summary": "The chipmaker has lost nearly half its value since October, with a shareholder challenging Huang’s reinstatement as CEO and newly disclosed accounting weaknesses adding to the company’s mounting legal troubles.",
+      "importance": "important"
+    },
+    {
+      "id": "https://decrypt.co/?p=384723",
+      "title": "Tesla Stock Crashes as SpaceX Merger Talks End—What Happens to Their $1.4 Billion in Bitcoin?",
+      "link": "https://decrypt.co/384723/tesla-stock-crashes-spacex-merger-talks-end-what-happens-bitcoin",
+      "source": "Decrypt",
+      "weight": 2,
+      "date": "2026-12-07T18:16:03.000Z",
+      "summary": "Elon Musk's dream of combining Tesla and SpaceX has fallen apart, leaving more than 30,000 Bitcoin split between two companies as the crypto market struggles to recover from its crash.",
+      "importance": "important"
+    },
+    {
+      "id": "https://decrypt.co/?p=384739",
+      "title": "BlackRock, Coinbase and Galaxy Throw Weight Behind Bitcoin Quantum Defense Plan",
+      "link": "https://decrypt.co/384739/blackrock-coinbase-galaxy-bitcoin-quantum-defense-plan",
+      "source": "Decrypt",
+      "weight": 2,
+      "date": "2026-12-07T17:46:04.000Z",
+      "summary": "The Bitcoin Security Consortium pledged to fund, review and test developers' plan to add post-quantum signatures, while respecting Bitcoin's open development process.",
+      "importance": "important"
+    },
+    {
+      "id": "https://decrypt.co/?p=384686",
+      "title": "Bitcoin Bounces as Crypto Market Fear Hits All-Time High: Is the Worst Over?",
+      "link": "https://decrypt.co/384686/bitcoin-price-bounces-crypto-market-fear-all-time-high",
+      "source": "Decrypt",
+      "weight": 2,
+      "date": "2026-12-07T16:46:02.000Z",
+      "summary": "Bitcoin recovered from a near-three-year low as AI developers downplayed cryptographic risks, but record market fear and a looming Federal Reserve rate hike threaten to derail the cryptocurrency's tentative rebound.",
+      "importance": "important"
+    },
+    {
+      "id": "https://blog.bytebytego.com/p/what-is-machine-unlearning-and-how",
+      "title": "What Is Machine Unlearning And How It Works",
+      "link": "https://blog.bytebytego.com/p/what-is-machine-unlearning-and-how",
+      "source": "ByteByteGo",
+      "weight": 0,
+      "date": "2026-12-07T16:31:03.000Z",
+      "summary": "In this article, we’re going to look at what machine unlearning is and how it works.",
+      "importance": "medium"
+    },
+    {
+      "id": "https://decrypt.co/?p=384712",
+      "title": "'Fire, Ready, Aim': Tom Lee Buys the Ethereum Dip Through the Quantum Crash",
+      "link": "https://decrypt.co/384712/fire-ready-aim-tom-lee-buys-ethereum-dip-quantum-crash",
+      "source": "Decrypt",
+      "weight": 2,
+      "date": "2026-12-07T16:25:06.000Z",
+      "summary": "Bitmine Chairman Tom Lee dismissed the quantum- and AI-driven crash as a \"fire, ready, aim\" reaction, citing Anthropic and OpenAI's assurance that their findings don't affect post-quantum standards.",
+      "importance": "important"
+    },
+    {
+      "id": "https://decrypt.co/?p=384674",
+      "title": "Morning Minute: The NSA Wants Clearances for AI Cryptography Research",
+      "link": "https://decrypt.co/384674/morning-minute-the-nsa-wants-clearances-for-ai-cryptography-research",
+      "source": "Decrypt",
+      "weight": 2,
+      "date": "2026-12-07T14:37:02.000Z",
+      "summary": "Crypto prices fell off a cliff on Friday, largely due to the “cryptography is cracked” rumor mill. Now the NSA is stepping in...",
+      "importance": "important"
+    },
+    {
+      "id": "https://jack-clark.net/2026/12/07/import-ai-484-semi-autonomous-ai-research-googles-cell-llm-and-a-love-letter-for-an-ai/",
+      "title": "Import AI 484: Semi-autonomous AI research; Google’s cell LLM; and a love letter for an AI",
+      "link": "https://jack-clark.net/2026/12/07/import-ai-484-semi-autonomous-ai-research-googles-cell-llm-and-a-love-letter-for-an-ai/",
+      "source": "Import AI",
+      "weight": 2,
+      "date": "2026-12-07T14:02:45.000Z",
+      "summary": "Welcome to Import AI, a newsletter about AI research. Import AI runs on arXiv, cappuccinos, and feedback from readers. A shorter issue than usual this week because one of my kids has a fever so my weekend has been spent replenishing popsicles and having multiple ‘tea parties’ at a play kitchen. Subscribe now New benchmark […]",
+      "importance": "important"
+    },
+    {
+      "id": "https://decrypt.co/?p=384675",
+      "title": "Strategy Buys $24M in Bitcoin, Says the 'Fear Is Louder Than the Threat'",
+      "link": "https://decrypt.co/384675/strategy-buys-24m-in-bitcoin-says-the-fear-is-louder-than-the-threat",
+      "source": "Decrypt",
+      "weight": 2,
+      "date": "2026-12-07T13:51:41.000Z",
+      "summary": "Michael Saylor's firm also repurchased $293 million of its STRC preferred stock, as rival Bitcoin treasury firms take a more defensive stance.",
+      "importance": "important"
+    },
+    {
+      "id": "https://decrypt.co/?p=384672",
+      "title": "UK Regulators Target 2028 for Permanent Tokenized Securities Regime",
+      "link": "https://decrypt.co/384672/uk-regulators-target-2028-for-permanent-tokenized-securities-regime",
+      "source": "Decrypt",
+      "weight": 2,
+      "date": "2026-12-07T11:40:49.000Z",
+      "summary": "The FCA and the Bank of England have published 18 commitments to help firms issue, trade and settle tokenized assets in UK wholesale markets.",
+      "importance": "important"
+    },
+    {
+      "id": "https://decrypt.co/?p=384669",
+      "title": "UK's Smarter Web Company Sells Over a Quarter of Its Bitcoin to Repay Coinbase Loan",
+      "link": "https://decrypt.co/384669/uks-smarter-web-company-sells-over-a-quarter-of-its-bitcoin-to-repay-coinbase-loan",
+      "source": "Decrypt",
+      "weight": 2,
+      "date": "2026-12-07T11:28:35.000Z",
+      "summary": "The London-listed firm sold 805 BTC at about a third of its average purchase price, as it seeks to remove liquidation risk.",
+      "importance": "important"
+    },
+    {
+      "id": "https://decrypt.co/?p=384661",
+      "title": "NSA Weighs Security Clearances for AI Cryptography Research: Report",
+      "link": "https://decrypt.co/384661/nsa-weighs-security-clearances-for-ai-cryptography-research-report",
+      "source": "Decrypt",
+      "weight": 2,
+      "date": "2026-12-07T10:40:03.000Z",
+      "summary": "The proposals would be the toughest U.S. curbs on cryptography since the 1990s, with Google, OpenAI and Anthropic already pausing work.",
+      "importance": "important"
+    },
+    {
+      "id": "https://simonwillison.net/2026/Dec/7/datasette-llm-2/",
+      "title": "datasette-llm 0.3a0",
+      "link": "https://simonwillison.net/2026/Dec/7/datasette-llm-2/",
+      "source": "Simon Willison",
+      "weight": 1,
+      "date": "2026-12-07T07:03:41.000Z",
+      "summary": "Release: datasette-llm 0.3a0 Users with the new manage-llm-models permission can choose the default model for each purpose, and which models are allowed or blocked, at /-/llm . Settings in datasette.yaml take priority. Changes are stored in Datasette's internal database, and the page shows a history of who changed what. #14 Today's advent calendar video includes a demo of this feature at 4m26s . I",
+      "importance": "important"
+    },
     {
       "id": "https://simonwillison.net/2026/Dec/7/llm-ui-smells/",
       "title": "LLM UI Smells & How to Avoid Them",
@@ -289,26 +479,6 @@
       "importance": "important"
     },
     {
-      "id": "https://decrypt.co/?p=384545",
-      "title": "Metaplanet Could Sell 15% of Its Bitcoin, Ditches 100,000 BTC Target",
-      "link": "https://decrypt.co/384545/metaplanet-could-sell-15-of-its-bitcoin-ditches-100000-btc-target",
-      "source": "Decrypt",
-      "weight": 2,
-      "date": "2026-12-04T12:27:35.000Z",
-      "summary": "The Tokyo-listed Bitcoin treasury firm says it may sell part of its stack to fund share buybacks, as Bitcoin slumps to two-year lows.",
-      "importance": "important"
-    },
-    {
-      "id": "https://decrypt.co/?p=384542",
-      "title": "'What Was the First Clue, Sherlock?': Senators Grill Jensen Huang Over China Chips",
-      "link": "https://decrypt.co/384542/what-was-the-first-clue-sherlock-senators-grill-jensen-huang-over-china-chips",
-      "source": "Decrypt",
-      "weight": 2,
-      "date": "2026-12-04T10:36:15.000Z",
-      "summary": "Nvidia's CEO conceded chips were being smuggled into China, as Elizabeth Warren accused him of lying to Congress and Trump hedged his support.",
-      "importance": "important"
-    },
-    {
       "id": "https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry/",
       "title": "Creating tables and data entry in Datasette (Datasette Advent Day 3)",
       "link": "https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry/",
@@ -319,46 +489,6 @@
       "importance": "medium"
     },
     {
-      "id": "https://decrypt.co/?p=384540",
-      "title": "Your Coins Are Fine? OpenAI and Anthropic Haven’t Broken RSA Encryption: Report",
-      "link": "https://decrypt.co/384540/your-coins-are-fine-openai-anthropic-havent-broken-encryption",
-      "source": "Decrypt",
-      "weight": 2,
-      "date": "2026-12-03T22:06:03.000Z",
-      "summary": "New disclosures from OpenAI and Anthropic sparked a global encryption scare, but people briefed on the findings say RSA-2048 remains intact.",
-      "importance": "important"
-    },
-    {
-      "id": "https://decrypt.co/?p=384535",
-      "title": "'Code Red': Coinbase CEO Orders Employees to Accelerate Post-Quantum Protections",
-      "link": "https://decrypt.co/384535/code-red-coinbase-ceo-orders-employees-accelerate-post-quantum",
-      "source": "Decrypt",
-      "weight": 2,
-      "date": "2026-12-03T21:16:02.000Z",
-      "summary": "Coinbase is making quantum-resistant security its top priority after a U.S. intelligence warning rattled crypto markets, despite CEO Brian Armstrong saying customer assets face no immediate threat from recent discoveries.",
-      "importance": "important"
-    },
-    {
-      "id": "https://decrypt.co/?p=384534",
-      "title": "Zcash Pumps as Bitcoin Crashes, With a Quantum-Safe Upgrade Due in Weeks",
-      "link": "https://decrypt.co/384534/zcash-pumps-bitcoin-crashes-quantum-safe-upgrade",
-      "source": "Decrypt",
-      "weight": 2,
-      "date": "2026-12-03T20:36:28.000Z",
-      "summary": "Zakura’s proposed “Bonsai” signature scheme, which developers reached broad consensus to deploy in December, sent ZEC up 17% even as Bitcoin plunged to a multi-year low on the same quantum fears.",
-      "importance": "important"
-    },
-    {
-      "id": "https://decrypt.co/?p=384526",
-      "title": "Elon Musk Says Bitcoin Is 'Safe for Now': What Does That Mean Exactly?",
-      "link": "https://decrypt.co/384526/elon-musk-bitcoin-safe-for-now-what-does-that-mean-exactly",
-      "source": "Decrypt",
-      "weight": 2,
-      "date": "2026-12-03T19:38:02.000Z",
-      "summary": "A cryptic tweet from Elon Musk followed warnings from the U.S. government and tech giants about cryptography. Here's what is known about the potential threat to Bitcoin and its security.",
-      "importance": "important"
-    },
-    {
       "id": "https://simonwillison.net/2026/Dec/3/datasette-graphql/",
       "title": "datasette-graphql 3.1a0",
       "link": "https://simonwillison.net/2026/Dec/3/datasette-graphql/",
@@ -366,26 +496,6 @@
       "weight": 1,
       "date": "2026-12-03T19:04:57.000Z",
       "summary": "Release: datasette-graphql 3.1a0 The most notable features in this release for the Datasette GraphQL API endpoint plugin: GraphQL queries now run as the signed-in actor, so they work on instances and tables that require authentication - whether the actor signed in with a cookie or an API token. #97 Upgraded the bundled GraphiQL from 1.5.1 to 4.1.2. #106 GraphiQL now sends queries to the correct en",
-      "importance": "important"
-    },
-    {
-      "id": "https://decrypt.co/?p=384505",
-      "title": "What Is Lattice-Based Cryptography? Inside Post-Quantum Security",
-      "link": "https://decrypt.co/resources/what-is-lattice-based-cryptography-inside-post-quantum-security",
-      "source": "Decrypt",
-      "weight": 2,
-      "date": "2026-12-03T18:36:02.000Z",
-      "summary": "Lattice-based cryptography underpins new standards built to resist quantum computers. Here's how it works and why AI put it in the spotlight.",
-      "importance": "important"
-    },
-    {
-      "id": "https://decrypt.co/?p=384507",
-      "title": "Satoshi-Era Bitcoin Stirs: Oldest-Ever Dormant Coins Move as Market Panics",
-      "link": "https://decrypt.co/384507/satoshi-era-bitcoin-stirs-oldest-ever-dormant-coins-move",
-      "source": "Decrypt",
-      "weight": 2,
-      "date": "2026-12-03T18:04:54.000Z",
-      "summary": "Early Bitcoin mining rewards worth $47 million moved Thursday, but Galaxy Research identified a common link among the wallets that has nothing to do with advances in AI.",
       "importance": "important"
     },
     {
@@ -399,26 +509,6 @@
       "importance": "medium"
     },
     {
-      "id": "https://decrypt.co/?p=384492",
-      "title": "Bitcoin Crashes to Two-Year Low: It’s Not Just AI and Quantum Fears",
-      "link": "https://decrypt.co/384492/bitcoin-price-crashes-two-year-low-ai-quantum-fears",
-      "source": "Decrypt",
-      "weight": 2,
-      "date": "2026-12-03T16:58:47.000Z",
-      "summary": "Bitcoin is suffering its sharpest daily sell-off in four years, breaking a historically significant support zone even as long-term holders accumulate at levels not seen since the FTX collapse.",
-      "importance": "important"
-    },
-    {
-      "id": "https://decrypt.co/?p=384485",
-      "title": "This Week, Crypto Remembered What Its Name Means",
-      "link": "https://decrypt.co/384485/this-week-crypto-remembered-what-its-name-means",
-      "source": "Decrypt",
-      "weight": 2,
-      "date": "2026-12-03T16:31:02.000Z",
-      "summary": "StarkWare CEO Eli Ben-Sasson on what Anthropic's lattice research and the NSA's warning mean for the field crypto is named after.",
-      "importance": "important"
-    },
-    {
       "id": "https://blog.bytebytego.com/p/workflows-and-durable-execution-beyond",
       "title": "Workflows and Durable Execution: Beyond Request-Response",
       "link": "https://blog.bytebytego.com/p/workflows-and-durable-execution-beyond",
@@ -429,36 +519,6 @@
       "importance": "medium"
     },
     {
-      "id": "https://decrypt.co/?p=384023",
-      "title": "Polygon Brings Its Cross-Border Payments Stack to Coinbase’s Base",
-      "link": "https://decrypt.co/384023/polygon-cross-border-payments-stack-coinbase-base",
-      "source": "Decrypt",
-      "weight": 2,
-      "date": "2026-12-03T14:01:03.000Z",
-      "summary": "Businesses paying sellers abroad can now send USDC on Base or deliver local currency to bank accounts through a single integration, as Polygon extends its payments platform to the Coinbase-incubated network.",
-      "importance": "important"
-    },
-    {
-      "id": "https://decrypt.co/?p=384472",
-      "title": "ApeCoin Drops to Record Low After ApeChain Exploit Conjures 268M APE",
-      "link": "https://decrypt.co/384472/apecoin-drops-to-record-low-after-apechain-exploit-conjures-268m-ape",
-      "source": "Decrypt",
-      "weight": 2,
-      "date": "2026-12-03T13:52:44.000Z",
-      "summary": "An attacker doubled a balance of 1 APE 28 times in a single transaction, bridging out 138 million tokens before ApeChain was paused.",
-      "importance": "important"
-    },
-    {
-      "id": "https://decrypt.co/?p=384468",
-      "title": "Morning Minute: Bitcoin Plummets as The NSA Warns Post-Quantum Crypto Needed Now",
-      "link": "https://decrypt.co/384468/morning-minute-bitcoin-plummets-as-the-nsa-warns-post-quantum-crypto-needed-now",
-      "source": "Decrypt",
-      "weight": 2,
-      "date": "2026-12-03T13:19:41.000Z",
-      "summary": "Bitcoin has fallen 15% overnight to new multi-year lows in the wake of the latest warning about AI-powered threats to cryptography.",
-      "importance": "important"
-    },
-    {
       "id": "01M8XVW93E0KAJH0HTD8QVZM69",
       "title": "Project Quantum Leap: Cloudflare will be fully post-quantum in 2027",
       "link": "https://blog.cloudflare.com/project-quantum-leap/",
@@ -467,16 +527,6 @@
       "date": "2026-12-03T12:13:29.000Z",
       "summary": "Cloudflare spent almost a decade helping push the industry to post-quantum cryptography. Now that AI-accelerated research has made the move to post-quantum even more urgent we’ve moved our deadline to be fully post-quantum from 2029 to 2027.",
       "importance": "medium"
-    },
-    {
-      "id": "https://decrypt.co/?p=384466",
-      "title": "Ethereum's Vitalik Buterin Criticizes 'Vagueposting' Over AI Threats to Cryptography",
-      "link": "https://decrypt.co/384466/vitalik-buterin-criticizes-vagueposting-over-ai-threats-to-cryptography",
-      "source": "Decrypt",
-      "weight": 2,
-      "date": "2026-12-03T11:28:20.000Z",
-      "summary": "The Ethereum co-founder said researchers should publish their findings openly, or at least say which algorithms are affected.",
-      "importance": "important"
     },
     {
       "id": "https://simonwillison.net/2026/Dec/3/matthew-prince/",
@@ -759,16 +809,6 @@
       "importance": "medium"
     },
     {
-      "id": "https://simonwillison.net/2026/Nov/27/datasette-mcp/",
-      "title": "datasette-mcp 0.4",
-      "link": "https://simonwillison.net/2026/Nov/27/datasette-mcp/",
-      "source": "Simon Willison",
-      "weight": 1,
-      "date": "2026-11-27T00:26:17.000Z",
-      "summary": "Release: datasette-mcp 0.4 Fixed for compatibility with Datasette 1.0a44 . Tags: model-context-protocol , datasette",
-      "importance": "important"
-    },
-    {
       "id": "https://blog.bytebytego.com/p/the-life-of-a-database-row-what-really",
       "title": "The Life of a Database Row: What Really Happens Behind the Scenes",
       "link": "https://blog.bytebytego.com/p/the-life-of-a-database-row-what-really",
@@ -776,26 +816,6 @@
       "weight": 0,
       "date": "2026-11-26T16:30:34.000Z",
       "summary": "In this article, we’ll look at the life of a row in the database with respect to these operations.",
-      "importance": "medium"
-    },
-    {
-      "id": "https://simonwillison.net/2026/Nov/26/jack-despain-zhou/",
-      "title": "Quoting Jack Despain Zhou",
-      "link": "https://simonwillison.net/2026/Nov/26/jack-despain-zhou/",
-      "source": "Simon Willison",
-      "weight": 1,
-      "date": "2026-11-26T15:09:31.000Z",
-      "summary": "Among the many already existing effects of AI has been a great de-individualization. I open a YouTube video, and I hear Claude. I sit in a conference presentation, and I hear Claude. I open my email inbox, and I find pitches and articles from ostensibly serious people with ostensibly serious credentials attached to ostensibly serious institutions who want to publish things attached to their reputa",
-      "importance": "medium"
-    },
-    {
-      "id": "https://simonwillison.net/2026/Nov/26/sqlite3-rsync/",
-      "title": "sqlite3_rsync: Database Remote-Copy Tool For SQLite",
-      "link": "https://simonwillison.net/2026/Nov/26/sqlite3-rsync/",
-      "source": "Simon Willison",
-      "weight": 1,
-      "date": "2026-11-26T06:08:25.000Z",
-      "summary": "sqlite3_rsync: Database Remote-Copy Tool For SQLite This additional SQLite tool has been around for a while now - it was added as \"experimental\" in SQLite 3.47.0 in October 2024 and enhanced in SQLite 3.50.0 in May 2025 . It was only today that I understood one of its most attractive characteristics. Normally, if you want to grab a snapshot copy of a SQLite database, you need to use either the bac",
       "importance": "medium"
     },
     {
@@ -1169,16 +1189,6 @@
       "importance": "medium"
     },
     {
-      "id": "https://blog.bytebytego.com/p/last-call-for-enrollment-build-production",
-      "title": "LAST CALL FOR ENROLLMENT: Build Production Grade AI Systems",
-      "link": "https://blog.bytebytego.com/p/last-call-for-enrollment-build-production",
-      "source": "ByteByteGo",
-      "weight": 0,
-      "date": "2026-11-11T19:58:17.000Z",
-      "summary": "Enrollment closes in 24 hours for Build Production Grade AI Systems. We kick off tomorrow, November 12, at 5pm PT.",
-      "importance": "medium"
-    },
-    {
       "id": "01M742VWRK37TPYYPMXERSCWKN",
       "title": "Choosing QuePaxa, an unusual consensus algorithm",
       "link": "https://blog.cloudflare.com/choosing-quepaxa/",
@@ -1517,16 +1527,6 @@
       "date": "2026-09-29T16:07:30.000Z",
       "summary": "Laptop chips have gotten very powerful in recent years, with increasing CPU core counts, more powerful iGPUs, and higher DRAM bandwidth to feed that compute.",
       "importance": "medium"
-    },
-    {
-      "id": "https://jack-clark.net/2026/09/28/import-ai-474-platonic-mindspace-tpus-in-space-zhipu-starts-an-outer-rsi-loop/",
-      "title": "Import AI 474: Platonic mindspace; TPUs in space; Zhipu starts an outer RSI loop",
-      "link": "https://jack-clark.net/2026/09/28/import-ai-474-platonic-mindspace-tpus-in-space-zhipu-starts-an-outer-rsi-loop/",
-      "source": "Import AI",
-      "weight": 2,
-      "date": "2026-09-28T12:32:03.000Z",
-      "summary": "Welcome to Import AI, a newsletter about AI research. Import AI runs on arXiv, cappuccinos, and feedback from readers. If you’d like to support this, please subscribe. Subscribe now Are minds patterns from a Platonic space, with bodies and machines as their interfaces, Michael Levin asks:…A mind-bending paper asking us to reconsider basic assumptions about […]",
-      "importance": "important"
     },
     {
       "id": "http://brooker.co.za/blog/2026/09/28/engineering-system-one",
