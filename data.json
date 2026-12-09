@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T17:57:49.687Z",
+  "generatedAt": "2026-12-09T03:36:23.574Z",
   "count": 290,
   "sources": [
     "Decrypt",
@@ -18,6 +18,96 @@
     "Chips and Cheese"
   ],
   "items": [
+    {
+      "id": "https://simonwillison.net/2026/Dec/8/the-datasette-json-api/",
+      "title": "The Datasette JSON API (Datasette Advent Day 8)",
+      "link": "https://simonwillison.net/2026/Dec/8/the-datasette-json-api/",
+      "source": "Simon Willison",
+      "weight": 1,
+      "date": "2026-12-08T23:58:28.000Z",
+      "summary": "The Datasette JSON API (Datasette Advent Day 8) A video introduction to the Datasette 1.0 alpha JSON API , for both reading and modifying data. Data modifications require API keys, so I demonstrate the new interface for creating an API key that can take action on your behalf using all or a subset of your account's permissions. Tags: json , youtube , datasette",
+      "importance": "medium"
+    },
+    {
+      "id": "https://simonwillison.net/2026/Dec/8/earshot/",
+      "title": "Earshot: speech to text that stays on your device",
+      "link": "https://simonwillison.net/2026/Dec/8/earshot/",
+      "source": "Simon Willison",
+      "weight": 1,
+      "date": "2026-12-08T22:38:00.000Z",
+      "summary": "Earshot: speech to text that stays on your device I wrote about Cohere Transcript 2 Nano yesterday, and how I was able to get it working for real time transcription on my Mac. That model is still 933MB though, so too big to comfortably run in WebAssembly in a browser... ... or so I thought. Robert Wittams used Opus 5.5 to help port the model to ONNX and quantiz it to 4 bits, reducing it in size to",
+      "importance": "medium"
+    },
+    {
+      "id": "https://decrypt.co/?p=384853",
+      "title": "'Can You Shut Up Already?': Crypto World Turns on Cloudflare's 'Serial Vagueposter' Over Another Bitcoin Warning",
+      "link": "https://decrypt.co/384853/cloudflare-ceo-bitcoin-quantum-warning-backlash",
+      "source": "Decrypt",
+      "weight": 2,
+      "date": "2026-12-08T21:46:03.000Z",
+      "summary": "Matthew Prince reignited the debate over Bitcoin’s cryptographic security, drawing criticism from industry figures over his vague warnings and prompting a Community Note questioning the evidence behind his latest claim.",
+      "importance": "important"
+    },
+    {
+      "id": "https://decrypt.co/?p=384846",
+      "title": "Bitcoin Developers Have a Plan B if AI or Quantum Computers Break Its Future Security",
+      "link": "https://decrypt.co/384846/bitcoin-developers-plan-b-quantum-computers-break-future-security",
+      "source": "Decrypt",
+      "weight": 2,
+      "date": "2026-12-08T20:36:02.000Z",
+      "summary": "A group of developers wants to give Bitcoin wallets a backup way to spend coins if their proposed new security system eventually fails. Existing holdings are a separate problem, though.",
+      "importance": "important"
+    },
+    {
+      "id": "https://decrypt.co/?p=384843",
+      "title": "Google Launches Nano Banana 3, Taking on OpenAI and Photoshop With More Precise Image Editing",
+      "link": "https://decrypt.co/384843/google-launches-nano-banana-3-openai-photoshop",
+      "source": "Decrypt",
+      "weight": 2,
+      "date": "2026-12-08T19:46:03.000Z",
+      "summary": "Google’s latest image model introduces editable layers, precise color and typography controls, and more as the AI image generation race shifts toward professional design and editing.",
+      "importance": "important"
+    },
+    {
+      "id": "https://simonwillison.net/2026/Dec/8/anthropic/",
+      "title": "Quoting Anthropic",
+      "link": "https://simonwillison.net/2026/Dec/8/anthropic/",
+      "source": "Simon Willison",
+      "weight": 1,
+      "date": "2026-12-08T19:17:25.000Z",
+      "summary": "Starting today, our Usage Policy will prohibit using Claude to develop novel or improved methods to break widely used cryptography, or to solve the mathematical problems its security relies on. &mdash; Anthropic , Updates to our Usage Policy and cyber safeguards for cryptanalysis Tags: anthropic , claude , ai , llms , ai-ethics , generative-ai , ai-security-research , cryptography",
+      "importance": "medium"
+    },
+    {
+      "id": "https://decrypt.co/?p=384837",
+      "title": "The Fed Will Decide on Interest Rates Tomorrow: Here’s What to Expect",
+      "link": "https://decrypt.co/384837/fed-decide-interest-rates-heres-what-expect",
+      "source": "Decrypt",
+      "weight": 2,
+      "date": "2026-12-08T19:16:03.000Z",
+      "summary": "Markets are almost certain the Fed will raise interest rates on Wednesday, despite Donald Trump’s demands for a cut. For Bitcoin traders, the bigger concern is what happens in 2027.",
+      "importance": "important"
+    },
+    {
+      "id": "01M9BAS3A39BVKQEGXYXT8J8KX",
+      "title": "Making sites using Cloudflare easier to find",
+      "link": "https://blog.cloudflare.com/ai-discovery/",
+      "source": "Cloudflare Blog",
+      "weight": 1,
+      "date": "2026-12-08T19:06:08.000Z",
+      "summary": "Our pilot helped discover hundreds of millions of new pages using just 1% of our network. Now we're bringing the same benefit to every site using Cloudflare.",
+      "importance": "medium"
+    },
+    {
+      "id": "https://decrypt.co/?p=384839",
+      "title": "Microsoft Wants Governments to Put Legal Limits on AI Development",
+      "link": "https://decrypt.co/384839/microsoft-wants-governments-legal-limits-ai-development",
+      "source": "Decrypt",
+      "weight": 2,
+      "date": "2026-12-08T18:36:03.000Z",
+      "summary": "Microsoft wants mandatory government testing of the most powerful AI models, restrictions on dangerous capabilities, and banking-style identity checks for cloud customers as concerns over AI and encryption continue mounting.",
+      "importance": "important"
+    },
     {
       "id": "https://decrypt.co/?p=384815",
       "title": "ETH, HYPE, BTC, SILVER, NVDA: Most Traded Perps On Decrypt",
@@ -107,6 +197,16 @@
       "date": "2026-12-08T10:12:57.000Z",
       "summary": "The AI-discovered flaw does not require a quantum computer to exploit, though its severity and which curves it affects remain unclear.",
       "importance": "important"
+    },
+    {
+      "id": "http://brooker.co.za/blog/2026/12/08/incorrectness",
+      "title": "Correct Software II: What Went Wrong",
+      "link": "http://brooker.co.za/blog/2026/12/08/incorrectness.html",
+      "source": "Marc Brooker",
+      "weight": 0,
+      "date": "2026-12-08T00:00:00.000Z",
+      "summary": "Correct Software II: What Went Wrong Liveness. In my last post on Building Correct Systems Software I described the work I’d done on testing and verifying lease client, a time-based lock client for DynamoDB and DSQL. In the post, I said this: This code is likely to have the lowest bug density of any code I’ve written in 30 years of writing software for money. And that’s despite me not having read ",
+      "importance": "medium"
     },
     {
       "id": "https://simonwillison.net/2026/Dec/7/llm/",
@@ -389,16 +489,6 @@
       "importance": "important"
     },
     {
-      "id": "https://decrypt.co/?p=384641",
-      "title": "Ripple CEO Says 2028 'No Longer Soon Enough' for Quantum-Safe XRP",
-      "link": "https://decrypt.co/384641/ripple-ceo-2028-no-longer-soon-enough-quantum-safe-xrp",
-      "source": "Decrypt",
-      "weight": 2,
-      "date": "2026-12-05T17:01:02.000Z",
-      "summary": "Ripple is speeding up its plan to protect the XRP Ledger from future quantum computers, making it a top priority for 2027.",
-      "importance": "important"
-    },
-    {
       "id": "https://blog.bytebytego.com/p/ep235-classic-rag-graphrag-and-agentic",
       "title": "EP235: Classic RAG, GraphRAG & Agentic RAG",
       "link": "https://blog.bytebytego.com/p/ep235-classic-rag-graphrag-and-agentic",
@@ -407,26 +497,6 @@
       "date": "2026-12-05T16:30:58.000Z",
       "summary": "Over to you: Do you think GraphRAG or Agentic RAG is worth the additional complexity?",
       "importance": "medium"
-    },
-    {
-      "id": "https://decrypt.co/?p=384639",
-      "title": "If an AI Helps Hack Your Company, Who Pays? Big Companies Don’t Really Know",
-      "link": "https://decrypt.co/384639/if-ai-helps-hack-your-company-who-pays-big-companies",
-      "source": "Decrypt",
-      "weight": 2,
-      "date": "2026-12-05T16:01:02.000Z",
-      "summary": "As AI makes cyberattacks cheaper and faster, businesses are questioning whether the companies developing these powerful models should also bear some financial responsibility for the damage they help cause.",
-      "importance": "important"
-    },
-    {
-      "id": "https://decrypt.co/?p=384554",
-      "title": "From Bitcoin to Zcash: How Crypto Projects Are Moving to Go Quantum-Safe",
-      "link": "https://decrypt.co/384554/from-bitcoin-to-zcash-how-crypto-projects-are-moving-to-go-quantum-safe",
-      "source": "Decrypt",
-      "weight": 2,
-      "date": "2026-12-05T14:01:04.000Z",
-      "summary": "Developers are fast-tracking post-quantum upgrades after this week's warnings—but some smaller networks already offer protection.",
-      "importance": "important"
     },
     {
       "id": "https://simonwillison.net/2026/Dec/5/lawrence-lessig/",
@@ -457,26 +527,6 @@
       "date": "2026-12-04T23:34:10.000Z",
       "summary": "Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4) Datasette Lite at lite.datasette.io runs the server-side Datasette Python web application entirely in the browser, thanks to WebAssembly and Pyodide . Here's a video intro to what that can do and why it's useful. Also features data from the 2019 Squirrel Census ! Here are those squirrels on a map in Datasette Lite . See the Dat",
       "importance": "medium"
-    },
-    {
-      "id": "https://decrypt.co/?p=384617",
-      "title": "Trump Media Could Get Rekt as Bitcoin Breaches Estimated Loan Liquidation Levels",
-      "link": "https://decrypt.co/384617/trump-media-could-get-rekt-bitcoin-breaches-estimated-loan-liquidation",
-      "source": "Decrypt",
-      "weight": 2,
-      "date": "2026-12-04T22:06:02.000Z",
-      "summary": "The Bitcoin index specified in Trump Media’s loan agreement fell below an independently estimated liquidation range.",
-      "importance": "important"
-    },
-    {
-      "id": "https://decrypt.co/?p=384615",
-      "title": "CFTC Draws the Line on Sports Betting Contracts in New Prediction-Market Rule",
-      "link": "https://decrypt.co/384615/cftc-draws-line-sports-betting-contracts-prediction-market-rule",
-      "source": "Decrypt",
-      "weight": 2,
-      "date": "2026-12-04T21:05:03.000Z",
-      "summary": "The final rule greenlights bets on game outcomes, scores and season stats as \"unlikely\" to violate its public-interest standard, while flagging player-injury, officiating, in-game prop and youth-sports contracts as likely barred.",
-      "importance": "important"
     },
     {
       "id": "https://simonwillison.net/2026/Dec/4/november/",
@@ -786,36 +836,6 @@
       "weight": 1,
       "date": "2026-11-28T17:45:40.000Z",
       "summary": "An interesting trend in frontier LLMs released in the second half of 2026 is that they tend to be much better at visual reasoning and creative \"design\" than their predecessors. If you ask these text-output models to create a 2D image (or a 3D model, as discussed here previously ), you're very likely to get a useful result, and you may even get one that's aesthetically impressive. Most importantly,",
-      "importance": "important"
-    },
-    {
-      "id": "https://simonwillison.net/2026/Nov/28/datasette-charts-pie/",
-      "title": "datasette-charts-pie 0.1a0",
-      "link": "https://simonwillison.net/2026/Nov/28/datasette-charts-pie/",
-      "source": "Simon Willison",
-      "weight": 1,
-      "date": "2026-11-28T06:28:23.000Z",
-      "summary": "Release: datasette-charts-pie 0.1a0 I don't like pie charts or donut charts, so I left them out of datasette-charts - but then I needed to build a plugin to exercise the ability to add new chart types... and here we are! Here are live demos (in Datasette Lite) of Pie , Donut , Sunburst , Rose . Tags: datasette-charts , datasette , visualization",
-      "importance": "important"
-    },
-    {
-      "id": "https://simonwillison.net/2026/Nov/28/datasette-charts/",
-      "title": "datasette-charts 0.5a0",
-      "link": "https://simonwillison.net/2026/Nov/28/datasette-charts/",
-      "source": "Simon Willison",
-      "weight": 1,
-      "date": "2026-11-28T02:50:55.000Z",
-      "summary": "Release: datasette-charts 0.5a0 After some extensive prototyping, I added three new chart types to Datasette Charts: Calendar heatmaps , where density of dates over a year is represented as a heatmap calendar. Box plots , capturing the variance of a numeric value by representing the quartiles, median, minimum and maximum values. Active over time , which detects start / end date pairs and uses them",
-      "importance": "important"
-    },
-    {
-      "id": "https://simonwillison.net/2026/Nov/27/datasette-charts/",
-      "title": "datasette-charts 0.4a0",
-      "link": "https://simonwillison.net/2026/Nov/27/datasette-charts/",
-      "source": "Simon Willison",
-      "weight": 1,
-      "date": "2026-11-27T23:57:17.000Z",
-      "summary": "Release: datasette-charts 0.4a0 The new datasette-charts plugin has its own plugin hook to allow other plugins to define new chart types, but I hadn't actually used it for anything yet. I had Claude Opus 5.5 build an experimental plugins just to try out the hook and it came up with a bunch of friction points in the design. This release addresses those, which should make building additional chart p",
       "importance": "important"
     },
     {
@@ -1286,16 +1306,6 @@
       "weight": 1,
       "date": "2026-11-05T15:58:00.000Z",
       "summary": "Maude Lemaire shares lessons from scaling Slack and GitHub, improving performance at Cursor, and using AI while keeping engineering judgment in human hands.",
-      "importance": "medium"
-    },
-    {
-      "id": "01M6HZ245M2MBZAF7ZQXKC85X6",
-      "title": "See the agents, set the terms: New visibility and control for personal agents",
-      "link": "https://blog.cloudflare.com/personal-agents-visibility-control/",
-      "source": "Cloudflare Blog",
-      "weight": 1,
-      "date": "2026-11-04T14:00:00.000Z",
-      "summary": "Personal AI agents have changed how users interact with the web, blurring the lines between automated and human traffic. Learn how Cloudflare gives site owners visibility and control to manage personal agent access.",
       "importance": "medium"
     },
     {
@@ -2236,16 +2246,6 @@
       "weight": 0,
       "date": "2025-10-05T00:00:00.000Z",
       "summary": "Locality, and Temporal-Spatial Hypothesis Good fences make good neighbors? Last week at PGConf NYC, I had the pleasure of hearing Andres Freund talking about the great work he’s been doing to bring async IO to Postgres 18. One particular result caught my eye: a large difference in performance between forward and reverse scans, seemingly driven by read ahead1. The short version is that IO layers (l",
-      "importance": "medium"
-    },
-    {
-      "id": "http://brooker.co.za/blog/2025/09/18/firecracker",
-      "title": "Seven Years of Firecracker",
-      "link": "http://brooker.co.za/blog/2025/09/18/firecracker.html",
-      "source": "Marc Brooker",
-      "weight": 0,
-      "date": "2025-09-18T00:00:00.000Z",
-      "summary": "Seven Years of Firecracker Time flies like an arrow. Fruit flies like a banana. Back at re:Invent 2018, we shared Firecracker with the world. Firecracker is open source software that makes it easy to create and manage small virtual machines. At the time, we talked about Firecracker as one of the key technologies behind AWS Lambda, including how it’d allowed us to make Lambda faster, more efficient",
       "importance": "medium"
     },
     {
