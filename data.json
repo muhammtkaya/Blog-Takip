@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T03:36:23.574Z",
+  "generatedAt": "2026-12-09T20:23:21.063Z",
   "count": 290,
   "sources": [
     "Decrypt",
@@ -19,6 +19,186 @@
   ],
   "items": [
     {
+      "id": "https://decrypt.co/?p=384921",
+      "title": "Solana Recruits Coinbase, Mastercard and Stripe for a 60-Member Quantum Defense Squad",
+      "link": "https://decrypt.co/384921/solana-coinbase-mastercard-stripe-quantum-defense-squad",
+      "source": "Decrypt",
+      "weight": 2,
+      "date": "2026-12-09T19:46:03.000Z",
+      "summary": "The Solana Foundation has pulled together 60 exchanges, custodians, wallet makers and payments firms to steer the network to quantum-resistant cryptography, with mainnet deadlines set for 2027.",
+      "importance": "important"
+    },
+    {
+      "id": "https://decrypt.co/?p=384906",
+      "title": "Coinbase, Ripple and a16z Among 83 Crypto Firms Pledging Post-Quantum Roadmaps",
+      "link": "https://decrypt.co/384906/coinbase-ripple-and-a16z-among-83-crypto-firms-pledging-post-quantum-roadmaps",
+      "source": "Decrypt",
+      "weight": 2,
+      "date": "2026-12-09T19:28:03.000Z",
+      "summary": "Signatories to a Blockchain Association letter will publish post-quantum plans, as Casper targets quantum-safe accounts in early 2027.",
+      "importance": "important"
+    },
+    {
+      "id": "https://decrypt.co/?p=384918",
+      "title": "Fed Raises Interest Rates by 25 Basis Points as Bitcoin Again Trades Above $50K",
+      "link": "https://decrypt.co/384918/fed-raises-interest-rates-25-basis-points-bitcoin-price",
+      "source": "Decrypt",
+      "weight": 2,
+      "date": "2026-12-09T19:10:07.000Z",
+      "summary": "The Federal Reserve raised borrowing costs at its final meeting of 2026 despite President Donald Trump's calls for lower interest rates, as inflation remains well above the central bank's target.",
+      "importance": "important"
+    },
+    {
+      "id": "https://decrypt.co/?p=384910",
+      "title": "AI Agents Now Drive Nearly 80% of Token Usage on OpenRouter",
+      "link": "https://decrypt.co/384910/ai-agents-now-drive-nearly-80-token-usage-openrouter",
+      "source": "Decrypt",
+      "weight": 2,
+      "date": "2026-12-09T18:15:03.000Z",
+      "summary": "AI agents are consuming far more tokens than conventional users on OpenRouter, but their share of spending is considerably smaller, as developers find cheaper ways to run increasingly complex tasks.",
+      "importance": "important"
+    },
+    {
+      "id": "https://decrypt.co/?p=384900",
+      "title": "Cloudflare Stock Slides as Bitcoin Backers Fight FUD With FUD",
+      "link": "https://decrypt.co/384900/cloudflare-stock-slides-bitcoin-quantum-fud",
+      "source": "Decrypt",
+      "weight": 2,
+      "date": "2026-12-09T17:19:04.000Z",
+      "summary": "Crypto Twitter gave Cloudflare CEO Matthew Prince a taste of his own medicine, spreading bogus hack rumors as the company’s shares fell more than 5% before the opening bell.",
+      "importance": "important"
+    },
+    {
+      "id": "https://blog.bytebytego.com/p/how-spotify-used-portal-to-reduce",
+      "title": "How Spotify Used Portal to Reduce Claude Code Tokens by 90%",
+      "link": "https://blog.bytebytego.com/p/how-spotify-used-portal-to-reduce",
+      "source": "ByteByteGo",
+      "weight": 0,
+      "date": "2026-12-09T16:31:01.000Z",
+      "summary": "In this article, we’ll look at how Spotify built Portal to handle this.",
+      "importance": "medium"
+    },
+    {
+      "id": "https://newsletter.pragmaticengineer.com/p/building-a-bare-metal-cloud-provider",
+      "title": "Building a bare-metal cloud provider with 48 people: Railway",
+      "link": "https://newsletter.pragmaticengineer.com/p/building-a-bare-metal-cloud-provider",
+      "source": "Pragmatic Engineer",
+      "weight": 1,
+      "date": "2026-12-09T16:27:02.000Z",
+      "summary": "Railway founder Jake Cooper explains how a team of fewer than 50 built a bare-metal cloud, runs it remotely, and gives engineers room to work with AI.",
+      "importance": "medium"
+    },
+    {
+      "id": "https://decrypt.co/?p=384889",
+      "title": "Google Says 13 Quantum Computers Could Crack a Bitcoin Key in 21 Seconds—But There's a Big If",
+      "link": "https://decrypt.co/384889/google-13-quantum-computers-crack-bitcoin-21-seconds",
+      "source": "Decrypt",
+      "weight": 2,
+      "date": "2026-12-09T16:16:03.000Z",
+      "summary": "Google researchers estimate that networked quantum computers could break Bitcoin's cryptography before transactions are confirmed, but the hardware required to pull off such an attack doesn't exist yet.",
+      "importance": "important"
+    },
+    {
+      "id": "https://decrypt.co/?p=384887",
+      "title": "French Lawmakers Propose Five-Year Jail Terms for Using Privacy Coins and Crypto Mixers",
+      "link": "https://decrypt.co/384887/french-lawmakers-propose-five-year-jail-terms-for-using-privacy-coins-and-crypto-mixers",
+      "source": "Decrypt",
+      "weight": 2,
+      "date": "2026-12-09T15:56:52.000Z",
+      "summary": "A new bill would criminalize transactions using anonymity-enhancing crypto and make holders declare self-custody wallets over €50,000.",
+      "importance": "important"
+    },
+    {
+      "id": "01M992J6W8J9NDKMKK6VP06R2N",
+      "title": "Bringing consent-aware real user monitoring to Cloudflare Zaraz",
+      "link": "https://blog.cloudflare.com/consent-aware-rum-zaraz/",
+      "source": "Cloudflare Blog",
+      "weight": 1,
+      "date": "2026-12-09T14:00:00.000Z",
+      "summary": "Cloudflare RUM now integrates with our tag manager Zaraz, letting you collect performance data with visitor consent, including in the European Economic Area, the UK, and Switzerland. RUM excludes these regions by default on Free plans.",
+      "importance": "medium"
+    },
+    {
+      "id": "01M8VY9KRYF49Y5TK1GZGQQ4RY",
+      "title": "Why Cloudflare supports Freedom House's Freedom on the Net",
+      "link": "https://blog.cloudflare.com/freedom-on-the-net/",
+      "source": "Cloudflare Blog",
+      "weight": 1,
+      "date": "2026-12-09T14:00:00.000Z",
+      "summary": "Global Internet freedom has declined for 16 consecutive years, and funding cuts threaten independent monitoring. Starting in 2027, Cloudflare will become the first private-sector lead sponsor of Freedom House’s Freedom on the Net report.",
+      "importance": "medium"
+    },
+    {
+      "id": "https://decrypt.co/?p=384862",
+      "title": "Bitcoin ETF Buyers Return With $632M in Two Days as BTC Tests $50K",
+      "link": "https://decrypt.co/384862/bitcoin-etf-buyers-return-with-632m-as-bitcoin-tests-50k",
+      "source": "Decrypt",
+      "weight": 2,
+      "date": "2026-12-09T13:40:05.000Z",
+      "summary": "U.S. spot Bitcoin ETFs took in around $632 million on Monday and Tuesday, but analysts warn it may be too early to call a turn.",
+      "importance": "important"
+    },
+    {
+      "id": "https://decrypt.co/?p=384867",
+      "title": "$62M Crypto Fraudster Who Disguised Himself With Wigs on Investor Calls Pleads Guilty",
+      "link": "https://decrypt.co/384867/62m-crypto-fraudster-who-disguised-himself-with-wigs-on-investor-calls-pleads-guilty",
+      "source": "Decrypt",
+      "weight": 2,
+      "date": "2026-12-09T13:23:41.000Z",
+      "summary": "Kristijan Krstic ran more than 20 fake trading and Bitcoin mining platforms, using false identities and disguises to deceive investors.",
+      "importance": "important"
+    },
+    {
+      "id": "https://decrypt.co/?p=384863",
+      "title": "Morning Minute: Labor Department Opens the 401(k) Door to Crypto",
+      "link": "https://decrypt.co/384863/morning-minute-labor-department-opens-the-401k-door-to-crypto",
+      "source": "Decrypt",
+      "weight": 2,
+      "date": "2026-12-09T13:02:58.000Z",
+      "summary": "The market likes it, with Bitcoin rallying on the back of the news alongside a two-day streak of ETF inflows.",
+      "importance": "important"
+    },
+    {
+      "id": "https://decrypt.co/?p=384859",
+      "title": "Binance Hack Pushed Crypto 'Up the Agenda,' Says Global Watchdog FATF",
+      "link": "https://decrypt.co/384859/binance-hack-pushed-crypto-up-the-agenda-says-global-watchdog-fatf",
+      "source": "Decrypt",
+      "weight": 2,
+      "date": "2026-12-09T12:06:00.000Z",
+      "summary": "FATF President Giles Thomson said the watchdog has launched a \"short, sharp review\" of countries yet to implement its crypto standard.",
+      "importance": "important"
+    },
+    {
+      "id": "https://decrypt.co/?p=384856",
+      "title": "GameStop Sells $329M in Bitcoin, Exiting the Treasury It Built for $500M",
+      "link": "https://decrypt.co/384856/gamestop-sells-329m-in-bitcoin-exiting-the-treasury-it-built-for-500m",
+      "source": "Decrypt",
+      "weight": 2,
+      "date": "2026-12-09T09:49:02.000Z",
+      "summary": "GameStop has offloaded all of its Bitcoin, a quarterly filing shows, ending a treasury bet it began with a $500 million purchase in 2025.",
+      "importance": "important"
+    },
+    {
+      "id": "https://simonwillison.net/2026/Dec/9/datasette/",
+      "title": "datasette 1.0a48",
+      "link": "https://simonwillison.net/2026/Dec/9/datasette/",
+      "source": "Simon Willison",
+      "weight": 1,
+      "date": "2026-12-09T05:52:48.000Z",
+      "summary": "Release: datasette 1.0a48 Another substantial feature release for the Datasette alpha series: A new table filter form, which now includes autocomplete search against foreign keys and common values. There's a video demo in the PR . A much improved UI for creating restricted API tokens. I demonstrated that one in yesterday's advent calendar video. Users with the trust-query permission can now create",
+      "importance": "important"
+    },
+    {
+      "id": "https://simonwillison.net/2026/Dec/9/dbshare-town/",
+      "title": "dbshare.town publishes SQLite databases via AT Protocol and Bluesky",
+      "link": "https://simonwillison.net/2026/Dec/9/dbshare-town/",
+      "source": "Simon Willison",
+      "weight": 1,
+      "date": "2026-12-09T04:01:29.000Z",
+      "summary": "dbshare.town by Alex Garcia is a neat new platform for sharing SQLite databases on top of Bluesky's AT Protocol distributed social network. AT Protocol is mostly used for social media posts, images, and videos, but the underlying PDS (Personal Data Server) mechanism can host files of other types as well, and the protocol actively supports experimentation with different formats. dbshare.town uses t",
+      "importance": "medium"
+    },
+    {
       "id": "https://simonwillison.net/2026/Dec/8/the-datasette-json-api/",
       "title": "The Datasette JSON API (Datasette Advent Day 8)",
       "link": "https://simonwillison.net/2026/Dec/8/the-datasette-json-api/",
@@ -35,7 +215,7 @@
       "source": "Simon Willison",
       "weight": 1,
       "date": "2026-12-08T22:38:00.000Z",
-      "summary": "Earshot: speech to text that stays on your device I wrote about Cohere Transcript 2 Nano yesterday, and how I was able to get it working for real time transcription on my Mac. That model is still 933MB though, so too big to comfortably run in WebAssembly in a browser... ... or so I thought. Robert Wittams used Opus 5.5 to help port the model to ONNX and quantiz it to 4 bits, reducing it in size to",
+      "summary": "Earshot: speech to text that stays on your device I wrote about Cohere Transcript 2 Nano yesterday, and how I was able to get it working for real time transcription on my Mac. That model is still 933MB though, so too big to comfortably run in WebAssembly in a browser... ... or so I thought. Robert Wittams used Opus 5.5 to help port the model to ONNX and quantize it to 4 bits, reducing it in size t",
       "importance": "medium"
     },
     {
@@ -199,6 +379,16 @@
       "importance": "important"
     },
     {
+      "id": "https://simonwillison.net/2026/Dec/8/datasette/",
+      "title": "datasette 0.65.7",
+      "link": "https://simonwillison.net/2026/Dec/8/datasette/",
+      "source": "Simon Willison",
+      "weight": 1,
+      "date": "2026-12-08T03:34:43.000Z",
+      "summary": "Release: datasette 0.65.7 Fixed an exception caused by a POST to a non-write canned query. ( #3172 ) Tags: datasette",
+      "importance": "important"
+    },
+    {
       "id": "http://brooker.co.za/blog/2026/12/08/incorrectness",
       "title": "Correct Software II: What Went Wrong",
       "link": "http://brooker.co.za/blog/2026/12/08/incorrectness.html",
@@ -289,26 +479,6 @@
       "importance": "important"
     },
     {
-      "id": "https://decrypt.co/?p=384739",
-      "title": "BlackRock, Coinbase and Galaxy Throw Weight Behind Bitcoin Quantum Defense Plan",
-      "link": "https://decrypt.co/384739/blackrock-coinbase-galaxy-bitcoin-quantum-defense-plan",
-      "source": "Decrypt",
-      "weight": 2,
-      "date": "2026-12-07T17:46:04.000Z",
-      "summary": "The Bitcoin Security Consortium pledged to fund, review and test developers' plan to add post-quantum signatures, while respecting Bitcoin's open development process.",
-      "importance": "important"
-    },
-    {
-      "id": "https://decrypt.co/?p=384686",
-      "title": "Bitcoin Bounces as Crypto Market Fear Hits All-Time High: Is the Worst Over?",
-      "link": "https://decrypt.co/384686/bitcoin-price-bounces-crypto-market-fear-all-time-high",
-      "source": "Decrypt",
-      "weight": 2,
-      "date": "2026-12-07T16:46:02.000Z",
-      "summary": "Bitcoin recovered from a near-three-year low as AI developers downplayed cryptographic risks, but record market fear and a looming Federal Reserve rate hike threaten to derail the cryptocurrency's tentative rebound.",
-      "importance": "important"
-    },
-    {
       "id": "https://blog.bytebytego.com/p/what-is-machine-unlearning-and-how",
       "title": "What Is Machine Unlearning And How It Works",
       "link": "https://blog.bytebytego.com/p/what-is-machine-unlearning-and-how",
@@ -319,26 +489,6 @@
       "importance": "medium"
     },
     {
-      "id": "https://decrypt.co/?p=384712",
-      "title": "'Fire, Ready, Aim': Tom Lee Buys the Ethereum Dip Through the Quantum Crash",
-      "link": "https://decrypt.co/384712/fire-ready-aim-tom-lee-buys-ethereum-dip-quantum-crash",
-      "source": "Decrypt",
-      "weight": 2,
-      "date": "2026-12-07T16:25:06.000Z",
-      "summary": "Bitmine Chairman Tom Lee dismissed the quantum- and AI-driven crash as a \"fire, ready, aim\" reaction, citing Anthropic and OpenAI's assurance that their findings don't affect post-quantum standards.",
-      "importance": "important"
-    },
-    {
-      "id": "https://decrypt.co/?p=384674",
-      "title": "Morning Minute: The NSA Wants Clearances for AI Cryptography Research",
-      "link": "https://decrypt.co/384674/morning-minute-the-nsa-wants-clearances-for-ai-cryptography-research",
-      "source": "Decrypt",
-      "weight": 2,
-      "date": "2026-12-07T14:37:02.000Z",
-      "summary": "Crypto prices fell off a cliff on Friday, largely due to the “cryptography is cracked” rumor mill. Now the NSA is stepping in...",
-      "importance": "important"
-    },
-    {
       "id": "https://jack-clark.net/2026/12/07/import-ai-484-semi-autonomous-ai-research-googles-cell-llm-and-a-love-letter-for-an-ai/",
       "title": "Import AI 484: Semi-autonomous AI research; Google’s cell LLM; and a love letter for an AI",
       "link": "https://jack-clark.net/2026/12/07/import-ai-484-semi-autonomous-ai-research-googles-cell-llm-and-a-love-letter-for-an-ai/",
@@ -346,46 +496,6 @@
       "weight": 2,
       "date": "2026-12-07T14:02:45.000Z",
       "summary": "Welcome to Import AI, a newsletter about AI research. Import AI runs on arXiv, cappuccinos, and feedback from readers. A shorter issue than usual this week because one of my kids has a fever so my weekend has been spent replenishing popsicles and having multiple ‘tea parties’ at a play kitchen. Subscribe now New benchmark […]",
-      "importance": "important"
-    },
-    {
-      "id": "https://decrypt.co/?p=384675",
-      "title": "Strategy Buys $24M in Bitcoin, Says the 'Fear Is Louder Than the Threat'",
-      "link": "https://decrypt.co/384675/strategy-buys-24m-in-bitcoin-says-the-fear-is-louder-than-the-threat",
-      "source": "Decrypt",
-      "weight": 2,
-      "date": "2026-12-07T13:51:41.000Z",
-      "summary": "Michael Saylor's firm also repurchased $293 million of its STRC preferred stock, as rival Bitcoin treasury firms take a more defensive stance.",
-      "importance": "important"
-    },
-    {
-      "id": "https://decrypt.co/?p=384672",
-      "title": "UK Regulators Target 2028 for Permanent Tokenized Securities Regime",
-      "link": "https://decrypt.co/384672/uk-regulators-target-2028-for-permanent-tokenized-securities-regime",
-      "source": "Decrypt",
-      "weight": 2,
-      "date": "2026-12-07T11:40:49.000Z",
-      "summary": "The FCA and the Bank of England have published 18 commitments to help firms issue, trade and settle tokenized assets in UK wholesale markets.",
-      "importance": "important"
-    },
-    {
-      "id": "https://decrypt.co/?p=384669",
-      "title": "UK's Smarter Web Company Sells Over a Quarter of Its Bitcoin to Repay Coinbase Loan",
-      "link": "https://decrypt.co/384669/uks-smarter-web-company-sells-over-a-quarter-of-its-bitcoin-to-repay-coinbase-loan",
-      "source": "Decrypt",
-      "weight": 2,
-      "date": "2026-12-07T11:28:35.000Z",
-      "summary": "The London-listed firm sold 805 BTC at about a third of its average purchase price, as it seeks to remove liquidation risk.",
-      "importance": "important"
-    },
-    {
-      "id": "https://decrypt.co/?p=384661",
-      "title": "NSA Weighs Security Clearances for AI Cryptography Research: Report",
-      "link": "https://decrypt.co/384661/nsa-weighs-security-clearances-for-ai-cryptography-research-report",
-      "source": "Decrypt",
-      "weight": 2,
-      "date": "2026-12-07T10:40:03.000Z",
-      "summary": "The proposals would be the toughest U.S. curbs on cryptography since the 1990s, with Google, OpenAI and Anthropic already pausing work.",
       "importance": "important"
     },
     {
@@ -409,6 +519,16 @@
       "importance": "medium"
     },
     {
+      "id": "https://simonwillison.net/2026/Dec/7/datasette-release-notes/",
+      "title": "Datasette release notes to Markdown",
+      "link": "https://simonwillison.net/2026/Dec/7/datasette-release-notes/",
+      "source": "Simon Willison",
+      "weight": 1,
+      "date": "2026-12-07T02:22:36.000Z",
+      "summary": "Tool: Datasette release notes to Markdown Another deeply specific tool. Datasette's changelog is maintained as a changelog.rst file , but I like to publish those release notes in parallel as Markdown through GitHub's \"releases\" feature. That means I need to convert reStructuredText to Markdown. I had previously used my Rich text to Markdown tool for this - copying the rendered release notes in to ",
+      "importance": "important"
+    },
+    {
       "id": "https://simonwillison.net/2026/Dec/6/datasette-apps/",
       "title": "Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6)",
       "link": "https://simonwillison.net/2026/Dec/6/datasette-apps/",
@@ -417,46 +537,6 @@
       "date": "2026-12-06T21:40:29.000Z",
       "summary": "Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6) Datasette Apps are HTML+JavaScript applications that live inside Datasette, running in a sandbox that allows them controlled access to run queries against attached databases. In this video demo I use Datasette Apps to build a custom dashboard app against iNaturalist pelican sightings data. Read more ",
       "importance": "medium"
-    },
-    {
-      "id": "https://decrypt.co/?p=384650",
-      "title": "This a16z-Backed Project Says It Can Shield Bitcoin From Quantum Attacks Today—With a Laptop",
-      "link": "https://decrypt.co/384650/a16z-espresso-shield-bitcoin-quantum-attacks",
-      "source": "Decrypt",
-      "weight": 2,
-      "date": "2026-12-06T16:01:03.000Z",
-      "summary": "Espresso Systems unveiled an experimental method that it says lets Bitcoin holders lock coins against future quantum attacks without a network upgrade.",
-      "importance": "important"
-    },
-    {
-      "id": "https://decrypt.co/?p=384656",
-      "title": "Tornado Cash Users Told to 'Calmly' Withdraw Funds as Ethereum Foundation Flags BN254 Flaw",
-      "link": "https://decrypt.co/384656/tornado-cash-users-told-to-calmly-withdraw-as-ethereum-foundation-flags-bn254-flaw",
-      "source": "Decrypt",
-      "weight": 2,
-      "date": "2026-12-06T15:18:20.000Z",
-      "summary": "The Ethereum Foundation says a curve used by Tornado Cash and other privacy tools is insecure, even against non-quantum attackers.",
-      "importance": "important"
-    },
-    {
-      "id": "https://decrypt.co/?p=384563",
-      "title": "What Is Amazon Ergo? The Open-Weights AI Model Built for Coding",
-      "link": "https://decrypt.co/resources/what-is-amazon-ergo-the-open-weights-ai-model-built-for-coding",
-      "source": "Decrypt",
-      "weight": 2,
-      "date": "2026-12-06T14:01:02.000Z",
-      "summary": "Amazon Ergo is a 1.1-trillion-parameter open-weights AI model for software engineering and AI agents. Here's how it works and what it can do.",
-      "importance": "important"
-    },
-    {
-      "id": "https://decrypt.co/?p=384652",
-      "title": "AI-Found Cryptography Weaknesses Not an 'Immediate Threat,' Say Anthropic and OpenAI",
-      "link": "https://decrypt.co/384652/ai-found-cryptography-weaknesses-not-an-immediate-threat-say-anthropic-and-openai",
-      "source": "Decrypt",
-      "weight": 2,
-      "date": "2026-12-06T11:37:58.000Z",
-      "summary": "The AI firms say their discoveries don't affect post-quantum standards, as Bitcoin holders lock in a record $9 billion in losses in two days.",
-      "importance": "important"
     },
     {
       "id": "https://simonwillison.net/2026/Dec/5/datasette-agent/",
@@ -759,16 +839,6 @@
       "importance": "important"
     },
     {
-      "id": "https://simonwillison.net/2026/Nov/30/week-progress/",
-      "title": "Week Progress",
-      "link": "https://simonwillison.net/2026/Nov/30/week-progress/",
-      "source": "Simon Willison",
-      "weight": 1,
-      "date": "2026-11-30T19:57:27.000Z",
-      "summary": "Tool: Week Progress Another extremely specific tool: my Anthropic subscription limits reset every Wednesday at 11am, but Claude Code reports quotas in terms of percentages. I'm currently 72% of the way through my allowance and it's Monday at 2:30pm - so I built this tool to visualize my progress through the week as a percentage that I can compare with my Anthropic allowance. Tags: anthropic , tool",
-      "importance": "medium"
-    },
-    {
       "id": "https://blog.bytebytego.com/p/airbnbs-same-day-bug-fix-pipeline",
       "title": "Airbnb’s Same-Day Bug Fix Pipeline for Prod LLMs",
       "link": "https://blog.bytebytego.com/p/airbnbs-same-day-bug-fix-pipeline",
@@ -799,26 +869,6 @@
       "importance": "medium"
     },
     {
-      "id": "https://simonwillison.net/2026/Nov/29/lennys-podcast/",
-      "title": "Lenny's Podcast: Coding is solved—now what do we do?",
-      "link": "https://simonwillison.net/2026/Nov/29/lennys-podcast/",
-      "source": "Simon Willison",
-      "weight": 1,
-      "date": "2026-11-29T23:58:09.000Z",
-      "summary": "I made my second appearance on Lenny Rachitsky's podcast this morning (recorded on the 16th of November), a follow-up to our conversation back in April . We talked about what has changed in software engineering over the past twelve months thanks to widespread adoption of coding agents. At one point Lenny asked me if I think we will continue to need experienced engineers, and I said: There are so m",
-      "importance": "medium"
-    },
-    {
-      "id": "https://simonwillison.net/2026/Nov/29/sqlite-utils/",
-      "title": "sqlite-utils 4.2.2",
-      "link": "https://simonwillison.net/2026/Nov/29/sqlite-utils/",
-      "source": "Simon Willison",
-      "weight": 1,
-      "date": "2026-11-29T22:28:22.000Z",
-      "summary": "Release: sqlite-utils 4.2.2 A pretty sizable bugfix release for sqlite-utils , featuring contributions from Sanidhya Saluja, Caldera, Ilya Khalafi, Syed Ahnaf Raza, Pengyi Peng, Agustin Saiz, Yewan Moon, Zihan Dai, Tanbir Hossain Ramim, Peter Olkhovets, and LucioLiu. Tags: sqlite-utils , sqlite",
-      "importance": "important"
-    },
-    {
       "id": "https://blog.bytebytego.com/p/last-call-cyber-monday-sale-on-bytebytego",
       "title": "Last Call: Cyber Monday Sale on ByteByteGo Live Courses Ends Soon",
       "link": "https://blog.bytebytego.com/p/last-call-cyber-monday-sale-on-bytebytego",
@@ -827,16 +877,6 @@
       "date": "2026-11-29T17:26:33.000Z",
       "summary": "Our biggest sale of the year is live!",
       "importance": "medium"
-    },
-    {
-      "id": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
-      "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
-      "link": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
-      "source": "Simon Willison",
-      "weight": 1,
-      "date": "2026-11-28T17:45:40.000Z",
-      "summary": "An interesting trend in frontier LLMs released in the second half of 2026 is that they tend to be much better at visual reasoning and creative \"design\" than their predecessors. If you ask these text-output models to create a 2D image (or a 3D model, as discussed here previously ), you're very likely to get a useful result, and you may even get one that's aesthetically impressive. Most importantly,",
-      "importance": "important"
     },
     {
       "id": "https://blog.bytebytego.com/p/limited-time-offer-all-in-one-interview-33c",
@@ -1179,16 +1219,6 @@
       "importance": "medium"
     },
     {
-      "id": "https://blog.bytebytego.com/p/free-live-masterclass-building-ai",
-      "title": "Free Live Masterclass: Building AI Agents That Work in the Real World",
-      "link": "https://blog.bytebytego.com/p/free-live-masterclass-building-ai",
-      "source": "ByteByteGo",
-      "weight": 0,
-      "date": "2026-11-13T17:04:49.000Z",
-      "summary": "An agent needs context to make decisions, tools to take action, guardrails to stay within bounds, and checks to verify the results.",
-      "importance": "medium"
-    },
-    {
       "id": "01M7950HA1NFDM7V5HW3AMZ0SB",
       "title": "Introducing Spend Management: Spending limits and alerts for Cloudflare",
       "link": "https://blog.cloudflare.com/spend-management/",
@@ -1276,26 +1306,6 @@
       "weight": 1,
       "date": "2026-11-06T19:39:15.000Z",
       "summary": "The Summit is back in San Francisco, for the second year, and registrations are open for February 10, 2027",
-      "importance": "medium"
-    },
-    {
-      "id": "01M6PDR60R01B25PZF6REB72W3",
-      "title": "The post-quantum future of web privacy",
-      "link": "https://blog.cloudflare.com/vole-mole/",
-      "source": "Cloudflare Blog",
-      "weight": 1,
-      "date": "2026-11-06T14:00:00.000Z",
-      "summary": "Cryptographic protocols like Privacy Pass help keep web sites safe from abuse while keeping their users private. This post looks at the quantum threat to these protocols, and some new post-quantum cryptography that may help close the gap.",
-      "importance": "medium"
-    },
-    {
-      "id": "01M6HXVSQY6XGPSH12AFMB81B9",
-      "title": "Agents aren’t humans (but they kinda are)",
-      "link": "https://blog.cloudflare.com/trusted-agent-delegation/",
-      "source": "Cloudflare Blog",
-      "weight": 1,
-      "date": "2026-11-05T17:03:04.000Z",
-      "summary": "AI agents act for millions, but servers see intermediaries that strip user visibility. This post defines the problem space and introduces a collaborative approach to safely identifying, allowing, and managing this automated traffic.",
       "importance": "medium"
     },
     {
@@ -1436,16 +1446,6 @@
       "weight": 1,
       "date": "2026-10-22T14:08:21.000Z",
       "summary": "A month’s worth of security breaches in a single day – will things get worse before they improve? Also: Anthropic accused of version control “rip off”, and more",
-      "importance": "medium"
-    },
-    {
-      "id": "https://newsletter.pragmaticengineer.com/p/the-revised-rules-of-engineering",
-      "title": "The revised rules of engineering management with Will Larson",
-      "link": "https://newsletter.pragmaticengineer.com/p/the-revised-rules-of-engineering",
-      "source": "Pragmatic Engineer",
-      "weight": 1,
-      "date": "2026-10-21T16:58:21.000Z",
-      "summary": "Will Larson, CTO of Imprint, explores how AI and shifting industry expectations are changing engineering management, career ladders, and the path from engineer to CTO.",
       "importance": "medium"
     },
     {
