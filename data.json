@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T05:36:48.543Z",
+  "generatedAt": "2026-12-12T21:53:22.350Z",
   "count": 290,
   "sources": [
     "Decrypt",
@@ -18,6 +18,26 @@
     "Chips and Cheese"
   ],
   "items": [
+    {
+      "id": "https://blog.bytebytego.com/p/ep236-9-popular-mcp-servers-every",
+      "title": "EP236: 9 Popular MCP Servers Every Engineer Should Know",
+      "link": "https://blog.bytebytego.com/p/ep236-9-popular-mcp-servers-every",
+      "source": "ByteByteGo",
+      "weight": 0,
+      "date": "2026-12-12T16:30:42.000Z",
+      "summary": "MCP gives your agent access to external tools. This is powerful because more tools often translate to more capability.",
+      "importance": "medium"
+    },
+    {
+      "id": "https://decrypt.co/?p=385023",
+      "title": "How AI Is Hunting Bugs in Crypto Code and Cryptography",
+      "link": "https://decrypt.co/resources/how-ai-is-hunting-bugs-in-crypto-code-and-cryptography",
+      "source": "Decrypt",
+      "weight": 2,
+      "date": "2026-12-12T15:01:03.000Z",
+      "summary": "AI models are finding bugs in crypto code and cryptography, a boon for auditors that could also help attackers find weaknesses first.",
+      "importance": "important"
+    },
     {
       "id": "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/",
       "title": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)",
@@ -546,16 +566,6 @@
       "weight": 2,
       "date": "2026-12-09T13:23:41.000Z",
       "summary": "Kristijan Krstic ran more than 20 fake trading and Bitcoin mining platforms, using false identities and disguises to deceive investors.",
-      "importance": "important"
-    },
-    {
-      "id": "https://decrypt.co/?p=384863",
-      "title": "Morning Minute: Labor Department Opens the 401(k) Door to Crypto",
-      "link": "https://decrypt.co/384863/morning-minute-labor-department-opens-the-401k-door-to-crypto",
-      "source": "Decrypt",
-      "weight": 2,
-      "date": "2026-12-09T13:02:58.000Z",
-      "summary": "The market likes it, with Bitcoin rallying on the back of the news alongside a two-day streak of ETF inflows.",
       "importance": "important"
     },
     {
@@ -1216,16 +1226,6 @@
       "weight": 1,
       "date": "2026-11-16T20:32:28.000Z",
       "summary": "Hello you fine Internet folks,",
-      "importance": "medium"
-    },
-    {
-      "id": "https://blog.bytebytego.com/p/how-instacart-uses-llms-to-make-people",
-      "title": "How Instacart Uses LLMs to Make People Buy More",
-      "link": "https://blog.bytebytego.com/p/how-instacart-uses-llms-to-make-people",
-      "source": "ByteByteGo",
-      "weight": 0,
-      "date": "2026-11-16T16:30:56.000Z",
-      "summary": "In this article, we’ll look at how Instacart used LLMs to build a product search that could accurately understand a user’s shopping intention.",
       "importance": "medium"
     },
     {
