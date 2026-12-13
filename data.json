@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T21:53:22.350Z",
+  "generatedAt": "2026-12-13T12:48:24.486Z",
   "count": 290,
   "sources": [
     "Decrypt",
@@ -18,6 +18,26 @@
     "Chips and Cheese"
   ],
   "items": [
+    {
+      "id": "https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/",
+      "title": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)",
+      "link": "https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/",
+      "source": "Simon Willison",
+      "weight": 1,
+      "date": "2026-12-12T23:54:53.000Z",
+      "summary": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12) This video introduces the brand new datasette-auth-atproto plugin for Datasette, which adds the ability to \"Sign in with Bluesky\", or any other AT Protocol identity, to your Datasette instance. Unlike datasette-auth-github , this plugin does not require you to first configure an OAuth provider with a ",
+      "importance": "medium"
+    },
+    {
+      "id": "https://simonwillison.net/2026/Dec/12/datasette-auth-atproto/",
+      "title": "datasette-auth-atproto 0.1",
+      "link": "https://simonwillison.net/2026/Dec/12/datasette-auth-atproto/",
+      "source": "Simon Willison",
+      "weight": 1,
+      "date": "2026-12-12T23:35:39.000Z",
+      "summary": "Release: datasette-auth-atproto 0.1 A new authentication plugin for Datasette, and the subject of today's advent video . It lets you sign in to any Datasette instance using a Bluesky account or other compatible AT Protocol identifier. The experience feels a lot like OpenAI, even to the point of using a URL-like identifier (my Bluesky/AT Protocol handle is simonwillison.net ) as the identity to kic",
+      "importance": "important"
+    },
     {
       "id": "https://blog.bytebytego.com/p/ep236-9-popular-mcp-servers-every",
       "title": "EP236: 9 Popular MCP Servers Every Engineer Should Know",
@@ -807,26 +827,6 @@
       "date": "2026-12-04T23:54:46.000Z",
       "summary": "Talk Python: Hello Python 3.15, now we can use 3.11 I'm the guest on the latest episode of the Talk Python podcast with Michael Kennedy. We talked about a bunch of different topics - Datasette Lite and Datasette Agent , my post about why Python 3.15 means I can start using Python 3.11 , and plenty of other fun tangents. I got a plug in for the PSF annual fundraiser and the Call for Proposals for P",
       "importance": "medium"
-    },
-    {
-      "id": "https://simonwillison.net/2026/Dec/4/datasette-lite/",
-      "title": "Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4)",
-      "link": "https://simonwillison.net/2026/Dec/4/datasette-lite/",
-      "source": "Simon Willison",
-      "weight": 1,
-      "date": "2026-12-04T23:34:10.000Z",
-      "summary": "Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4) Datasette Lite at lite.datasette.io runs the server-side Datasette Python web application entirely in the browser, thanks to WebAssembly and Pyodide . Here's a video intro to what that can do and why it's useful. Also features data from the 2019 Squirrel Census ! Here are those squirrels on a map in Datasette Lite . See the Dat",
-      "importance": "medium"
-    },
-    {
-      "id": "https://simonwillison.net/2026/Dec/4/november/",
-      "title": "November sponsors-only newsletter",
-      "link": "https://simonwillison.net/2026/Dec/4/november/",
-      "source": "Simon Willison",
-      "weight": 1,
-      "date": "2026-12-04T18:48:52.000Z",
-      "summary": "I just sent the November edition of my sponsors-only monthly newsletter . If you are a sponsor (or start a sponsorship now) you can access it here . This month: LLM inflection points at AIE Code Summit Engineering impact of LLMs on Lenny's Podcast My month of Claude Fable 5.2 External sandboxing for coding agents Claude helped solve the Riemann hypothesis Model releases in November My October news",
-      "importance": "important"
     },
     {
       "id": "https://blog.bytebytego.com/p/were-hiring-at-bytebytego",
