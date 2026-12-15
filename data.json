@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-14T07:34:43.235Z",
-  "count": 280,
+  "generatedAt": "2026-12-15T09:53:47.550Z",
+  "count": 270,
   "sources": [
     "Decrypt",
     "Dan Luu",
@@ -18,6 +18,206 @@
     "Chips and Cheese"
   ],
   "items": [
+    {
+      "id": "https://simonwillison.net/2026/Dec/14/refactoring-tables/",
+      "title": "Refactoring tables in Datasette with \"extract columns\" (Datasette Advent Day 14)",
+      "link": "https://simonwillison.net/2026/Dec/14/refactoring-tables/",
+      "source": "Simon Willison",
+      "weight": 1,
+      "date": "2026-12-14T23:52:55.000Z",
+      "summary": "Refactoring tables in Datasette with &quot;extract columns&quot; (Datasette Advent Day 14) Today's demo is a feature that I just landed but have not yet released in an alpha - \"extract columns\" ( PR here ), which adds a UI to Datasette for refactoring a denormalized table by extracting one or several columns into a separate foreign key relationship table. I'm evolving Datasette to add more feature",
+      "importance": "important"
+    },
+    {
+      "id": "https://simonwillison.net/2026/Dec/14/sarah-drasner/",
+      "title": "Quoting Sarah Drasner",
+      "link": "https://simonwillison.net/2026/Dec/14/sarah-drasner/",
+      "source": "Simon Willison",
+      "weight": 1,
+      "date": "2026-12-14T23:01:10.000Z",
+      "summary": "AI has changed things : it absorbs a lot of the toolchain and FFI/binding friction that kept teams away from targeting WASM, while creating a massive new need for fast, portable sandboxes. [...] You don't need a Google-sized platform team to care anymore. If you're building plugin systems, edge compute, multi-client shared logic, or sandboxes for agent-generated code, the math on WASM has changed.",
+      "importance": "medium"
+    },
+    {
+      "id": "https://simonwillison.net/2026/Dec/14/sqlite-utils/",
+      "title": "sqlite-utils 4.4",
+      "link": "https://simonwillison.net/2026/Dec/14/sqlite-utils/",
+      "source": "Simon Willison",
+      "weight": 1,
+      "date": "2026-12-14T22:41:58.000Z",
+      "summary": "Release: sqlite-utils 4.4 table.transform() and table.extract() now accept a before_swap= callback. You can use this to inspect or modify the replacement table after the rows have been copied but before it takes the place of the original. ( #1064 ) That feature was suggested by GPT-6.3 Astra to help resolve an edge case in the implementation of column extraction for Datasette . Tags: sqlite-utils ",
+      "importance": "important"
+    },
+    {
+      "id": "https://decrypt.co/?p=385103",
+      "title": "Looksmaxxing Influencer Clavicular Was About to 'Unmask' Satoshi. Then He Wasn't.",
+      "link": "https://decrypt.co/385103/looksmaxxing-influencer-clavicular-bitcoin-satoshi-nakamoto",
+      "source": "Decrypt",
+      "weight": 2,
+      "date": "2026-12-14T22:36:03.000Z",
+      "summary": "Clavicular promised to identify Bitcoin’s creator within two weeks. Now the looksmaxxing streamer says he will keep the names secret after a \"family member\" raised concerns about potential harassment.",
+      "importance": "important"
+    },
+    {
+      "id": "https://decrypt.co/?p=385114",
+      "title": "Stablecoin Issuers Have Five Weeks to Beat the GENIUS Act Deadline as OCC Opens Its Doors",
+      "link": "https://decrypt.co/385114/stablecoin-issuers-five-weeks-genius-act-deadline-occ-opens-doors",
+      "source": "Decrypt",
+      "weight": 2,
+      "date": "2026-12-14T22:09:44.000Z",
+      "summary": "Comptroller Jonathan Gould's agency began taking stablecoin charter applications and waivers Monday, giving issuers roughly five weeks to file before the GENIUS Act's January 18 compliance deadline.",
+      "importance": "important"
+    },
+    {
+      "id": "https://decrypt.co/?p=385095",
+      "title": "OpenAI Launches Skydive, Letting ChatGPT Control Your Computer in Real Time",
+      "link": "https://decrypt.co/385095/openai-skydive-chatgpt-control-your-computer-real-time",
+      "source": "Decrypt",
+      "weight": 2,
+      "date": "2026-12-14T20:36:02.000Z",
+      "summary": "OpenAI’s new interface lets users operate desktop applications using voice commands, with action speeds up to 26 times faster than ChatGPT’s previous computer-use capabilities, while maintaining similar levels of accuracy.",
+      "importance": "important"
+    },
+    {
+      "id": "https://decrypt.co/?p=385093",
+      "title": "Bitmine Is One Weekly Buy Away From Ending Its Ethereum Streak",
+      "link": "https://decrypt.co/385093/bitmine-one-weekly-buy-away-from-ending-steak",
+      "source": "Decrypt",
+      "weight": 2,
+      "date": "2026-12-14T19:36:04.000Z",
+      "summary": "The firm added 7,578 ETH to reach 4.99% of supply, leaving it within a week's buy of the 5% cap Tom Lee has vowed to stop at—even as a falling ETH price shrinks the dollar value of its hoard.",
+      "importance": "important"
+    },
+    {
+      "id": "https://decrypt.co/?p=385085",
+      "title": "Dario Amodei Consults His Horse on Big Decisions, and the Internet Is Having a Field Day",
+      "link": "https://decrypt.co/385085/dario-amodei-consults-horse-big-decisions-internet-having-field-day",
+      "source": "Decrypt",
+      "weight": 2,
+      "date": "2026-12-14T19:09:41.000Z",
+      "summary": "Anthropic’s CEO told TIME that he talks through big decisions with his horse. Calypso now has a parody account with tens of thousands of followers and a thriving meme ecosystem.",
+      "importance": "important"
+    },
+    {
+      "id": "https://decrypt.co/?p=385076",
+      "title": "Bitcoin Wallet Maker Trezor Says More Customer Data Has Been Exposed",
+      "link": "https://decrypt.co/385076/bitcoin-wallet-trezor-more-customer-data-exposed-breach",
+      "source": "Decrypt",
+      "weight": 2,
+      "date": "2026-12-14T17:46:03.000Z",
+      "summary": "The hardware wallet maker disclosed two more sets of leaked customer records, some dating back to 2021, as third-party security incidents continue to plague the crypto self-custody industry.",
+      "importance": "important"
+    },
+    {
+      "id": "https://decrypt.co/?p=385064",
+      "title": "Joe Lubin Says You'll Soon Be 'Talking to Your MetaMask' as AI Becomes Crypto's UI",
+      "link": "https://decrypt.co/385064/joe-lubin-says-youll-soon-be-talking-to-your-metamask-as-ai-becomes-cryptos-ui",
+      "source": "Decrypt",
+      "weight": 2,
+      "date": "2026-12-14T17:21:18.000Z",
+      "summary": "The MetaMask CEO told Decrypt that machine intelligence will make crypto usable for the next billion users, starting with its own wallet.",
+      "importance": "important"
+    },
+    {
+      "id": "01M9KZC2XCV7V0ACEXN93AHMQF",
+      "title": "Building for the next era: Updates to Cloudflare’s Privacy Policy and Subscription Agreements",
+      "link": "https://blog.cloudflare.com/terms-and-privacy-policy-update/",
+      "source": "Cloudflare Blog",
+      "weight": 1,
+      "date": "2026-12-14T17:16:25.000Z",
+      "summary": "AI-driven attacks now move in minutes. We’ve updated our agreements, including to clarify how we power real-time defenses while keeping our customer privacy commitments intact.",
+      "importance": "medium"
+    },
+    {
+      "id": "https://decrypt.co/?p=385072",
+      "title": "AI Hackers Exploit Microsoft Flaw to Breach NASA, US Government Agencies",
+      "link": "https://decrypt.co/385072/ai-hackers-exploit-microsoft-flaw-breach-nasa-government",
+      "source": "Decrypt",
+      "weight": 2,
+      "date": "2026-12-14T17:06:54.000Z",
+      "summary": "Researchers uncovered an AI-assisted hacking campaign targeting dozens of U.S. government agencies, days after Microsoft released a patch for the vulnerability.",
+      "importance": "important"
+    },
+    {
+      "id": "https://blog.bytebytego.com/p/how-openai-built-chatgpts-ad-stack",
+      "title": "How OpenAI Built ChatGPT’s Ad Stack: An Intro to Chat-Based Ad Systems",
+      "link": "https://blog.bytebytego.com/p/how-openai-built-chatgpts-ad-stack",
+      "source": "ByteByteGo",
+      "weight": 0,
+      "date": "2026-12-14T16:30:43.000Z",
+      "summary": "We spoke with Ritendra Datta and Karthik Gopalratnam, Members of Technical Staff at OpenAI, who worked on the system and wrote OpenAI’s engineering post about it.",
+      "importance": "important"
+    },
+    {
+      "id": "https://decrypt.co/?p=385053",
+      "title": "Bitcoin Whale Moves $186 Million After Six Years as Dormant Wallets Keep Waking Up",
+      "link": "https://decrypt.co/385053/bitcoin-whale-moves-186-million-six-years-dormant-wallets",
+      "source": "Decrypt",
+      "weight": 2,
+      "date": "2026-12-14T16:23:12.000Z",
+      "summary": "The transfer comes amid a surge in activity from long-dormant Bitcoin wallets, as concerns over advances in artificial intelligence and quantum computing prompt a broader reassessment of the cryptocurrency’s security.",
+      "importance": "important"
+    },
+    {
+      "id": "01M9KRMJE5AXC1NN572CAWY64K",
+      "title": "Programmable Flow Protection is now generally available",
+      "link": "https://blog.cloudflare.com/programmable-flow-protection-ga/",
+      "source": "Cloudflare Blog",
+      "weight": 1,
+      "date": "2026-12-14T14:00:00.000Z",
+      "summary": "Programmable Flow Protection is now GA for Magic Transit, letting you filter custom UDP traffic with C programs verified via pfp-verifier. Test logic locally, replay PCAPs, and roll out rules safely for gaming, media, QUIC, and VPNs.",
+      "importance": "medium"
+    },
+    {
+      "id": "https://decrypt.co/?p=385049",
+      "title": "Strategy Buys $23.8M in Bitcoin, Adds Another 500 BTC to Holdings",
+      "link": "https://decrypt.co/385049/strategy-buys-23-8m-in-bitcoin-adds-another-500-btc-to-holdings",
+      "source": "Decrypt",
+      "weight": 2,
+      "date": "2026-12-14T13:28:36.000Z",
+      "summary": "It also spent $307 million buying back its STRC preferred stock, nearly 13 times as much, and raised its buyback program's cap to $5 billion.",
+      "importance": "important"
+    },
+    {
+      "id": "https://decrypt.co/?p=385046",
+      "title": "Morning Minute: Washington Turns AI on the Hackers",
+      "link": "https://decrypt.co/385046/morning-minute-washington-turns-ai-on-the-hackers",
+      "source": "Decrypt",
+      "weight": 2,
+      "date": "2026-12-14T13:03:28.000Z",
+      "summary": "Meanwhile, Vitalik continues his “war mode” arc and Bitcoin closed its first green weekly candle in 10 weeks.",
+      "importance": "important"
+    },
+    {
+      "id": "https://decrypt.co/?p=385044",
+      "title": "Fake GTA 6 PC Ports Are Spreading Crypto-Stealing Malware",
+      "link": "https://decrypt.co/385044/fake-gta-6-pc-ports-are-spreading-crypto-stealing-malware",
+      "source": "Decrypt",
+      "weight": 2,
+      "date": "2026-12-14T12:20:45.000Z",
+      "summary": "Cybersecurity firm Huntress found three separate malware campaigns using GitHub repos that offered unofficial PC versions of GTA 6.",
+      "importance": "important"
+    },
+    {
+      "id": "https://decrypt.co/?p=385041",
+      "title": "Bitcoin Back Under $47K as ETFs Snap Six-Week Losing Streak",
+      "link": "https://decrypt.co/385041/bitcoin-back-under-47k-as-etfs-snap-six-week-losing-streak",
+      "source": "Decrypt",
+      "weight": 2,
+      "date": "2026-12-14T11:28:37.000Z",
+      "summary": "Bitcoin ETFs drew $571 million last week to end six weeks of outflows, though the buying faded as Bitcoin slipped back under $47,000.",
+      "importance": "important"
+    },
+    {
+      "id": "https://decrypt.co/?p=385038",
+      "title": "Vitalik Buterin: Crypto Lets You 'Choose Your Own Reversibility'",
+      "link": "https://decrypt.co/385038/vitalik-buterin-crypto-lets-you-choose-your-own-reversibility",
+      "source": "Decrypt",
+      "weight": 2,
+      "date": "2026-12-14T11:08:52.000Z",
+      "summary": "Ethereum's co-founder said banks' power to reverse payments protects users less than people think, and crypto can offer clearer guarantees.",
+      "importance": "important"
+    },
     {
       "id": "https://simonwillison.net/2026/Dec/13/shot-scraper-video/",
       "title": "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)",
@@ -359,16 +559,6 @@
       "importance": "medium"
     },
     {
-      "id": "https://decrypt.co/?p=384944",
-      "title": "Another $24M of Irish Drug Dealer's 'Lost' Bitcoin Moves to Coinbase",
-      "link": "https://decrypt.co/384944/another-24m-of-irish-drug-dealers-lost-bitcoin-moves-to-coinbase",
-      "source": "Decrypt",
-      "weight": 2,
-      "date": "2026-12-10T14:02:20.000Z",
-      "summary": "Another 500 BTC wallet linked to Clifton Collins sent its coins to Coinbase on Wednesday, the sixth to move this year, Arkham data shows.",
-      "importance": "important"
-    },
-    {
       "id": "01M9BK9W2RGC17Z6C4JKS91HRZ",
       "title": "Introducing Cloud Workload Security: A policy check before cloud changes",
       "link": "https://blog.cloudflare.com/introducing-cloud-workload-security/",
@@ -377,36 +567,6 @@
       "date": "2026-12-10T14:00:00.000Z",
       "summary": "Most tools find cloud misconfigurations after they're live. Cloud Workload Security prevents them, blocking risky AWS, Google Cloud, and Cloudflare API calls before they take effect.",
       "importance": "medium"
-    },
-    {
-      "id": "https://decrypt.co/?p=384935",
-      "title": "OG Bitcoin Miner Wakes After 15 Years to Move $27M in BTC",
-      "link": "https://decrypt.co/384935/og-bitcoin-miner-wakes-after-15-years-to-move-27m-in-btc",
-      "source": "Decrypt",
-      "weight": 2,
-      "date": "2026-12-10T13:34:20.000Z",
-      "summary": "An early miner's wallet sent 568 BTC to a new address, as long-dormant coins continue to stir amid converns over Bitcoin's cryptography.",
-      "importance": "important"
-    },
-    {
-      "id": "https://decrypt.co/?p=384930",
-      "title": "EU Strikes Deal to Create Digital Euro, Ban 'No Cash' Signs",
-      "link": "https://decrypt.co/384930/eu-strikes-deal-to-create-digital-euro-ban-no-cash-signs",
-      "source": "Decrypt",
-      "weight": 2,
-      "date": "2026-12-10T11:41:57.000Z",
-      "summary": "EU lawmakers and member states have agreed on rules for a central bank digital currency, with the ECB expected to run a pilot in 2027.",
-      "importance": "important"
-    },
-    {
-      "id": "https://decrypt.co/?p=384927",
-      "title": "Nvidia Cuts Jensen Huang's Pay to $1, Warns of Possible 'Material' Fines Over Taiwan Deliveries",
-      "link": "https://decrypt.co/384927/nvidia-cuts-jensen-huangs-pay-to-1-warns-of-material-fines-over-taiwan-deliveries",
-      "source": "Decrypt",
-      "weight": 2,
-      "date": "2026-12-10T10:39:26.000Z",
-      "summary": "Nvidia's delayed quarterly filing reveals a grand jury subpoena over Megaspeed and a review of chip deliveries to a Taiwanese customer.",
-      "importance": "important"
     },
     {
       "id": "01M9E8ZHG901ABAC66BX8J1QTE",
@@ -469,26 +629,6 @@
       "importance": "important"
     },
     {
-      "id": "https://decrypt.co/?p=384925",
-      "title": "AI Productivity Gains Won’t Prevent More Rate Hikes, Fed Chair Says",
-      "link": "https://decrypt.co/384925/ai-productivity-gains-rate-hikes-fed",
-      "source": "Decrypt",
-      "weight": 2,
-      "date": "2026-12-09T21:36:02.000Z",
-      "summary": "Federal Reserve Chair Kevin Warsh is bullish on artificial intelligence's long-term economic potential, but warned that its productivity gains may have little bearing on monetary policy in the coming quarters.",
-      "importance": "important"
-    },
-    {
-      "id": "https://decrypt.co/?p=384923",
-      "title": "Ethereum Foundation Enters 'War Mode' Against Quantum Threat, Eyes Early 2027 Upgrade",
-      "link": "https://decrypt.co/384923/ethereum-foundation-war-mode-quantum-threat-2027-upgrade",
-      "source": "Decrypt",
-      "weight": 2,
-      "date": "2026-12-09T20:46:04.000Z",
-      "summary": "The Ethereum Foundation wants to accelerate its Hegotá upgrade to the first quarter of 2027, giving users quantum-resistant wallet technology while developers work to secure the network’s underlying consensus mechanism.",
-      "importance": "important"
-    },
-    {
       "id": "01M9E1GQ89DDRC93M5F61XSVZG",
       "title": "Open-sourcing the new security-audit skill: Built from the bugs we found and the ones we missed",
       "link": "https://blog.cloudflare.com/new-security-audit-skill/",
@@ -497,56 +637,6 @@
       "date": "2026-12-09T20:27:24.000Z",
       "summary": "Our open source security-audit skill has a new version. It finds bugs that other open source tools miss, runs on any modern frontier model, and is built from everything we’ve learned finding bugs at scale.",
       "importance": "medium"
-    },
-    {
-      "id": "https://decrypt.co/?p=384921",
-      "title": "Solana Recruits Coinbase, Mastercard and Stripe for a 60-Member Quantum Defense Squad",
-      "link": "https://decrypt.co/384921/solana-coinbase-mastercard-stripe-quantum-defense-squad",
-      "source": "Decrypt",
-      "weight": 2,
-      "date": "2026-12-09T19:46:03.000Z",
-      "summary": "The Solana Foundation has pulled together 60 exchanges, custodians, wallet makers and payments firms to steer the network to quantum-resistant cryptography, with mainnet deadlines set for 2027.",
-      "importance": "important"
-    },
-    {
-      "id": "https://decrypt.co/?p=384906",
-      "title": "Coinbase, Ripple and a16z Among 83 Crypto Firms Pledging Post-Quantum Roadmaps",
-      "link": "https://decrypt.co/384906/coinbase-ripple-and-a16z-among-83-crypto-firms-pledging-post-quantum-roadmaps",
-      "source": "Decrypt",
-      "weight": 2,
-      "date": "2026-12-09T19:28:03.000Z",
-      "summary": "Signatories to a Blockchain Association letter will publish post-quantum plans, as Casper targets quantum-safe accounts in early 2027.",
-      "importance": "important"
-    },
-    {
-      "id": "https://decrypt.co/?p=384918",
-      "title": "Fed Raises Interest Rates by 25 Basis Points as Bitcoin Again Trades Above $50K",
-      "link": "https://decrypt.co/384918/fed-raises-interest-rates-25-basis-points-bitcoin-price",
-      "source": "Decrypt",
-      "weight": 2,
-      "date": "2026-12-09T19:10:07.000Z",
-      "summary": "The Federal Reserve raised borrowing costs at its final meeting of 2026 despite President Donald Trump's calls for lower interest rates, as inflation remains well above the central bank's target.",
-      "importance": "important"
-    },
-    {
-      "id": "https://decrypt.co/?p=384910",
-      "title": "AI Agents Now Drive Nearly 80% of Token Usage on OpenRouter",
-      "link": "https://decrypt.co/384910/ai-agents-now-drive-nearly-80-token-usage-openrouter",
-      "source": "Decrypt",
-      "weight": 2,
-      "date": "2026-12-09T18:15:03.000Z",
-      "summary": "AI agents are consuming far more tokens than conventional users on OpenRouter, but their share of spending is considerably smaller, as developers find cheaper ways to run increasingly complex tasks.",
-      "importance": "important"
-    },
-    {
-      "id": "https://decrypt.co/?p=384900",
-      "title": "Cloudflare Stock Slides as Bitcoin Backers Fight FUD With FUD",
-      "link": "https://decrypt.co/384900/cloudflare-stock-slides-bitcoin-quantum-fud",
-      "source": "Decrypt",
-      "weight": 2,
-      "date": "2026-12-09T17:19:04.000Z",
-      "summary": "Crypto Twitter gave Cloudflare CEO Matthew Prince a taste of his own medicine, spreading bogus hack rumors as the company’s shares fell more than 5% before the opening bell.",
-      "importance": "important"
     },
     {
       "id": "https://blog.bytebytego.com/p/how-spotify-used-portal-to-reduce",
@@ -569,26 +659,6 @@
       "importance": "medium"
     },
     {
-      "id": "https://decrypt.co/?p=384889",
-      "title": "Google Says 13 Quantum Computers Could Crack a Bitcoin Key in 21 Seconds—But There's a Big If",
-      "link": "https://decrypt.co/384889/google-13-quantum-computers-crack-bitcoin-21-seconds",
-      "source": "Decrypt",
-      "weight": 2,
-      "date": "2026-12-09T16:16:03.000Z",
-      "summary": "Google researchers estimate that networked quantum computers could break Bitcoin's cryptography before transactions are confirmed, but the hardware required to pull off such an attack doesn't exist yet.",
-      "importance": "important"
-    },
-    {
-      "id": "https://decrypt.co/?p=384887",
-      "title": "French Lawmakers Propose Five-Year Jail Terms for Using Privacy Coins and Crypto Mixers",
-      "link": "https://decrypt.co/384887/french-lawmakers-propose-five-year-jail-terms-for-using-privacy-coins-and-crypto-mixers",
-      "source": "Decrypt",
-      "weight": 2,
-      "date": "2026-12-09T15:56:52.000Z",
-      "summary": "A new bill would criminalize transactions using anonymity-enhancing crypto and make holders declare self-custody wallets over €50,000.",
-      "importance": "important"
-    },
-    {
       "id": "01M992J6W8J9NDKMKK6VP06R2N",
       "title": "Bringing consent-aware real user monitoring to Cloudflare Zaraz",
       "link": "https://blog.cloudflare.com/consent-aware-rum-zaraz/",
@@ -607,16 +677,6 @@
       "date": "2026-12-09T14:00:00.000Z",
       "summary": "Global Internet freedom has declined for 16 consecutive years, and funding cuts threaten independent monitoring. Starting in 2027, Cloudflare will become the first private-sector lead sponsor of Freedom House’s Freedom on the Net report.",
       "importance": "medium"
-    },
-    {
-      "id": "https://decrypt.co/?p=384862",
-      "title": "Bitcoin ETF Buyers Return With $632M in Two Days as BTC Tests $50K",
-      "link": "https://decrypt.co/384862/bitcoin-etf-buyers-return-with-632m-as-bitcoin-tests-50k",
-      "source": "Decrypt",
-      "weight": 2,
-      "date": "2026-12-09T13:40:05.000Z",
-      "summary": "U.S. spot Bitcoin ETFs took in around $632 million on Monday and Tuesday, but analysts warn it may be too early to call a turn.",
-      "importance": "important"
     },
     {
       "id": "https://simonwillison.net/2026/Dec/9/datasette/",
@@ -799,36 +859,6 @@
       "importance": "medium"
     },
     {
-      "id": "https://simonwillison.net/2026/Dec/5/datasette-agent/",
-      "title": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 5)",
-      "link": "https://simonwillison.net/2026/Dec/5/datasette-agent/",
-      "source": "Simon Willison",
-      "weight": 1,
-      "date": "2026-12-05T23:57:34.000Z",
-      "summary": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 5) A video introduction to Datasette Agent , the AI assistant for Datasette that can help analyze and explore data held in a SQLite database. This demo also shows Datasette Agent's integration with Datasette Charts , including asking the agent to add annotations to a chart to explain a gap in the visualized data. ",
-      "importance": "medium"
-    },
-    {
-      "id": "https://simonwillison.net/2026/Dec/5/datasette-llm/",
-      "title": "datasette-llm 0.2a0",
-      "link": "https://simonwillison.net/2026/Dec/5/datasette-llm/",
-      "source": "Simon Willison",
-      "weight": 1,
-      "date": "2026-12-05T23:12:52.000Z",
-      "summary": "Release: datasette-llm 0.2a0 Installing Datasette Agent always pulls in the datasette-llm dependency, which itself pulls in LLM . datasette-llm now adds a datasette llm sub-command to Datasette which makes all of the standard LLM commands available. This means that you can configure an API key like this: datasette llm keys set openai # Paste key here Previously you needed to use LLM directly, but ",
-      "importance": "important"
-    },
-    {
-      "id": "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/",
-      "title": "Quoting Joint statement from OpenAI and Anthropic",
-      "link": "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/",
-      "source": "Simon Willison",
-      "weight": 1,
-      "date": "2026-12-05T18:13:53.000Z",
-      "summary": "In recent months, while testing unreleased models, researchers at OpenAI and Anthropic separately found weaknesses in some of the cryptography that protects the internet. The weaknesses are in the underlying mathematics and have always existed. These findings do not affect NIST’s post-quantum standards and they aren’t an immediate threat to the public. [...] We strongly support the government’s ca",
-      "importance": "important"
-    },
-    {
       "id": "https://blog.bytebytego.com/p/ep235-classic-rag-graphrag-and-agentic",
       "title": "EP235: Classic RAG, GraphRAG & Agentic RAG",
       "link": "https://blog.bytebytego.com/p/ep235-classic-rag-graphrag-and-agentic",
@@ -876,16 +906,6 @@
       "weight": 1,
       "date": "2026-12-03T12:13:29.000Z",
       "summary": "Cloudflare spent almost a decade helping push the industry to post-quantum cryptography. Now that AI-accelerated research has made the move to post-quantum even more urgent we’ve moved our deadline to be fully post-quantum from 2029 to 2027.",
-      "importance": "medium"
-    },
-    {
-      "id": "https://streaminglearningcenter.com/?p=22460",
-      "title": "SVT-AV1 Undershoots Its Bitrate Targets in 1-Pass Mode. Here’s How to Fix It (and Whether You Need To).",
-      "link": "https://streaminglearningcenter.com/articles/svt-av1-undershoot.html",
-      "source": "Streaming Learning Center",
-      "weight": 0,
-      "date": "2026-12-02T22:51:02.000Z",
-      "summary": "When encoding for distribution, job number one for any encoder is to hit the bitrate target. In our recent testing, SVT-AV1 didn’t hit the targets. Specifically, when encoding 1-pass VBR with FFmpeg’s defaults, the 1080p top rung reached about 70% of its 3,000 kbps target on most of our test clips. Nothing in the FFmpeg … The post SVT-AV1 Undershoots Its Bitrate Targets in 1-Pass Mode. Here’s How ",
       "importance": "medium"
     },
     {
@@ -1019,16 +1039,6 @@
       "importance": "medium"
     },
     {
-      "id": "https://streaminglearningcenter.com/?p=22473",
-      "title": "VMAF v1  – The Colonoscopy",
-      "link": "https://streaminglearningcenter.com/articles/vmaf-1-0-the-colonoscopy.html",
-      "source": "Streaming Learning Center",
-      "weight": 0,
-      "date": "2026-11-25T21:42:28.000Z",
-      "summary": "Apologies for the visual to those who know what a colonoscopy actually is, but after about a week of exploring the new version, it’s the best description for the testing I’ve done. Hopefully reading this won’t be as unpleasant as the actual experience. For perspective, VMAF, the quality metric, has become integral to how we … The post VMAF v1 – The Colonoscopy first appeared on Streaming Learning ",
-      "importance": "medium"
-    },
-    {
       "id": "https://newsletter.pragmaticengineer.com/p/how-anthropic-builds-software-in",
       "title": "How Anthropic builds software in 2026 with Katelyn Lesse",
       "link": "https://newsletter.pragmaticengineer.com/p/how-anthropic-builds-software-in",
@@ -1159,16 +1169,6 @@
       "importance": "medium"
     },
     {
-      "id": "01M7R89D5X67THE8N5T2YSWARZ",
-      "title": "An updated Clairic and Clairic-flash are now open-weight, from the new Workers AI Superintelligence team",
-      "link": "https://blog.cloudflare.com/open-clairic/",
-      "source": "Cloudflare Blog",
-      "weight": 1,
-      "date": "2026-11-18T22:00:00.000Z",
-      "summary": "Clairic graduates from preview, while Clairic-flash joins the repertoire on Workers AI. We’re doing an open-weight release for both extraction models.",
-      "importance": "important"
-    },
-    {
       "id": "https://newsletter.pragmaticengineer.com/p/software-factories-and-code-reviews",
       "title": "Software factories and code reviews with Harjot Gill",
       "link": "https://newsletter.pragmaticengineer.com/p/software-factories-and-code-reviews",
@@ -1177,26 +1177,6 @@
       "date": "2026-11-18T18:08:52.000Z",
       "summary": "CodeRabbit CEO Harjot Gill explains how he shipped over 5,000 pull requests in a month, why he believes human code review is dead, and what he gets from spending $250,000 a month on AI.",
       "importance": "medium"
-    },
-    {
-      "id": "https://blog.bytebytego.com/p/evals-for-ai-engineers",
-      "title": "Evals for AI Engineers",
-      "link": "https://blog.bytebytego.com/p/evals-for-ai-engineers",
-      "source": "ByteByteGo",
-      "weight": 0,
-      "date": "2026-11-18T16:31:02.000Z",
-      "summary": "In today’s issue, we’re featuring an excerpt that introduces the Three Gulfs of LLM Application Development.",
-      "importance": "medium"
-    },
-    {
-      "id": "01M7QERD06VJ8ESJENBCYJESX5",
-      "title": "How Cloudflare WAF helps protect against Java4Shell (CVE-2026-114938)",
-      "link": "https://blog.cloudflare.com/java4shell-waf-protection/",
-      "source": "Cloudflare Blog",
-      "weight": 1,
-      "date": "2026-11-18T14:52:10.000Z",
-      "summary": "Java4Shell is a critical memory-corruption flaw in OpenJDK's Base64 decoder that can lead to remote code execution. Cloudflare has released six WAF managed rules for paid plans that logs matching requests by default. Patch your Java runtimes now.",
-      "importance": "important"
     },
     {
       "id": "http://brooker.co.za/blog/2026/11/18/workload-mix",
@@ -1339,16 +1319,6 @@
       "importance": "medium"
     },
     {
-      "id": "https://streaminglearningcenter.com/?p=22451",
-      "title": "Snap Gets Its RAND Trial Against Dolby and Access Advance. Five Issues to Watch",
-      "link": "https://streaminglearningcenter.com/articles/snap-gets-its-rand-trial-against-dolby-and-access-advance-five-issues-to-watch.html",
-      "source": "Streaming Learning Center",
-      "weight": 0,
-      "date": "2026-11-02T22:14:46.000Z",
-      "summary": "You may have heard about a recent decision in Snap’s UK licensing dispute with Dolby and Access Advance. Here’s what you need to know. Background Dolby sued Snap for HEVC and AV1 patent infringement in Delaware and Rio de Janeiro on March 23, 2026, seeking damages and injunctions. Other VDP Pool licensors followed with suits … The post Snap Gets Its RAND Trial Against Dolby and Access Advance. Fiv",
-      "importance": "medium"
-    },
-    {
       "id": "https://jack-clark.net/2026/11/02/import-ai-479-spacewar-low-latency-tasks-versus-llms-genie-4/",
       "title": "Import AI 479: Spacewar; low-latency tasks versus LLMs; Genie 4",
       "link": "https://jack-clark.net/2026/11/02/import-ai-479-spacewar-low-latency-tasks-versus-llms-genie-4/",
@@ -1439,16 +1409,6 @@
       "importance": "medium"
     },
     {
-      "id": "https://streaminglearningcenter.com/?p=22419",
-      "title": "Optimizing x265 with FFmpeg",
-      "link": "https://streaminglearningcenter.com/articles/is-hevc-worth-the-royalties.html",
-      "source": "Streaming Learning Center",
-      "weight": 0,
-      "date": "2026-10-22T19:41:29.000Z",
-      "summary": "If you distribute 4K or HDR video, HEVC is a must-have, not a nice-to-have. That’s the format the TVs and devices that play 4K HDR expect, and H.264 isn’t a realistic alternative. But what if you’re distributing 1080p SDR video? In this case, H.264 plays everywhere, and HEVC has to earn its place. And HEVC … The post Optimizing x265 with FFmpeg first appeared on Streaming Learning Center.",
-      "importance": "medium"
-    },
-    {
       "id": "https://chipsandcheese.com/p/nvidia-veras-system-architecture",
       "title": "Nvidia Vera’s System Architecture: Pushing Bandwidth",
       "link": "https://chipsandcheese.com/p/nvidia-veras-system-architecture",
@@ -1477,16 +1437,6 @@
       "date": "2026-10-12T12:30:39.000Z",
       "summary": "Welcome to Import AI, a newsletter about AI research. Import AI runs on arXiv, cappuccinos, and feedback from readers. If you’d like to support this, please subscribe. Subscribe now New benchmark shows how AI models lack intuitive visual reasoning:…Humanity’s Sixth Sense highlights some shortcomings of current AI systems…AI startups Elorian and Scale AI have built […]",
       "importance": "important"
-    },
-    {
-      "id": "https://streaminglearningcenter.com/?p=22364",
-      "title": "When Will AV2 and VVC Be Worth Deploying?",
-      "link": "https://streaminglearningcenter.com/articles/when-will-av2-and-vvc-be-worth-deploying.html",
-      "source": "Streaming Learning Center",
-      "weight": 0,
-      "date": "2026-10-08T18:48:25.000Z",
-      "summary": "Consider this beta version 0.9 of my algorithmic view of how codec markets are penetrated. There are lots of assumptions that I’ve tried to document in the readme tab of the Excel file you can download below. I assume there will be errors in both math and assumptions. If you find one, please contact me … The post When Will AV2 and VVC Be Worth Deploying? first appeared on Streaming Learning Center",
-      "importance": "medium"
     },
     {
       "id": "https://chipsandcheese.com/p/nvidias-olympus-core-pushing-server",
@@ -1519,16 +1469,6 @@
       "importance": "important"
     },
     {
-      "id": "https://streaminglearningcenter.com/?p=22354",
-      "title": "Why CDN77 Chose NETINT Quadra for Large-Scale Live Transcoding",
-      "link": "https://streaminglearningcenter.com/articles/why-cdn77-chose-netint-quadra-for-large-scale-live-transcoding.html",
-      "source": "Streaming Learning Center",
-      "weight": 0,
-      "date": "2026-09-29T18:36:09.000Z",
-      "summary": "While visiting Prague before IBC 2026, I sat down with Michal Hošna, a Media Systems Architect at CDN77. We discussed CDN77’s recent decision to purchase a few thousand NETINT Quadra T1U transcoders for large-scale live production, primarily for social media clients that run tens of thousands of live streams in parallel. You can watch the … The post Why CDN77 Chose NETINT Quadra for Large-Scale Li",
-      "importance": "medium"
-    },
-    {
       "id": "https://chipsandcheese.com/p/qualcomms-system-level-architecture",
       "title": "Qualcomm’s System Level Architecture in the Snapdragon X2 Elite",
       "link": "https://chipsandcheese.com/p/qualcomms-system-level-architecture",
@@ -1549,36 +1489,6 @@
       "importance": "medium"
     },
     {
-      "id": "https://streaminglearningcenter.com/?p=22289",
-      "title": "Optimizing x264 Settings and Per-title ladders",
-      "link": "https://streaminglearningcenter.com/articles/optimizing-x264-settings-and-per-title-ladders.html",
-      "source": "Streaming Learning Center",
-      "weight": 0,
-      "date": "2026-09-25T19:35:28.000Z",
-      "summary": "If you’re producing solely H.264-encoded video, optimizing your encodes can save you bandwidth costs and deliver a higher quality experience to your viewers. If you’re considering adding HEVC or AV1 to the mix, you have another reason. Before you attempt to compute the bandwidth savings and quality improvements these codecs deliver, you should know just … The post Optimizing x264 Settings and Per-",
-      "importance": "medium"
-    },
-    {
-      "id": "https://streaminglearningcenter.com/?p=22274",
-      "title": "Media over QUIC (MoQ), What It Takes to Deploy It, and When It Matters (From CDN77)",
-      "link": "https://streaminglearningcenter.com/articles/media-over-quic-moq-explained-by-cdn77-whos-building-it.html",
-      "source": "Streaming Learning Center",
-      "weight": 0,
-      "date": "2026-09-24T01:36:58.000Z",
-      "summary": "The IETF’s MoQ Transport draft is on its 21th version. According to Michal Hošna of CDN77, who I interviewed in Prague before IBC 2026, the working group has been predicting completion “in six months” for two years. He now hopes for something final by the end of this year. CDN77 expects to launch a public … The post Media over QUIC (MoQ), What It Takes to Deploy It, and When It Matters (From CDN77",
-      "importance": "important"
-    },
-    {
-      "id": "https://streaminglearningcenter.com/?p=22251",
-      "title": "VVC On The Rise",
-      "link": "https://streaminglearningcenter.com/articles/vvc-on-the-rise.html",
-      "source": "Streaming Learning Center",
-      "weight": 0,
-      "date": "2026-09-20T13:20:21.000Z",
-      "summary": "The thing about codec adoption is that years of hard work and development must occur before a single stream gets distributed by an independent publisher. The bottleneck is almost always the decode side, accumulating sufficient compatible players to make the new codec economically viable. One study, titled Spotlight on HEVC: The codec of choice for … The post VVC On The Rise first appeared on Strea",
-      "importance": "medium"
-    },
-    {
       "id": "https://chipsandcheese.com/p/qualcomms-adreno-x2-gpu",
       "title": "Qualcomm’s Adreno X2 GPU",
       "link": "https://chipsandcheese.com/p/qualcomms-adreno-x2-gpu",
@@ -1596,16 +1506,6 @@
       "weight": 0,
       "date": "2026-09-18T00:00:00.000Z",
       "summary": "In early 2025, I started seeing people turn off their brain as they use LLMs1. They would have an LLM take an action (summarize text, write some code, etc.), and just assume that it worked2. This generally didn't work in early 2025 and the result was often quite silly. As LLMs have gotten better, I've seen more of this. Sometimes, people will try to get the LLM to write some code for them and basi",
-      "importance": "medium"
-    },
-    {
-      "id": "https://streaminglearningcenter.com/?p=22220",
-      "title": "Munich FRAND Royalty Guidelines: More Questions than Answers",
-      "link": "https://streaminglearningcenter.com/articles/munich-frand-guidelines-more-questions-than-answers.html",
-      "source": "Streaming Learning Center",
-      "weight": 0,
-      "date": "2026-09-14T14:46:16.000Z",
-      "summary": "On August 13, 2026, the 7th Civil Chamber of the Munich I Regional Court issued a 67-page FRAND Guidelines. Although multiple outlets have reported on them, I have not located a public copy of the Guidelines themselves, though I have requested one. In the Guidelines, the court estimated an top-down monthly per-subscriber royalty of €0.63 for … The post Munich FRAND Royalty Guidelines: More Questio",
       "importance": "medium"
     },
     {
