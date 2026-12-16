@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T05:46:59.483Z",
+  "generatedAt": "2026-12-16T16:56:26.955Z",
   "count": 290,
   "sources": [
     "Decrypt",
@@ -18,6 +18,76 @@
     "Chips and Cheese"
   ],
   "items": [
+    {
+      "id": "https://blog.bytebytego.com/p/how-uber-evaluates-a-million-agentic",
+      "title": "How Uber Evaluates A Million Agentic Skill Calls Every Month",
+      "link": "https://blog.bytebytego.com/p/how-uber-evaluates-a-million-agentic",
+      "source": "ByteByteGo",
+      "weight": 0,
+      "date": "2026-12-16T16:30:39.000Z",
+      "summary": "In this article, we’ll look at how Uber improved AI agent skills.",
+      "importance": "medium"
+    },
+    {
+      "id": "https://decrypt.co/?p=385229",
+      "title": "Bitcoin Keeps Sliding as Extreme Fear Grips Crypto Market",
+      "link": "https://decrypt.co/385229/bitcoin-price-sliding-extreme-fear-crypto-market",
+      "source": "Decrypt",
+      "weight": 2,
+      "date": "2026-12-16T16:18:09.000Z",
+      "summary": "Bitcoin is back near its December lows as ETF withdrawals mount and traders brace for rate hikes. A break below support could put $40,000 within reach before the year ends.",
+      "importance": "important"
+    },
+    {
+      "id": "01M9XX5NJ8NNKGBV1F4T5F9V3H",
+      "title": "A year in milliseconds: 2026 Radar Year in Review",
+      "link": "https://blog.cloudflare.com/radar-2026-year-in-review/",
+      "source": "Cloudflare Blog",
+      "weight": 1,
+      "date": "2026-12-16T14:01:07.000Z",
+      "summary": "Bots became the majority of HTML requests, a World Cup final moved global traffic, Starlink reached remote corners of the map, and the Internet got more secure. Here's what Cloudflare Radar saw in 2026.",
+      "importance": "medium"
+    },
+    {
+      "id": "01M9Y4A7T21ECY8XCR6D5JX4TQ",
+      "title": "You can't leak an OIDC token your Worker never sees: OIDC bindings for Workers",
+      "link": "https://blog.cloudflare.com/oidc-workers-bindings/",
+      "source": "Cloudflare Blog",
+      "weight": 1,
+      "date": "2026-12-16T14:00:00.000Z",
+      "summary": "Authenticate Workers to AWS, Google Cloud, Anthropic, and OpenAI with zero static keys, and without exposing OIDC JWTs or short-lived access tokens to your code, logs, or dependencies.",
+      "importance": "medium"
+    },
+    {
+      "id": "01M9XTXXDZWVABSFD09CHG3BWB",
+      "title": "So much crawling goes to waste. We looked at how to make it smarter.",
+      "link": "https://blog.cloudflare.com/crawler-waste-freshness/",
+      "source": "Cloudflare Blog",
+      "weight": 1,
+      "date": "2026-12-16T14:00:00.000Z",
+      "summary": "About one in three crawler requests fetches something the crawler already has. Here's what we measured, why it happens, and what would help crawlers come back only when something has changed.",
+      "importance": "medium"
+    },
+    {
+      "id": "https://decrypt.co/?p=385223",
+      "title": "From Apple Shares to Treasuries: Coinbase Adds BlackRock ETFs to Its Base Lineup",
+      "link": "https://decrypt.co/385223/coinbase-blackrock-etfs-base-lineup",
+      "source": "Decrypt",
+      "weight": 2,
+      "date": "2026-12-16T13:01:02.000Z",
+      "summary": "The exchange is adding Coinbase-issued tokens tied to 11 iShares funds—spanning Treasuries, gold and international equities—letting eligible non-U.S. investors trade diversified exposure permissionlessly.",
+      "importance": "important"
+    },
+    {
+      "id": "https://simonwillison.net/2026/Dec/16/datasette/",
+      "title": "datasette 1.0a49",
+      "link": "https://simonwillison.net/2026/Dec/16/datasette/",
+      "source": "Simon Willison",
+      "weight": 1,
+      "date": "2026-12-16T05:30:37.000Z",
+      "summary": "Release: datasette 1.0a49 I covered the biggest feature in this release in this advent video a couple of days ago: column extraction, allowing you to select one or more columns in a table and extract them out to another table, referenced by a foreign key. The release also features a new API explorer - try that out here - as well as an improved system for tracking and then debugging permission chec",
+      "importance": "important"
+    },
     {
       "id": "https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/",
       "title": "Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)",
@@ -459,16 +529,6 @@
       "importance": "medium"
     },
     {
-      "id": "https://decrypt.co/?p=385035",
-      "title": "What Are Hash-Based Signatures? Crypto's Back-to-Basics Quantum Fix",
-      "link": "https://decrypt.co/resources/what-are-hash-based-signatures-cryptos-back-to-basics-quantum-fix",
-      "source": "Decrypt",
-      "weight": 2,
-      "date": "2026-12-13T15:01:03.000Z",
-      "summary": "Hash-based signatures rely only on hash functions to resist quantum attacks. Zcash, Ethereum and Bitcoin developers all want to use them.",
-      "importance": "important"
-    },
-    {
       "id": "https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/",
       "title": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)",
       "link": "https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/",
@@ -497,16 +557,6 @@
       "date": "2026-12-12T16:30:42.000Z",
       "summary": "MCP gives your agent access to external tools. This is powerful because more tools often translate to more capability.",
       "importance": "medium"
-    },
-    {
-      "id": "https://decrypt.co/?p=385023",
-      "title": "How AI Is Hunting Bugs in Crypto Code and Cryptography",
-      "link": "https://decrypt.co/resources/how-ai-is-hunting-bugs-in-crypto-code-and-cryptography",
-      "source": "Decrypt",
-      "weight": 2,
-      "date": "2026-12-12T15:01:03.000Z",
-      "summary": "AI models are finding bugs in crypto code and cryptography, a boon for auditors that could also help attackers find weaknesses first.",
-      "importance": "important"
     },
     {
       "id": "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/",
@@ -849,16 +899,6 @@
       "importance": "medium"
     },
     {
-      "id": "https://simonwillison.net/2026/Dec/7/llm/",
-      "title": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)",
-      "link": "https://simonwillison.net/2026/Dec/7/llm/",
-      "source": "Simon Willison",
-      "weight": 1,
-      "date": "2026-12-07T23:57:32.000Z",
-      "summary": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7) I've expanded the scope of my advent calendar series to include other projects in the wider Datasette ecosystem, so today's video is about LLM . I demonstrate the two biggest features to land in LLM this year, both from LLM 0.32 in August . The first is reasoning support: LLM can now display ",
-      "importance": "medium"
-    },
-    {
       "id": "https://blog.bytebytego.com/p/what-is-machine-unlearning-and-how",
       "title": "What Is Machine Unlearning And How It Works",
       "link": "https://blog.bytebytego.com/p/what-is-machine-unlearning-and-how",
@@ -1139,16 +1179,6 @@
       "importance": "medium"
     },
     {
-      "id": "https://blog.bytebytego.com/p/ep234-docker-vs-kubernetes",
-      "title": "EP234: Docker vs Kubernetes",
-      "link": "https://blog.bytebytego.com/p/ep234-docker-vs-kubernetes",
-      "source": "ByteByteGo",
-      "weight": 0,
-      "date": "2026-11-21T16:31:20.000Z",
-      "summary": "Which one should we use?",
-      "importance": "medium"
-    },
-    {
       "id": "01M7X91JJQ5CWGQ65DZBAHW4Q9",
       "title": "How Cloudflare WAF protects against ruby2shell (CVE-2026-132825)",
       "link": "https://blog.cloudflare.com/ruby2shell-waf-protection/",
@@ -1159,26 +1189,6 @@
       "importance": "medium"
     },
     {
-      "id": "01M7X76K1JK00SF9K4YN83WANQ",
-      "title": "How Cloudflare WAF helps protect against phpAfterShell and other critical PHP flaws",
-      "link": "https://blog.cloudflare.com/phpaftershell-waf-protection/",
-      "source": "Cloudflare Blog",
-      "weight": 1,
-      "date": "2026-11-20T20:00:45.000Z",
-      "summary": "phpAfterShell is a critical flaw in PHP's default session handler that can lead to code execution. Cloudflare WAF blocks it for all customers, including Free plans, and adds new rules for other PHP flaws fixed in the same release.",
-      "importance": "important"
-    },
-    {
-      "id": "01M7V6MST3Z48AB8DBH1WGS8EX",
-      "title": "nginx2root: Five new nginx vulnerabilities, and how Cloudflare protects origins from the worst of them",
-      "link": "https://blog.cloudflare.com/nginx2root/",
-      "source": "Cloudflare Blog",
-      "weight": 1,
-      "date": "2026-11-20T01:58:29.000Z",
-      "summary": "Five memory corruption bugs in nginx, called nginx2root, can let an unauthenticated attacker run code on a server. Here’s how they work, and why origins behind Cloudflare's proxy are shielded from the most serious of these bugs.",
-      "importance": "important"
-    },
-    {
       "id": "https://newsletter.pragmaticengineer.com/p/the-pulse-is-amazons-writing-culture",
       "title": "The Pulse: Is Amazon’s writing culture collapsing because of AI?",
       "link": "https://newsletter.pragmaticengineer.com/p/the-pulse-is-amazons-writing-culture",
@@ -1186,16 +1196,6 @@
       "weight": 1,
       "date": "2026-11-19T17:08:59.000Z",
       "summary": "Also: Anthropic goes public with the largest-ever IPO, Meta frantically reverses shutdown of popular AI coding harness Conductor, and more",
-      "importance": "medium"
-    },
-    {
-      "id": "01M7R5N9JG35DGY66ZG3E9RXSW",
-      "title": "Internet traffic and attacks during the 2026 U.S. midterm elections",
-      "link": "https://blog.cloudflare.com/internet-traffic-2026-us-election/",
-      "source": "Cloudflare Blog",
-      "weight": 1,
-      "date": "2026-11-19T14:00:00.000Z",
-      "summary": "On November 3, 2026 U.S. voters headed to the polls. Here’s what Cloudflare data across more than 1,400 protected sites tells us about Election Day Internet traffic and cyberattacks.",
       "importance": "medium"
     },
     {
