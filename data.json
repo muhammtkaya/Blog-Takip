@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T12:43:41.278Z",
+  "generatedAt": "2026-12-17T21:55:24.256Z",
   "count": 290,
   "sources": [
     "Decrypt",
@@ -18,6 +18,126 @@
     "Chips and Cheese"
   ],
   "items": [
+    {
+      "id": "https://decrypt.co/?p=385333",
+      "title": "Senate Panel Threatens to Compel Nvidia’s Board Chair to Testify Over AI Chip Exports to China",
+      "link": "https://decrypt.co/385333/senate-panel-threatens-nvidia-board-testify-ai-chip-exports-china",
+      "source": "Decrypt",
+      "weight": 2,
+      "date": "2026-12-17T21:35:52.000Z",
+      "summary": "Senators also want to hear from all three directors Nvidia put in charge of overseeing export controls a month ago as lawmakers investigate how restricted American AI chips reach China.",
+      "importance": "important"
+    },
+    {
+      "id": "https://simonwillison.net/2026/Dec/17/datasette-paper/",
+      "title": "Datasette Paper, collaborative markdown documents inside of Datasette (Datasette Advent Day 17)",
+      "link": "https://simonwillison.net/2026/Dec/17/datasette-paper/",
+      "source": "Simon Willison",
+      "weight": 1,
+      "date": "2026-12-17T21:14:21.000Z",
+      "summary": "Datasette Paper, collaborative markdown documents inside of Datasette (Datasette Advent Day 17) Today's Datasette Advent video is the first by a guest presenter: frequent collaborator Alex Garcia demonstrates his collaborative document editing plugin for Datasette, Datasette Paper . This is a really neat plugin! You can edit markdown documents (with multiple authors active at the same time), and y",
+      "importance": "medium"
+    },
+    {
+      "id": "https://decrypt.co/?p=385319",
+      "title": "Brazil’s Mercado Bitcoin Reopens Crypto Withdrawals Six Weeks After Hack",
+      "link": "https://decrypt.co/385319/brazil-mercado-bitcoin-reopens-crypto-withdrawals-six-weeks-after-hack",
+      "source": "Decrypt",
+      "weight": 2,
+      "date": "2026-12-17T20:05:41.000Z",
+      "summary": "The Brazilian exchange has cleared Bitcoin, Ethereum, and USDT to leave the platform, with 188 of 220 currencies unrestricted.",
+      "importance": "important"
+    },
+    {
+      "id": "https://decrypt.co/?p=385310",
+      "title": "The SEC Just Blessed DeFi Lending—Without Writing a Rule",
+      "link": "https://decrypt.co/385310/sec-just-blessed-defi-lending-without-writing-rule",
+      "source": "Decrypt",
+      "weight": 2,
+      "date": "2026-12-17T18:46:03.000Z",
+      "summary": "A Division of Corporation Finance statement says lending non-security crypto into permissionless pools isn't a securities transaction—the newest in a string of SEC staff memos reshaping crypto rules without binding force.",
+      "importance": "important"
+    },
+    {
+      "id": "https://newsletter.pragmaticengineer.com/p/the-pulse-why-did-outlook-email-go",
+      "title": "The Pulse: Why did Outlook Email go down for 24 hours?",
+      "link": "https://newsletter.pragmaticengineer.com/p/the-pulse-why-did-outlook-email-go",
+      "source": "Pragmatic Engineer",
+      "weight": 1,
+      "date": "2026-12-17T18:23:06.000Z",
+      "summary": "Inside Microsoft’s largest-ever outage, the lobbying-fueled war against open models, IBM HashiCorp’s biggest-ever outage & security incident, and more",
+      "importance": "important"
+    },
+    {
+      "id": "https://decrypt.co/?p=385303",
+      "title": "Bitcoin Bounces But Fear Index Stays Low: Is a Double Bottom Forming?",
+      "link": "https://decrypt.co/385303/bitcoin-bounces-fear-index-double-bottom-forming",
+      "source": "Decrypt",
+      "weight": 2,
+      "date": "2026-12-17T18:01:58.000Z",
+      "summary": "Bitcoin just posted its best day in weeks. Crypto traders are still too scared to notice, and the trend indicators say they might have a point.",
+      "importance": "important"
+    },
+    {
+      "id": "https://decrypt.co/?p=385301",
+      "title": "Kraken's Parent Unveils New Way to Buy Into Private Companies Before They IPO",
+      "link": "https://decrypt.co/385301/kraken-parent-xpo-buy-into-private-companies-before-ipo",
+      "source": "Decrypt",
+      "weight": 2,
+      "date": "2026-12-17T17:06:05.000Z",
+      "summary": "The crypto exchange's parent is extending its xStocks tokenization push into private equity, issuing SPV-backed tokens that let global investors bet on pre-IPO companies—with the first three offerings due in January.",
+      "importance": "important"
+    },
+    {
+      "id": "https://blog.bytebytego.com/p/fanout-and-fanin-two-shapes-of-distribution",
+      "title": "FanOut and FanIn: Two Shapes of Distribution",
+      "link": "https://blog.bytebytego.com/p/fanout-and-fanin-two-shapes-of-distribution",
+      "source": "ByteByteGo",
+      "weight": 0,
+      "date": "2026-12-17T16:30:41.000Z",
+      "summary": "In this article, we’re going to look at these patterns in more detail.",
+      "importance": "medium"
+    },
+    {
+      "id": "https://decrypt.co/?p=385298",
+      "title": "Ethereum Foundation Found a 'Much More Devastating Attack' on Bitcoin's Cryptography",
+      "link": "https://decrypt.co/385298/ethereum-foundation-much-more-devastating-attack-cryptography-bitcoin",
+      "source": "Decrypt",
+      "weight": 2,
+      "date": "2026-12-17T16:26:58.000Z",
+      "summary": "Justin Drake said Binance was moving into “bunker mode” and urged Tornado Cash users to withdraw within days as AI accelerates research into breaking the cryptography that protects crypto wallets.",
+      "importance": "important"
+    },
+    {
+      "id": "https://decrypt.co/?p=385273",
+      "title": "Morning Minute: AI Takes Aim at Bitcoin’s Cryptography",
+      "link": "https://decrypt.co/385273/morning-minute-ai-bitcoin-cryptography",
+      "source": "Decrypt",
+      "weight": 2,
+      "date": "2026-12-17T15:27:34.000Z",
+      "summary": "Yet Bitcoin is up 4% overnight despite new cryptography findings and continued outflows. Is it finally time for the Santa Rally?",
+      "importance": "important"
+    },
+    {
+      "id": "https://simonwillison.net/2026/Dec/17/datasette-enrichments-re2/",
+      "title": "datasette-enrichments-re2 0.2a0",
+      "link": "https://simonwillison.net/2026/Dec/17/datasette-enrichments-re2/",
+      "source": "Simon Willison",
+      "weight": 1,
+      "date": "2026-12-17T01:02:01.000Z",
+      "summary": "Release: datasette-enrichments-re2 0.2a0 Enrichment plugin for running regular expression transformations against data stored in SQLite, using Google's re2 library. This version adds hints for Datasette Agent (see recent video ), a preview of the expected edits, and uses my new re2-pyodide library when running in Pyodide/WebAssembly, which means I can link to this demo of the plugin running in Dat",
+      "importance": "important"
+    },
+    {
+      "id": "https://simonwillison.net/2026/Dec/17/re2-pyodide/",
+      "title": "re2-pyodide v1.1.20261208",
+      "link": "https://simonwillison.net/2026/Dec/17/re2-pyodide/",
+      "source": "Simon Willison",
+      "weight": 1,
+      "date": "2026-12-17T00:42:42.000Z",
+      "summary": "Release: re2-pyodide v1.1.20261208 Google's re2 library provides a fast and safe regular expression implementation, designed to handle regular expressions from untrusted sources (user-provided expressions, for example) without risk of catastrophic performance edge-cases. It's published as wheels on PyPI for almost every platform, but was missing the Emscripten/Pyodide/WebAssembly build. I shipped ",
+      "importance": "important"
+    },
     {
       "id": "https://simonwillison.net/2026/Dec/16/datasette-enrichments/",
       "title": "Datasette Enrichments (Datasette Advent Day 16)",
@@ -449,66 +569,6 @@
       "importance": "important"
     },
     {
-      "id": "https://decrypt.co/?p=385114",
-      "title": "Stablecoin Issuers Have Five Weeks to Beat the GENIUS Act Deadline as OCC Opens Its Doors",
-      "link": "https://decrypt.co/385114/stablecoin-issuers-five-weeks-genius-act-deadline-occ-opens-doors",
-      "source": "Decrypt",
-      "weight": 2,
-      "date": "2026-12-14T22:09:44.000Z",
-      "summary": "Comptroller Jonathan Gould's agency began taking stablecoin charter applications and waivers Monday, giving issuers roughly five weeks to file before the GENIUS Act's January 18 compliance deadline.",
-      "importance": "important"
-    },
-    {
-      "id": "https://decrypt.co/?p=385095",
-      "title": "OpenAI Launches Skydive, Letting ChatGPT Control Your Computer in Real Time",
-      "link": "https://decrypt.co/385095/openai-skydive-chatgpt-control-your-computer-real-time",
-      "source": "Decrypt",
-      "weight": 2,
-      "date": "2026-12-14T20:36:02.000Z",
-      "summary": "OpenAI’s new interface lets users operate desktop applications using voice commands, with action speeds up to 26 times faster than ChatGPT’s previous computer-use capabilities, while maintaining similar levels of accuracy.",
-      "importance": "important"
-    },
-    {
-      "id": "https://decrypt.co/?p=385093",
-      "title": "Bitmine Is One Weekly Buy Away From Ending Its Ethereum Streak",
-      "link": "https://decrypt.co/385093/bitmine-one-weekly-buy-away-from-ending-steak",
-      "source": "Decrypt",
-      "weight": 2,
-      "date": "2026-12-14T19:36:04.000Z",
-      "summary": "The firm added 7,578 ETH to reach 4.99% of supply, leaving it within a week's buy of the 5% cap Tom Lee has vowed to stop at—even as a falling ETH price shrinks the dollar value of its hoard.",
-      "importance": "important"
-    },
-    {
-      "id": "https://decrypt.co/?p=385085",
-      "title": "Dario Amodei Consults His Horse on Big Decisions, and the Internet Is Having a Field Day",
-      "link": "https://decrypt.co/385085/dario-amodei-consults-horse-big-decisions-internet-having-field-day",
-      "source": "Decrypt",
-      "weight": 2,
-      "date": "2026-12-14T19:09:41.000Z",
-      "summary": "Anthropic’s CEO told TIME that he talks through big decisions with his horse. Calypso now has a parody account with tens of thousands of followers and a thriving meme ecosystem.",
-      "importance": "important"
-    },
-    {
-      "id": "https://decrypt.co/?p=385076",
-      "title": "Bitcoin Wallet Maker Trezor Says More Customer Data Has Been Exposed",
-      "link": "https://decrypt.co/385076/bitcoin-wallet-trezor-more-customer-data-exposed-breach",
-      "source": "Decrypt",
-      "weight": 2,
-      "date": "2026-12-14T17:46:03.000Z",
-      "summary": "The hardware wallet maker disclosed two more sets of leaked customer records, some dating back to 2021, as third-party security incidents continue to plague the crypto self-custody industry.",
-      "importance": "important"
-    },
-    {
-      "id": "https://decrypt.co/?p=385064",
-      "title": "Joe Lubin Says You'll Soon Be 'Talking to Your MetaMask' as AI Becomes Crypto's UI",
-      "link": "https://decrypt.co/385064/joe-lubin-says-youll-soon-be-talking-to-your-metamask-as-ai-becomes-cryptos-ui",
-      "source": "Decrypt",
-      "weight": 2,
-      "date": "2026-12-14T17:21:18.000Z",
-      "summary": "The MetaMask CEO told Decrypt that machine intelligence will make crypto usable for the next billion users, starting with its own wallet.",
-      "importance": "important"
-    },
-    {
       "id": "01M9KZC2XCV7V0ACEXN93AHMQF",
       "title": "Building for the next era: Updates to Cloudflare’s Privacy Policy and Subscription Agreements",
       "link": "https://blog.cloudflare.com/terms-and-privacy-policy-update/",
@@ -517,16 +577,6 @@
       "date": "2026-12-14T17:16:25.000Z",
       "summary": "AI-driven attacks now move in minutes. We’ve updated our agreements, including to clarify how we power real-time defenses while keeping our customer privacy commitments intact.",
       "importance": "medium"
-    },
-    {
-      "id": "https://decrypt.co/?p=385072",
-      "title": "AI Hackers Exploit Microsoft Flaw to Breach NASA, US Government Agencies",
-      "link": "https://decrypt.co/385072/ai-hackers-exploit-microsoft-flaw-breach-nasa-government",
-      "source": "Decrypt",
-      "weight": 2,
-      "date": "2026-12-14T17:06:54.000Z",
-      "summary": "Researchers uncovered an AI-assisted hacking campaign targeting dozens of U.S. government agencies, days after Microsoft released a patch for the vulnerability.",
-      "importance": "important"
     },
     {
       "id": "https://blog.bytebytego.com/p/how-openai-built-chatgpts-ad-stack",
@@ -789,16 +839,6 @@
       "importance": "important"
     },
     {
-      "id": "https://simonwillison.net/2026/Dec/9/datasette-llama-server/",
-      "title": "datasette-llama-server 0.1a0",
-      "link": "https://simonwillison.net/2026/Dec/9/datasette-llama-server/",
-      "source": "Simon Willison",
-      "weight": 1,
-      "date": "2026-12-09T22:49:53.000Z",
-      "summary": "Release: datasette-llama-server 0.1a0 The llama-server binary from the llama.cpp project is a gem - it can serve any GGUF model from Hugging Face with an OpenAI-compatible API (both chat completion and responses variations) and a neat JavaScript UI as well. The server also provides HTTP API endpoints for loading new models and checking on the server status... which enabled this new Datasette plugi",
-      "importance": "important"
-    },
-    {
       "id": "01M9E1GQ89DDRC93M5F61XSVZG",
       "title": "Open-sourcing the new security-audit skill: Built from the bugs we found and the ones we missed",
       "link": "https://blog.cloudflare.com/new-security-audit-skill/",
@@ -846,26 +886,6 @@
       "weight": 1,
       "date": "2026-12-09T14:00:00.000Z",
       "summary": "Global Internet freedom has declined for 16 consecutive years, and funding cuts threaten independent monitoring. Starting in 2027, Cloudflare will become the first private-sector lead sponsor of Freedom House’s Freedom on the Net report.",
-      "importance": "medium"
-    },
-    {
-      "id": "https://simonwillison.net/2026/Dec/9/datasette/",
-      "title": "datasette 1.0a48",
-      "link": "https://simonwillison.net/2026/Dec/9/datasette/",
-      "source": "Simon Willison",
-      "weight": 1,
-      "date": "2026-12-09T05:52:48.000Z",
-      "summary": "Release: datasette 1.0a48 Another substantial feature release for the Datasette alpha series: A new table filter form, which now includes autocomplete search against foreign keys and common values. There's a video demo in the PR . A much improved UI for creating restricted API tokens. I demonstrated that one in yesterday's advent calendar video. Users with the trust-query permission can now create",
-      "importance": "important"
-    },
-    {
-      "id": "https://simonwillison.net/2026/Dec/9/dbshare-town/",
-      "title": "dbshare.town publishes SQLite databases via AT Protocol and Bluesky",
-      "link": "https://simonwillison.net/2026/Dec/9/dbshare-town/",
-      "source": "Simon Willison",
-      "weight": 1,
-      "date": "2026-12-09T04:01:29.000Z",
-      "summary": "dbshare.town by Alex Garcia is a neat new platform for sharing SQLite databases on top of Bluesky's AT Protocol distributed social network. AT Protocol is mostly used for social media posts, images, and videos, but the underlying PDS (Personal Data Server) mechanism can host files of other types as well, and the protocol actively supports experimentation with different formats. dbshare.town uses t",
       "importance": "medium"
     },
     {
@@ -1159,16 +1179,6 @@
       "importance": "small"
     },
     {
-      "id": "https://blog.bytebytego.com/p/doordash-dispatch-building-a-lightning",
-      "title": "DoorDash Dispatch: Building a Lightning-Fast Delivery System",
-      "link": "https://blog.bytebytego.com/p/doordash-dispatch-building-a-lightning",
-      "source": "ByteByteGo",
-      "weight": 0,
-      "date": "2026-11-23T16:31:03.000Z",
-      "summary": "In this article, we’ll look at how DoorDash Dispatch built a lightning-fast delivery system.",
-      "importance": "medium"
-    },
-    {
       "id": "https://jack-clark.net/2026/11/23/import-ai-482-huawei-kernel-benchmarks-airborne-drone-detection-and-a-national-labs-ai-science-benchmark/",
       "title": "Import AI 482: Huawei kernel benchmarks; airborne drone detection; and a national lab’s AI science benchmark",
       "link": "https://jack-clark.net/2026/11/23/import-ai-482-huawei-kernel-benchmarks-airborne-drone-detection-and-a-national-labs-ai-science-benchmark/",
@@ -1387,16 +1397,6 @@
       "date": "2026-11-02T00:00:00.000Z",
       "summary": "When we looked at how well agents used test/verification techniques in August1, we saw that GPT-5.6 Sol generally did what you might call a caricature of various techniques when asked to use a technique or library such as TDD, QuickCheck, Lean 4, etc.; not specifying any particular test method (which we'll call Default) resulted in many worthless unit tests, which was one of the best performing co",
       "importance": "important"
-    },
-    {
-      "id": "https://newsletter.pragmaticengineer.com/p/the-pulse-anthropic-kills-the-coding",
-      "title": "The Pulse: Anthropic kills the coding interview",
-      "link": "https://newsletter.pragmaticengineer.com/p/the-pulse-anthropic-kills-the-coding",
-      "source": "Pragmatic Engineer",
-      "weight": 1,
-      "date": "2026-10-30T16:37:51.000Z",
-      "summary": "AI is rendering the Leetcode-style interview pointless and now Anthropic has deleted it from its interview loop. Also: details of incident.io’s AI spend, Microsoft’s exit offer to engineers, and more",
-      "importance": "medium"
     },
     {
       "id": "https://jack-clark.net/2026/10/26/import-ai-478-math-for-alignment-programbench-and-mirendil-shows-what-rsi-means/",
