@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T21:55:24.256Z",
+  "generatedAt": "2026-12-18T04:49:14.566Z",
   "count": 290,
   "sources": [
     "Decrypt",
@@ -18,6 +18,46 @@
     "Chips and Cheese"
   ],
   "items": [
+    {
+      "id": "https://simonwillison.net/2026/Dec/18/gilad-edelman/",
+      "title": "Quoting Gilad Edelman",
+      "link": "https://simonwillison.net/2026/Dec/18/gilad-edelman/",
+      "source": "Simon Willison",
+      "weight": 1,
+      "date": "2026-12-18T00:27:27.000Z",
+      "summary": "The victims here are the writers who don’t cheat, the ones who choose their own words the old-fashioned way—which is to say, at excruciating emotional cost—and set them down, one after the other, until finally, maybe, they’ve got something good enough to send out into the world … only to lose their shot at an audience, recognition, their big break, to someone who prompted ChatGPT for some hollow p",
+      "importance": "important"
+    },
+    {
+      "id": "https://decrypt.co/?p=385337",
+      "title": "Ledger Customer Data Exposed Again, This Time Through Bitcoin Wallet Maker’s Reviews Vendor",
+      "link": "https://decrypt.co/385337/ledger-customer-data-exposed-bitcoin-wallet-yotpo-breach",
+      "source": "Decrypt",
+      "weight": 2,
+      "date": "2026-12-17T22:59:41.000Z",
+      "summary": "Ledger says a breach at its product reviews provider may have exposed which hardware wallet customers bought and when, giving scammers a convincing way to impersonate the company’s support staff.",
+      "importance": "important"
+    },
+    {
+      "id": "https://decrypt.co/?p=385348",
+      "title": "Jack Dorsey's Block to Pay Nearly $1 Billion Over Cash App's Money-Laundering Failures",
+      "link": "https://decrypt.co/385348/jack-dorsey-block-pay-nearly-1-billion-cash-app-money-laundering-failures",
+      "source": "Decrypt",
+      "weight": 2,
+      "date": "2026-12-17T22:41:13.000Z",
+      "summary": "Prosecutors say the Cash App maker willfully gutted its anti-money-laundering controls, letting fraud, trafficking proceeds and illicit Bitcoin flows move through the app for years.",
+      "importance": "important"
+    },
+    {
+      "id": "https://simonwillison.net/2026/Dec/17/fits-in-grand-canyon/",
+      "title": "UK mountains in the Grand Canyon",
+      "link": "https://simonwillison.net/2026/Dec/17/fits-in-grand-canyon/",
+      "source": "Simon Willison",
+      "weight": 1,
+      "date": "2026-12-17T22:32:19.000Z",
+      "summary": "Tool: UK mountains in the Grand Canyon When I visited the Grand Canyon in Arizona a few years ago and looked down into the South Rim one of my first thoughts was to ponder if the Brecon Beacons in Wales - the largest mountain range near where I grew up in Gloucestershire - would fit into the hole. Thanks to GPT-6.3 Astra and a whole lot of prompting I now have an answer! It does... if you flip it ",
+      "importance": "important"
+    },
     {
       "id": "https://decrypt.co/?p=385333",
       "title": "Senate Panel Threatens to Compel Nvidia’s Board Chair to Testify Over AI Chip Exports to China",
@@ -519,16 +559,6 @@
       "importance": "important"
     },
     {
-      "id": "https://decrypt.co/?p=385126",
-      "title": "Bitcoin Dips to $44K as Strong Dollar and Central Bank Week Weigh on Crypto",
-      "link": "https://decrypt.co/385126/bitcoin-dips-to-44k-as-strong-dollar-and-central-bank-week-weigh-on-crypto",
-      "source": "Decrypt",
-      "weight": 2,
-      "date": "2026-12-15T10:40:27.000Z",
-      "summary": "Analysts say a hawkish Fed, a resurgent dollar and rate decisions in Europe and Japan are draining risk appetite, with dip-buyers in no rush.",
-      "importance": "important"
-    },
-    {
       "id": "https://simonwillison.net/2026/Dec/14/refactoring-tables/",
       "title": "Refactoring tables in Datasette with \"extract columns\" (Datasette Advent Day 14)",
       "link": "https://simonwillison.net/2026/Dec/14/refactoring-tables/",
@@ -556,16 +586,6 @@
       "weight": 1,
       "date": "2026-12-14T22:41:58.000Z",
       "summary": "Release: sqlite-utils 4.4 table.transform() and table.extract() now accept a before_swap= callback. You can use this to inspect or modify the replacement table after the rows have been copied but before it takes the place of the original. ( #1064 ) That feature was suggested by GPT-6.3 Astra to help resolve an edge case in the implementation of column extraction for Datasette . Tags: sqlite-utils ",
-      "importance": "important"
-    },
-    {
-      "id": "https://decrypt.co/?p=385103",
-      "title": "Looksmaxxing Influencer Clavicular Was About to 'Unmask' Satoshi. Then He Wasn't.",
-      "link": "https://decrypt.co/385103/looksmaxxing-influencer-clavicular-bitcoin-satoshi-nakamoto",
-      "source": "Decrypt",
-      "weight": 2,
-      "date": "2026-12-14T22:36:03.000Z",
-      "summary": "Clavicular promised to identify Bitcoin’s creator within two weeks. Now the looksmaxxing streamer says he will keep the names secret after a \"family member\" raised concerns about potential harassment.",
       "importance": "important"
     },
     {
@@ -817,26 +837,6 @@
       "date": "2026-12-10T01:39:20.000Z",
       "summary": "PSF Fundraiser campaign for 2026 Our Python Software Foundation annual fundraiser page now has a tool for making your own snake! Here's mine - I decided to recreate myself as a karaoke snake: Great work by Cristián Maureira-Fredes, Georgi Ker, and Marie Nordin. You should head over there , make your own snake, and donate some money to help support Python and the Python ecosystem! Tags: python , ps",
       "importance": "medium"
-    },
-    {
-      "id": "https://simonwillison.net/2026/Dec/9/running-local-llms/",
-      "title": "Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9)",
-      "link": "https://simonwillison.net/2026/Dec/9/running-local-llms/",
-      "source": "Simon Willison",
-      "weight": 1,
-      "date": "2026-12-09T23:56:27.000Z",
-      "summary": "Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9) datasette-llama-server is a brand new plugin for Datasette that uses a llama-server subprocess (from llama.cpp ) to serve local models that can then be prompted through Datasette Agent . In this video I demonstrate the new plugin running both Qwen 3.5 4B (2.7 GB) and Qwen 4 35B-A3B (58.8 GB) to explo",
-      "importance": "medium"
-    },
-    {
-      "id": "https://simonwillison.net/2026/Dec/9/datasette-llama-server-mac/",
-      "title": "datasette-llama-server-mac 1.1.1a0",
-      "link": "https://simonwillison.net/2026/Dec/9/datasette-llama-server-mac/",
-      "source": "Simon Willison",
-      "weight": 1,
-      "date": "2026-12-09T22:58:54.000Z",
-      "summary": "Release: datasette-llama-server-mac 1.1.1a0 A cheeky little plugin that bundles the latest complied macOS binary of llama-server from llama.cpp - I built this so I could include this uvx one-liner in my demo video and have it start a working Datasette + Datasette Agent + llama-server combination with a single command: uvx --with datasette-llama-server-mac \\ --with datasette-apps --with datasette-a",
-      "importance": "important"
     },
     {
       "id": "01M9E1GQ89DDRC93M5F61XSVZG",
