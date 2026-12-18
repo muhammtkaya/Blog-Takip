@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-18T12:21:29.568Z",
-  "count": 280,
+  "generatedAt": "2026-12-18T21:46:26.145Z",
+  "count": 290,
   "sources": [
     "Decrypt",
     "Dan Luu",
@@ -18,6 +18,96 @@
     "Chips and Cheese"
   ],
   "items": [
+    {
+      "id": "https://decrypt.co/?p=385400",
+      "title": "Crypto Thefts Topped a Record $10 Billion in 2026—With North Korea Behind Most of It",
+      "link": "https://decrypt.co/385400/crypto-thefts-record-10-billion-2026-north-korea",
+      "source": "Decrypt",
+      "weight": 2,
+      "date": "2026-12-18T21:36:02.000Z",
+      "summary": "Chainalysis says more than $10 billion was stolen this year, over double 2025, with North Korea behind about 86% of it and attackers increasingly hunting the richest wallets.",
+      "importance": "important"
+    },
+    {
+      "id": "https://simonwillison.net/2026/Dec/18/search-open-data-portals/",
+      "title": "Search open data portals and import data into Datasette (Datasette Advent Day 18)",
+      "link": "https://simonwillison.net/2026/Dec/18/search-open-data-portals/",
+      "source": "Simon Willison",
+      "weight": 1,
+      "date": "2026-12-18T21:31:00.000Z",
+      "summary": "Search open data portals and import data into Datasette (Datasette Advent Day 18) Two new plugins for Datasette Advent today: datasette-import-from-url provides a UI for pasting in a URL to CSV, TSV, and JSON data to import into a table datasette-open-data-search searches Socrata government open data portals for URLs to data, then pre-populates the import-from-url form t kick off those imports. Yo",
+      "importance": "medium"
+    },
+    {
+      "id": "https://decrypt.co/?p=385392",
+      "title": "13 Years Ago, a Bitcoin Meme Was Born: Who Is Still HODLing?",
+      "link": "https://decrypt.co/385392/13-years-ago-bitcoin-meme-born-who-still-hodling",
+      "source": "Decrypt",
+      "weight": 2,
+      "date": "2026-12-18T19:36:02.000Z",
+      "summary": "One drunken typo became a philosophy for Bitcoin investors. Thirteen years later, the strategy has paid off handsomely for early hodlers.",
+      "importance": "important"
+    },
+    {
+      "id": "https://decrypt.co/?p=385389",
+      "title": "Coinbase Drops Identity Verification Provider After Customer Data Breach",
+      "link": "https://decrypt.co/385389/coinbase-drops-identity-verification-provider-customer-data-breach",
+      "source": "Decrypt",
+      "weight": 2,
+      "date": "2026-12-18T17:52:03.000Z",
+      "summary": "Coinbase says customer funds remain secure, but it has stopped sharing information with the identity verification company after a security breach affected an undisclosed number of the crypto exchange’s customers.",
+      "importance": "important"
+    },
+    {
+      "id": "https://decrypt.co/?p=385375",
+      "title": "Bitcoin Whale Moves $23 Million in BTC After 15 Years of Dormancy",
+      "link": "https://decrypt.co/385375/bitcoin-whale-moves-23-million-btc-15-years-dormancy",
+      "source": "Decrypt",
+      "weight": 2,
+      "date": "2026-12-18T17:08:44.000Z",
+      "summary": "The coins were worth just over $4,000 in 2011. The transfer comes amid a wave of activity among early Bitcoin holders, but there's no evidence the whale actually sold them.",
+      "importance": "important"
+    },
+    {
+      "id": "01MA505FZ1S49TWEDH20JJ4TQK",
+      "title": "Observing BGP during an RPKI outage",
+      "link": "https://blog.cloudflare.com/bgp-during-rpki-outage/",
+      "source": "Cloudflare Blog",
+      "weight": 1,
+      "date": "2026-12-18T16:45:08.000Z",
+      "summary": "On November 18, 2026, the RIPE NCC published a renewed RPKI Trust Anchor certificate that caused an RPKI outage for some networks. Here we take a look at how this RPKI outage impacted BGP, and suggest mitigations for the future.",
+      "importance": "important"
+    },
+    {
+      "id": "https://decrypt.co/?p=385371",
+      "title": "North Korean Hackers Posed as Crypto Firm 'CITA Lab' to Target DevOps Staff: FBI",
+      "link": "https://decrypt.co/385371/north-korean-hackers-posed-as-crypto-firm-cita-lab-to-target-devops-staff-fbi",
+      "source": "Decrypt",
+      "weight": 2,
+      "date": "2026-12-18T13:18:36.000Z",
+      "summary": "The FBI said North Korea's TraderTraitor used fake job listings and \"code review tests\" to plant malware and steal crypto from companies.",
+      "importance": "important"
+    },
+    {
+      "id": "https://decrypt.co/?p=385368",
+      "title": "Morning Minute: Anthropic Offers $100M to Test Claude’s Biology Ideas",
+      "link": "https://decrypt.co/385368/morning-minute-anthropic-offers-100m-to-test-claudes-biology-ideas",
+      "source": "Decrypt",
+      "weight": 2,
+      "date": "2026-12-18T13:07:43.000Z",
+      "summary": "The AI discoveries are branching into biology, but this round won’t be taking scientists’ jobs—in fact the opposite.",
+      "importance": "important"
+    },
+    {
+      "id": "https://decrypt.co/?p=385365",
+      "title": "Why Bitcoin's $40K Zone Is 'A Level to Watch Rather Than a Line to Defend'",
+      "link": "https://decrypt.co/385365/why-bitcoins-40k-zone-is-a-level-to-watch-rather-than-a-line-to-defend",
+      "source": "Decrypt",
+      "weight": 2,
+      "date": "2026-12-18T12:55:58.000Z",
+      "summary": "Large buyers are lining up below Bitcoin's recent lows, Glassnode said, and far fewer holders are dumping coins at a loss than two weeks ago.",
+      "importance": "important"
+    },
     {
       "id": "https://decrypt.co/?p=385362",
       "title": "Bitcoin Developers Drop 'Tripwire' in Revised Quantum-Era Upgrade Plan Dubbed 'Waystone'",
@@ -479,26 +569,6 @@
       "importance": "important"
     },
     {
-      "id": "https://decrypt.co/?p=385204",
-      "title": "The SEC Just Cleared the Way for WisdomTree to Put ETF Shares Directly Onchain",
-      "link": "https://decrypt.co/385204/sec-clears-wisdomtree-etf-shares-onchain",
-      "source": "Decrypt",
-      "weight": 2,
-      "date": "2026-12-15T18:46:03.000Z",
-      "summary": "The first-of-its-kind no-action letter lets a single 1940 Act fund issue shares in both conventional and tokenized form, convertible one-for-one, with the token serving as the actual fund share.",
-      "importance": "important"
-    },
-    {
-      "id": "https://decrypt.co/?p=385190",
-      "title": "Saylor's Strategy Admits It Overissued STRC to Fuel Its Bitcoin Buying",
-      "link": "https://decrypt.co/385190/saylos-strategy-admits-overissued-strc-fuel-bitcoin-buying",
-      "source": "Decrypt",
-      "weight": 2,
-      "date": "2026-12-15T18:16:03.000Z",
-      "summary": "Head of investor relations CJ Jain said on a podcast that Strategy sold too much Stretch preferred stock during early-2026's enthusiasm, a rare admission of error from the Bitcoin treasury giant.",
-      "importance": "important"
-    },
-    {
       "id": "https://newsletter.pragmaticengineer.com/p/exact-deepdive",
       "title": "One dev, a new language, three months: the story of Exact",
       "link": "https://newsletter.pragmaticengineer.com/p/exact-deepdive",
@@ -507,26 +577,6 @@
       "date": "2026-12-15T17:37:25.000Z",
       "summary": "The creator of Expo built a new “AI-native” language and framework to address issues with React Native. A near-impossible project only last year, it has been pulled off (almost) solo in just 3 months.",
       "importance": "medium"
-    },
-    {
-      "id": "https://decrypt.co/?p=385175",
-      "title": "ANT, NVDA, BTC, ETH, NEAR: Most Traded Perps on Decrypt",
-      "link": "https://decrypt.co/385175/ant-nvda-btc-eth-near-most-traded-perps-on-decrypt",
-      "source": "Decrypt",
-      "weight": 2,
-      "date": "2026-12-15T17:29:27.000Z",
-      "summary": "Anthropic's stock unlock and Nvidia's leadership drama drove trading on Decrypt, as Bitcoin and Ethereum edged higher and NEAR slid.",
-      "importance": "important"
-    },
-    {
-      "id": "https://decrypt.co/?p=385159",
-      "title": "Bitcoin Is Now Down 64% From Its Peak: What Happens Next?",
-      "link": "https://decrypt.co/385159/bitcoin-price-down-64-percent-from-peak-what-happens-next",
-      "source": "Decrypt",
-      "weight": 2,
-      "date": "2026-12-15T17:15:36.000Z",
-      "summary": "Bitcoin is approaching a historically important support zone, but stubborn inflation and a strong bearish trend could complicate any recovery.",
-      "importance": "important"
     },
     {
       "id": "https://blog.bytebytego.com/p/inside-microsofts-ai-agent-platform",
@@ -547,36 +597,6 @@
       "date": "2026-12-15T15:58:40.000Z",
       "summary": "My comment on Ask HN: How do I stop getting dumber &mdash; Hacker News. Stay curious. One of the most impactful pieces of programming advice I ever picked up was from Brad Fitzpatrick, who built LiveJournal (and memcached and much more). In an interview in the \"Coders at Work\" book he said (paraphrasing) that he kept on finding that learning new, lower layers of the stack paid off. At LiveJournal ",
       "importance": "medium"
-    },
-    {
-      "id": "https://decrypt.co/?p=385155",
-      "title": "Ledger Traces Bitcoin Taproot Key Flaw to Randomness Bug, Affecting Eight Apps",
-      "link": "https://decrypt.co/385155/ledger-traces-bitcoin-taproot-key-flaw-to-randomness-bug-affecting-eight-apps",
-      "source": "Decrypt",
-      "weight": 2,
-      "date": "2026-12-15T15:54:09.000Z",
-      "summary": "The hardware wallet maker said a bias in how its OS generated random numbers could let attackers recover private keys from public signatures.",
-      "importance": "important"
-    },
-    {
-      "id": "https://decrypt.co/?p=385134",
-      "title": "Crypto Hack Losses Hit Record $9.6B in 2026 as Binance Heist Dominates: CertiK",
-      "link": "https://decrypt.co/385134/crypto-hack-losses-hit-record-9-6b-in-2026-as-binance-heist-dominates-certik",
-      "source": "Decrypt",
-      "weight": 2,
-      "date": "2026-12-15T14:01:02.000Z",
-      "summary": "Even excluding Binance, losses rose by a third, CertiK said, as attackers targeted the signing systems and devices surrounding the code.",
-      "importance": "important"
-    },
-    {
-      "id": "https://decrypt.co/?p=385147",
-      "title": "Morning Minute: Will Clavicular Save Bitcoin?",
-      "link": "https://decrypt.co/385147/morning-minute-will-clavicular-save-bitcoin",
-      "source": "Decrypt",
-      "weight": 2,
-      "date": "2026-12-15T13:38:39.000Z",
-      "summary": "The 20-year-old looksmaxxing streamer just earned Nic Carter's endorsement for his Bitcoin knowledge. Is this how Gen Z gets into crypto?",
-      "importance": "important"
     },
     {
       "id": "https://simonwillison.net/2026/Dec/14/refactoring-tables/",
@@ -777,16 +797,6 @@
       "date": "2026-12-10T23:29:13.000Z",
       "summary": "sqlite-utils migrations, for repeatably applying schema changes to a SQLite database (Advent Day 10) I added database migrations to sqlite-utils in version 4 in July, then today I extended them to add CLI commands for creating new migrations in version 4.3 . Today's video shows how you can use the CLI tool to create and modify tables, recording those changes in a migrations.py file that can then b",
       "importance": "medium"
-    },
-    {
-      "id": "https://simonwillison.net/2026/Dec/10/sqlite-utils/",
-      "title": "sqlite-utils 4.3",
-      "link": "https://simonwillison.net/2026/Dec/10/sqlite-utils/",
-      "source": "Simon Willison",
-      "weight": 1,
-      "date": "2026-12-10T23:17:18.000Z",
-      "summary": "Release: sqlite-utils 4.3 As is increasingly the case this month, recording an advent calendar video about migrations in sqlite-utils inspired me to add a new feature: you can now create and update migration files using the CLI . Here's an example: sqlite-utils create-table creatures.db \\ creatures id integer name text --pk id -R sqlite-utils add-column creatures.db \\ creatures weight float --reco",
-      "importance": "important"
     },
     {
       "id": "https://newsletter.pragmaticengineer.com/p/the-pulse-anthropic-and-microsoft",
@@ -1196,16 +1206,6 @@
       "weight": 1,
       "date": "2026-11-23T14:00:00.000Z",
       "summary": "At Cloudflare we’ve built tools to enable teams to extend our internal testing framework and build test tooling for networking protocols. This is the story of how this was used for DNS.",
-      "importance": "medium"
-    },
-    {
-      "id": "01M7X91JJQ5CWGQ65DZBAHW4Q9",
-      "title": "How Cloudflare WAF protects against ruby2shell (CVE-2026-132825)",
-      "link": "https://blog.cloudflare.com/ruby2shell-waf-protection/",
-      "source": "Cloudflare Blog",
-      "weight": 1,
-      "date": "2026-11-20T20:24:38.000Z",
-      "summary": "ruby2shell lets attackers corrupt memory in default Rails and Sinatra apps without logging in. Cloudflare WAF blocks it for every customer, including Free plans. Upgrade Ruby now, and use the WAF to cover the gap.",
       "importance": "medium"
     },
     {
@@ -2059,6 +2059,16 @@
       "importance": "medium"
     },
     {
+      "id": "http://www.brendangregg.com/blog//2026-02-07/why-i-joined-openai.html",
+      "title": "Why I joined OpenAI",
+      "link": "http://www.brendangregg.com/blog//2026-02-07/why-i-joined-openai.html",
+      "source": "Brendan Gregg",
+      "weight": 0,
+      "date": "2026-02-06T13:00:00.000Z",
+      "summary": "The staggering and fast-growing cost of AI datacenters is a call for performance engineering like no other in history; it's not just about saving costs – it's about saving the planet. I have joined OpenAI to work on this challenge directly, with an initial focus on ChatGPT performance. The scale is extreme and the growth is mind-boggling. As a leader in datacenter performance, I've realized that p",
+      "importance": "important"
+    },
+    {
       "id": "http://antirez.com/news/159",
       "title": "Automatic programming",
       "link": "\nhttp://antirez.com/news/159\n",
@@ -2129,6 +2139,36 @@
       "importance": "medium"
     },
     {
+      "id": "http://www.brendangregg.com/blog//2025-12-05/leaving-intel.html",
+      "title": "Leaving Intel",
+      "link": "http://www.brendangregg.com/blog//2025-12-05/leaving-intel.html",
+      "source": "Brendan Gregg",
+      "weight": 0,
+      "date": "2025-12-04T13:00:00.000Z",
+      "summary": "InnovatiON 2022 AI Flame Graphs GPU Flame Scope Harshad Sane SREcon APAC Cloud strategy Last day I've resigned from Intel and accepted a new opportunity. If you are an Intel employee, you might have seen my fairly long email that summarized what I did in my 3.5 years. Much of this is public: AI flame graphs and released them as open source GPU subsecond-offset heatmap Worked with Linux distros to ",
+      "importance": "important"
+    },
+    {
+      "id": "http://www.brendangregg.com/blog//2025-11-28/ai-virtual-brendans.html",
+      "title": "On \"AI Brendans\" or \"Virtual Brendans\"",
+      "link": "http://www.brendangregg.com/blog//2025-11-28/ai-virtual-brendans.html",
+      "source": "Brendan Gregg",
+      "weight": 0,
+      "date": "2025-11-27T13:00:00.000Z",
+      "summary": "There are now multiple AI performance engineering agents that use or are trained on my work. Some are helper agents that interpret flame graphs or eBPF metrics, sometimes privately called AI Brendan; others have trained on my work to create a virtual Brendan that claims it can tune everything just like the real thing. These virtual Brendans sound like my brain has been uploaded to the cloud by som",
+      "importance": "medium"
+    },
+    {
+      "id": "http://www.brendangregg.com/blog//2025-11-22/intel-is-listening.html",
+      "title": "Intel is listening, don't waste your shot",
+      "link": "http://www.brendangregg.com/blog//2025-11-22/intel-is-listening.html",
+      "source": "Brendan Gregg",
+      "weight": 0,
+      "date": "2025-11-21T13:00:00.000Z",
+      "summary": "Intel's new CEO, Lip-Bu Tan, has made listening to customers a top priority, saying at Intel Vision earlier this year: \"Please be brutally honest with us. This is what I expect of you this week, and I believe harsh feedback is most valuable.\" I'd been in regular meetings with Intel for several years before I joined, and I had been giving them technical direction on various projects, including at t",
+      "importance": "medium"
+    },
+    {
       "id": "http://brooker.co.za/blog/2025/11/20/what-now",
       "title": "What Now? Handling Errors in Large Systems",
       "link": "http://brooker.co.za/blog/2025/11/20/what-now.html",
@@ -2146,6 +2186,16 @@
       "weight": 0,
       "date": "2025-11-18T00:00:00.000Z",
       "summary": "Why Strong Consistency? Eventual consistency makes your life harder. When I started at AWS in 2008, we ran the EC2 control plane on a tree of MySQL databases: a primary to handle writes, a secondary to take over from the primary, a handful of read replicas to scale reads, and some extra replicas for doing latency-insensitive reporting stuff. All of thing was linked together with MySQL’s statement-",
+      "importance": "medium"
+    },
+    {
+      "id": "http://www.brendangregg.com/blog//2025-11-17/third-stage-engineering.html",
+      "title": "Third Stage Engineering",
+      "link": "http://www.brendangregg.com/blog//2025-11-17/third-stage-engineering.html",
+      "source": "Brendan Gregg",
+      "weight": 0,
+      "date": "2025-11-16T13:00:00.000Z",
+      "summary": "The real performance of any computer hardware in production is the result of the hardware, software, and tuning; the investment and sequence of these efforts can be pictured as a three-stage rocket: I recently presented this embarrassingly simple diagram to Intel's executive leadership, and at the time realized the value of sharing it publicly. The Internet is awash with comparisons about Intel (a",
       "importance": "medium"
     },
     {
@@ -2279,6 +2329,16 @@
       "importance": "medium"
     },
     {
+      "id": "http://www.brendangregg.com/blog//2025-08-04/when-to-hire-a-computer-performance-engineering-team-2025-part1.html",
+      "title": "When to Hire a Computer Performance Engineering Team (2025) part 1 of 2",
+      "link": "http://www.brendangregg.com/blog//2025-08-04/when-to-hire-a-computer-performance-engineering-team-2025-part1.html",
+      "source": "Brendan Gregg",
+      "weight": 0,
+      "date": "2025-08-03T14:00:00.000Z",
+      "summary": "As a leader in computer performance I've been asked by companies about how (and why) to form a performance engineering team, and as this is broadly useful I'll share my advice here. Large tech companies in the US hire performance engineers (under that or other titles) to ensure that infrastructure costs and service latency don't grow too high, and that their service is reliable under peak load. A ",
+      "importance": "medium"
+    },
+    {
       "id": "https://semianalysis.com/?p=150443173",
       "title": "Robotics Levels of Autonomy",
       "link": "https://semianalysis.com/2025/07/30/robotics-levels-of-autonomy/",
@@ -2329,6 +2389,16 @@
       "importance": "medium"
     },
     {
+      "id": "http://www.brendangregg.com/blog//2025-05-22/3-years-of-extremely-remote-work.html",
+      "title": "3 Years of Extremely Remote Work",
+      "link": "http://www.brendangregg.com/blog//2025-05-22/3-years-of-extremely-remote-work.html",
+      "source": "Brendan Gregg",
+      "weight": 0,
+      "date": "2025-05-21T14:00:00.000Z",
+      "summary": "In the last 3 years I've attended 77 meetings that began between 1am and 6am, roughly once every two weeks, followed by my usual 7am start, Monday to Saturday. I'm working remotely from Australia for a US firm (Intel) who does not have a local office here. I'm not complaining. I work weird hours, but I don't think I work too many. I'm writing this post because there are some misconceptions and ass",
+      "importance": "medium"
+    },
+    {
       "id": "http://antirez.com/news/152",
       "title": "What I learned during the license switch",
       "link": "\nhttp://antirez.com/news/152\n",
@@ -2346,6 +2416,16 @@
       "weight": 0,
       "date": "2025-05-01T15:55:50.000Z",
       "summary": "Five months ago, I rejoined Redis and quickly started to talk with my colleagues about a possible switch to the AGPL license, only to discover that there was already an ongoing discussion, a very old one, too. Many people, within the company, had the feeling that the AGPL was a better pick than SSPL, and while eventually Redis switched to the SSPL license, the internal discussion continued. I trie",
+      "importance": "medium"
+    },
+    {
+      "id": "http://www.brendangregg.com/blog//2025-05-01/doom-gpu-flame-graphs.html",
+      "title": "Doom GPU Flame Graphs",
+      "link": "http://www.brendangregg.com/blog//2025-05-01/doom-gpu-flame-graphs.html",
+      "source": "Brendan Gregg",
+      "weight": 0,
+      "date": "2025-04-30T14:00:00.000Z",
+      "summary": "AI Flame Graphs are now open source and include Intel Battlemage GPU support, which means it can also generate full-stack GPU flame graphs for providing new insights into gaming performance, especially when coupled with FlameScope (an older open source project of mine). Here's an example of GZDoom, and I'll start with flame scopes for both CPU and GPU utilization, with details annotated: (Here are",
       "importance": "medium"
     },
     {
@@ -2479,6 +2559,16 @@
       "importance": "small"
     },
     {
+      "id": "http://www.brendangregg.com/blog//2024-10-29/ai-flame-graphs.html",
+      "title": "AI Flame Graphs",
+      "link": "http://www.brendangregg.com/blog//2024-10-29/ai-flame-graphs.html",
+      "source": "Brendan Gregg",
+      "weight": 0,
+      "date": "2024-10-28T13:00:00.000Z",
+      "summary": "Imagine halving the resource costs of AI and what that could mean for the planet and the industry -- based on extreme estimates such savings could reduce the total US power usage by over 10% by 20301. At Intel we've been creating a new analyzer tool to help reduce AI costs called AI Flame Graphs: a visualization that shows an AI accelerator or GPU hardware profile along with the full software stac",
+      "importance": "medium"
+    },
+    {
       "id": "https://danluu.com/ballmer/",
       "title": "Steve Ballmer was an underrated CEO",
       "link": "https://danluu.com/ballmer/",
@@ -2517,6 +2607,16 @@
       "date": "2024-08-11T00:00:00.000Z",
       "summary": "About eight years ago, I was playing a game of Codenames where the game state was such that our team would almost certainly lose if we didn't correctly guess all of our remaining words on our turn. From the given clue, we were unable to do this. Although the game is meant to be a word guessing game based on word clues, a teammate suggested that, based on the physical layout of the words that had b",
       "importance": "medium"
+    },
+    {
+      "id": "http://www.brendangregg.com/blog//2024-07-22/no-more-blue-fridays.html",
+      "title": "No More Blue Fridays",
+      "link": "http://www.brendangregg.com/blog//2024-07-22/no-more-blue-fridays.html",
+      "source": "Brendan Gregg",
+      "weight": 0,
+      "date": "2024-07-21T14:00:00.000Z",
+      "summary": "In the future, computers will not crash due to bad software updates, even those updates that involve kernel code. In the future, these updates will push eBPF code. Friday July 19th provided an unprecedented example of the inherent dangers of kernel programming, and has been called the largest outage in the history of information technology. Windows computers around the world encountered blue-scree",
+      "importance": "important"
     },
     {
       "id": "https://www.asianometry.com/p/whats-next-for-asml",
