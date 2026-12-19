@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-19T16:50:06.937Z",
-  "count": 260,
+  "generatedAt": "2026-12-19T21:03:49.005Z",
+  "count": 290,
   "sources": [
     "Decrypt",
     "Dan Luu",
@@ -27,6 +27,26 @@
       "date": "2026-12-19T16:31:17.000Z",
       "summary": "Every top AI lab now offers a family of models, and most of them go beyond text.",
       "importance": "medium"
+    },
+    {
+      "id": "https://decrypt.co/?p=385513",
+      "title": "Base and Arbitrum Race to Quantum-Proof Your Crypto Wallet by 2027",
+      "link": "https://decrypt.co/385513/base-arbitrum-quantum-proof-crypto-wallets-2027",
+      "source": "Decrypt",
+      "weight": 2,
+      "date": "2026-12-19T15:01:03.000Z",
+      "summary": "Ethereum scaling networks Base and Arbitrum are pushing for quantum-resistant upgrades. Here's how the networks are approaching it.",
+      "importance": "important"
+    },
+    {
+      "id": "https://decrypt.co/?p=385400",
+      "title": "Crypto Thefts Topped a Record $10 Billion in 2026—With North Korea Behind Most of It",
+      "link": "https://decrypt.co/385400/crypto-thefts-record-10-billion-2026-north-korea",
+      "source": "Decrypt",
+      "weight": 2,
+      "date": "2026-12-18T21:36:02.000Z",
+      "summary": "Chainalysis says more than $10 billion was stolen this year, over double 2025, with North Korea behind about 86% of it and attackers increasingly hunting the richest wallets.",
+      "importance": "important"
     },
     {
       "id": "https://simonwillison.net/2026/Dec/18/search-open-data-portals/",
@@ -59,6 +79,26 @@
       "importance": "important"
     },
     {
+      "id": "https://decrypt.co/?p=385392",
+      "title": "13 Years Ago, a Bitcoin Meme Was Born: Who Is Still HODLing?",
+      "link": "https://decrypt.co/385392/13-years-ago-bitcoin-meme-born-who-still-hodling",
+      "source": "Decrypt",
+      "weight": 2,
+      "date": "2026-12-18T19:36:02.000Z",
+      "summary": "One drunken typo became a philosophy for Bitcoin investors. Thirteen years later, the strategy has paid off handsomely for early hodlers.",
+      "importance": "important"
+    },
+    {
+      "id": "https://decrypt.co/?p=385389",
+      "title": "Coinbase Drops Identity Verification Provider After Customer Data Breach",
+      "link": "https://decrypt.co/385389/coinbase-drops-identity-verification-provider-customer-data-breach",
+      "source": "Decrypt",
+      "weight": 2,
+      "date": "2026-12-18T17:52:03.000Z",
+      "summary": "Coinbase says customer funds remain secure, but it has stopped sharing information with the identity verification company after a security breach affected an undisclosed number of the crypto exchange’s customers.",
+      "importance": "important"
+    },
+    {
       "id": "https://simonwillison.net/2026/Dec/18/ijson-pyodide/",
       "title": "ijson-pyodide 3.6.0.post1",
       "link": "https://simonwillison.net/2026/Dec/18/ijson-pyodide/",
@@ -66,6 +106,16 @@
       "weight": 1,
       "date": "2026-12-18T17:30:39.000Z",
       "summary": "Release: ijson-pyodide 3.6.0.post1 See alse re2-pyodide the other day - the ijson Python streaming JSON parser library doesn't yet have a WebAssembly/Pyodide wheel on PyPI, so I've published this one as a stop-gap until they have their own. You can use it in pyproject.toml like this: dependencies = [ \"ijson; sys_platform != 'emscripten'\", \"ijson-pyodide; sys_platform == 'emscripten'\", ] Now that D",
+      "importance": "important"
+    },
+    {
+      "id": "https://decrypt.co/?p=385375",
+      "title": "Bitcoin Whale Moves $23 Million in BTC After 15 Years of Dormancy",
+      "link": "https://decrypt.co/385375/bitcoin-whale-moves-23-million-btc-15-years-dormancy",
+      "source": "Decrypt",
+      "weight": 2,
+      "date": "2026-12-18T17:08:44.000Z",
+      "summary": "The coins were worth just over $4,000 in 2011. The transfer comes amid a wave of activity among early Bitcoin holders, but there's no evidence the whale actually sold them.",
       "importance": "important"
     },
     {
@@ -86,6 +136,56 @@
       "weight": 1,
       "date": "2026-12-18T15:33:37.000Z",
       "summary": "Release: datasette-unsafe-root-for-all 0.1a0 A really simple Datasette plugin - here's the full implementation: from datasette import hookimpl @ hookimpl def actor_from_request (): return { \"id\" : \"root\" } I found myself wanting this for my local development servers - running this to get a root session for all requests is useful for testing new plugins: uvx --with datasette-unsafe-root-for-all dat",
+      "importance": "important"
+    },
+    {
+      "id": "https://decrypt.co/?p=385371",
+      "title": "North Korean Hackers Posed as Crypto Firm 'CITA Lab' to Target DevOps Staff: FBI",
+      "link": "https://decrypt.co/385371/north-korean-hackers-posed-as-crypto-firm-cita-lab-to-target-devops-staff-fbi",
+      "source": "Decrypt",
+      "weight": 2,
+      "date": "2026-12-18T13:18:36.000Z",
+      "summary": "The FBI said North Korea's TraderTraitor used fake job listings and \"code review tests\" to plant malware and steal crypto from companies.",
+      "importance": "important"
+    },
+    {
+      "id": "https://decrypt.co/?p=385368",
+      "title": "Morning Minute: Anthropic Offers $100M to Test Claude’s Biology Ideas",
+      "link": "https://decrypt.co/385368/morning-minute-anthropic-offers-100m-to-test-claudes-biology-ideas",
+      "source": "Decrypt",
+      "weight": 2,
+      "date": "2026-12-18T13:07:43.000Z",
+      "summary": "The AI discoveries are branching into biology, but this round won’t be taking scientists’ jobs—in fact the opposite.",
+      "importance": "important"
+    },
+    {
+      "id": "https://decrypt.co/?p=385365",
+      "title": "Why Bitcoin's $40K Zone Is 'A Level to Watch Rather Than a Line to Defend'",
+      "link": "https://decrypt.co/385365/why-bitcoins-40k-zone-is-a-level-to-watch-rather-than-a-line-to-defend",
+      "source": "Decrypt",
+      "weight": 2,
+      "date": "2026-12-18T12:55:58.000Z",
+      "summary": "Large buyers are lining up below Bitcoin's recent lows, Glassnode said, and far fewer holders are dumping coins at a loss than two weeks ago.",
+      "importance": "important"
+    },
+    {
+      "id": "https://decrypt.co/?p=385362",
+      "title": "Bitcoin Developers Drop 'Tripwire' in Revised Quantum-Era Upgrade Plan Dubbed 'Waystone'",
+      "link": "https://decrypt.co/385362/bitcoin-developers-drop-tripwire-in-revised-quantum-era-upgrade-plan-dubbed-waystone",
+      "source": "Decrypt",
+      "weight": 2,
+      "date": "2026-12-18T11:40:30.000Z",
+      "summary": "Pieter Wuille said the revised proposal prioritizes easy adoption of stronger cryptography, after pushback on plans to disable it in future.",
+      "importance": "important"
+    },
+    {
+      "id": "https://decrypt.co/?p=385359",
+      "title": "Lutnick Expects Indictment 'Very Soon' for Alice Huang, Woman at Center of Nvidia Scandal",
+      "link": "https://decrypt.co/385359/lutnick-expects-indictment-very-soon-for-alice-huang-woman-at-center-of-nvidia-scandal",
+      "source": "Decrypt",
+      "weight": 2,
+      "date": "2026-12-18T10:31:02.000Z",
+      "summary": "The Commerce Secretary faced bipartisan anger at a Senate hearing on chip smuggling, as the attorney general distanced himself from it.",
       "importance": "important"
     },
     {
@@ -119,6 +219,26 @@
       "importance": "important"
     },
     {
+      "id": "https://decrypt.co/?p=385337",
+      "title": "Ledger Customer Data Exposed Again, This Time Through Bitcoin Wallet Maker’s Reviews Vendor",
+      "link": "https://decrypt.co/385337/ledger-customer-data-exposed-bitcoin-wallet-yotpo-breach",
+      "source": "Decrypt",
+      "weight": 2,
+      "date": "2026-12-17T22:59:41.000Z",
+      "summary": "Ledger says a breach at its product reviews provider may have exposed which hardware wallet customers bought and when, giving scammers a convincing way to impersonate the company’s support staff.",
+      "importance": "important"
+    },
+    {
+      "id": "https://decrypt.co/?p=385348",
+      "title": "Jack Dorsey's Block to Pay Nearly $1 Billion Over Cash App's Money-Laundering Failures",
+      "link": "https://decrypt.co/385348/jack-dorsey-block-pay-nearly-1-billion-cash-app-money-laundering-failures",
+      "source": "Decrypt",
+      "weight": 2,
+      "date": "2026-12-17T22:41:13.000Z",
+      "summary": "Prosecutors say the Cash App maker willfully gutted its anti-money-laundering controls, letting fraud, trafficking proceeds and illicit Bitcoin flows move through the app for years.",
+      "importance": "important"
+    },
+    {
       "id": "https://simonwillison.net/2026/Dec/17/fits-in-grand-canyon/",
       "title": "UK mountains in the Grand Canyon",
       "link": "https://simonwillison.net/2026/Dec/17/fits-in-grand-canyon/",
@@ -126,6 +246,16 @@
       "weight": 1,
       "date": "2026-12-17T22:32:19.000Z",
       "summary": "Tool: UK mountains in the Grand Canyon When I visited the Grand Canyon in Arizona a few years ago and looked down into the South Rim one of my first thoughts was to ponder if the Brecon Beacons in Wales - the largest mountain range near where I grew up in Gloucestershire - would fit into the hole. Thanks to GPT-6.3 Astra and a whole lot of prompting I now have an answer! It does... if you flip it ",
+      "importance": "important"
+    },
+    {
+      "id": "https://decrypt.co/?p=385333",
+      "title": "Senate Panel Threatens to Compel Nvidia’s Board Chair to Testify Over AI Chip Exports to China",
+      "link": "https://decrypt.co/385333/senate-panel-threatens-nvidia-board-testify-ai-chip-exports-china",
+      "source": "Decrypt",
+      "weight": 2,
+      "date": "2026-12-17T21:35:52.000Z",
+      "summary": "Senators also want to hear from all three directors Nvidia put in charge of overseeing export controls a month ago as lawmakers investigate how restricted American AI chips reach China.",
       "importance": "important"
     },
     {
@@ -139,6 +269,26 @@
       "importance": "medium"
     },
     {
+      "id": "https://decrypt.co/?p=385319",
+      "title": "Brazil’s Mercado Bitcoin Reopens Crypto Withdrawals Six Weeks After Hack",
+      "link": "https://decrypt.co/385319/brazil-mercado-bitcoin-reopens-crypto-withdrawals-six-weeks-after-hack",
+      "source": "Decrypt",
+      "weight": 2,
+      "date": "2026-12-17T20:05:41.000Z",
+      "summary": "The Brazilian exchange has cleared Bitcoin, Ethereum, and USDT to leave the platform, with 188 of 220 currencies unrestricted.",
+      "importance": "important"
+    },
+    {
+      "id": "https://decrypt.co/?p=385310",
+      "title": "The SEC Just Blessed DeFi Lending—Without Writing a Rule",
+      "link": "https://decrypt.co/385310/sec-just-blessed-defi-lending-without-writing-rule",
+      "source": "Decrypt",
+      "weight": 2,
+      "date": "2026-12-17T18:46:03.000Z",
+      "summary": "A Division of Corporation Finance statement says lending non-security crypto into permissionless pools isn't a securities transaction—the newest in a string of SEC staff memos reshaping crypto rules without binding force.",
+      "importance": "important"
+    },
+    {
       "id": "https://newsletter.pragmaticengineer.com/p/the-pulse-why-did-outlook-email-go",
       "title": "The Pulse: Why did Outlook Email go down for 24 hours?",
       "link": "https://newsletter.pragmaticengineer.com/p/the-pulse-why-did-outlook-email-go",
@@ -146,6 +296,26 @@
       "weight": 1,
       "date": "2026-12-17T18:23:06.000Z",
       "summary": "Inside Microsoft’s largest-ever outage, the lobbying-fueled war against open models, IBM HashiCorp’s biggest-ever outage & security incident, and more",
+      "importance": "important"
+    },
+    {
+      "id": "https://decrypt.co/?p=385303",
+      "title": "Bitcoin Bounces But Fear Index Stays Low: Is a Double Bottom Forming?",
+      "link": "https://decrypt.co/385303/bitcoin-bounces-fear-index-double-bottom-forming",
+      "source": "Decrypt",
+      "weight": 2,
+      "date": "2026-12-17T18:01:58.000Z",
+      "summary": "Bitcoin just posted its best day in weeks. Crypto traders are still too scared to notice, and the trend indicators say they might have a point.",
+      "importance": "important"
+    },
+    {
+      "id": "https://decrypt.co/?p=385301",
+      "title": "Kraken's Parent Unveils New Way to Buy Into Private Companies Before They IPO",
+      "link": "https://decrypt.co/385301/kraken-parent-xpo-buy-into-private-companies-before-ipo",
+      "source": "Decrypt",
+      "weight": 2,
+      "date": "2026-12-17T17:06:05.000Z",
+      "summary": "The crypto exchange's parent is extending its xStocks tokenization push into private equity, issuing SPV-backed tokens that let global investors bet on pre-IPO companies—with the first three offerings due in January.",
       "importance": "important"
     },
     {
@@ -157,6 +327,26 @@
       "date": "2026-12-17T16:30:41.000Z",
       "summary": "In this article, we’re going to look at these patterns in more detail.",
       "importance": "medium"
+    },
+    {
+      "id": "https://decrypt.co/?p=385298",
+      "title": "Ethereum Foundation Found a 'Much More Devastating Attack' on Bitcoin's Cryptography",
+      "link": "https://decrypt.co/385298/ethereum-foundation-much-more-devastating-attack-cryptography-bitcoin",
+      "source": "Decrypt",
+      "weight": 2,
+      "date": "2026-12-17T16:26:58.000Z",
+      "summary": "Justin Drake said Binance was moving into “bunker mode” and urged Tornado Cash users to withdraw within days as AI accelerates research into breaking the cryptography that protects crypto wallets.",
+      "importance": "important"
+    },
+    {
+      "id": "https://decrypt.co/?p=385273",
+      "title": "Morning Minute: AI Takes Aim at Bitcoin’s Cryptography",
+      "link": "https://decrypt.co/385273/morning-minute-ai-bitcoin-cryptography",
+      "source": "Decrypt",
+      "weight": 2,
+      "date": "2026-12-17T15:27:34.000Z",
+      "summary": "Yet Bitcoin is up 4% overnight despite new cryptography findings and continued outflows. Is it finally time for the Santa Rally?",
+      "importance": "important"
     },
     {
       "id": "https://simonwillison.net/2026/Dec/17/datasette-enrichments-re2/",
@@ -209,6 +399,66 @@
       "importance": "medium"
     },
     {
+      "id": "https://decrypt.co/?p=385260",
+      "title": "From Reading Lips to Guessing PINs: GPT-6.3 Astra Is Getting Creepy",
+      "link": "https://decrypt.co/385260/reading-lips-guessing-pins-gpt-6-3-astra-getting-creepy",
+      "source": "Decrypt",
+      "weight": 2,
+      "date": "2026-12-16T22:15:02.000Z",
+      "summary": "Early experiments suggest OpenAI's newest model can infer information hidden from cameras, raising privacy concerns even as blind tests expose the limitations of its much hyped ability to read lips.",
+      "importance": "important"
+    },
+    {
+      "id": "https://decrypt.co/?p=385258",
+      "title": "Chinese Researcher Uses OpenAI to Attack Bitcoin's Cryptography—Should Holders Be Worried?",
+      "link": "https://decrypt.co/385258/chinese-researcher-uses-openai-attack-bitcoin-cryptography",
+      "source": "Decrypt",
+      "weight": 2,
+      "date": "2026-12-16T20:36:03.000Z",
+      "summary": "A Tsinghua researcher says GPT-6.3 Astra found a new way to attack the mathematics behind Bitcoin's signatures without quantum computers. The method is still slower than existing attacks on Bitcoin.",
+      "importance": "important"
+    },
+    {
+      "id": "https://decrypt.co/?p=385254",
+      "title": "Anthropic Refuses to Share Full AI Safety Report With UK Lawmakers, Even in Confidence",
+      "link": "https://decrypt.co/385254/anthropic-refuses-share-full-ai-safety-report-uk-lawmakers",
+      "source": "Decrypt",
+      "weight": 2,
+      "date": "2026-12-16T19:46:03.000Z",
+      "summary": "The Claude developer offered a private briefing instead, citing commercial and safety risks, as lawmakers seek evidence of how quickly artificial intelligence is accelerating the development of its own successors.",
+      "importance": "important"
+    },
+    {
+      "id": "https://decrypt.co/?p=385253",
+      "title": "Cathie Wood Buys the Dip Again: ARK Adds $16M of Coinbase and Circle at One-Year Lows",
+      "link": "https://decrypt.co/385253/cathie-wood-buys-dip-again-ark-16m-coinbase-circle",
+      "source": "Decrypt",
+      "weight": 2,
+      "date": "2026-12-16T19:17:12.000Z",
+      "summary": "The ARK Innovation ETF added about $16.2 million of Coinbase and Circle on Tuesday, funded by trimming Nvidia, as both crypto-linked stocks hit fresh one-year lows.",
+      "importance": "important"
+    },
+    {
+      "id": "https://decrypt.co/?p=385250",
+      "title": "US Justice Department Hit by AI-Powered Hackers Exploiting Microsoft Flaw",
+      "link": "https://decrypt.co/385250/justice-department-ai-powered-hack-microsoft-flaw",
+      "source": "Decrypt",
+      "weight": 2,
+      "date": "2026-12-16T18:19:29.000Z",
+      "summary": "The Justice Department's emergency communications system reportedly fell victim to a growing wave of AI-assisted cyberattacks that has already compromised government and corporate servers across dozens of countries.",
+      "importance": "important"
+    },
+    {
+      "id": "https://decrypt.co/?p=385247",
+      "title": "Nvidia’s Jensen Huang Admits to More Affairs as Legal Troubles Mount",
+      "link": "https://decrypt.co/385247/nvidias-jensen-huang-admits-more-affairs-legal-troubles-mount",
+      "source": "Decrypt",
+      "weight": 2,
+      "date": "2026-12-16T17:15:02.000Z",
+      "summary": "The Nvidia CEO reportedly disclosed additional relationships with foreign nationals during classified testimony, as New York authorities investigate what the chipmaker’s board knew about his affairs and controversial business dealings.",
+      "importance": "important"
+    },
+    {
       "id": "https://newsletter.pragmaticengineer.com/p/building-ai-agents-with-angie-jones",
       "title": "Building AI agents with Angie Jones",
       "link": "https://newsletter.pragmaticengineer.com/p/building-ai-agents-with-angie-jones",
@@ -239,6 +489,16 @@
       "importance": "medium"
     },
     {
+      "id": "https://decrypt.co/?p=385229",
+      "title": "Bitcoin Keeps Sliding as Extreme Fear Grips Crypto Market",
+      "link": "https://decrypt.co/385229/bitcoin-price-sliding-extreme-fear-crypto-market",
+      "source": "Decrypt",
+      "weight": 2,
+      "date": "2026-12-16T16:18:09.000Z",
+      "summary": "Bitcoin is back near its December lows as ETF withdrawals mount and traders brace for rate hikes. A break below support could put $40,000 within reach before the year ends.",
+      "importance": "important"
+    },
+    {
       "id": "01M9XX5NJ8NNKGBV1F4T5F9V3H",
       "title": "A year in milliseconds: 2026 Radar Year in Review",
       "link": "https://blog.cloudflare.com/radar-2026-year-in-review/",
@@ -267,6 +527,16 @@
       "date": "2026-12-16T14:00:00.000Z",
       "summary": "About one in three crawler requests fetches something the crawler already has. Here's what we measured, why it happens, and what would help crawlers come back only when something has changed.",
       "importance": "medium"
+    },
+    {
+      "id": "https://decrypt.co/?p=385223",
+      "title": "From Apple Shares to Treasuries: Coinbase Adds BlackRock ETFs to Its Base Lineup",
+      "link": "https://decrypt.co/385223/coinbase-blackrock-etfs-base-lineup",
+      "source": "Decrypt",
+      "weight": 2,
+      "date": "2026-12-16T13:01:02.000Z",
+      "summary": "The exchange is adding Coinbase-issued tokens tied to 11 iShares funds—spanning Treasuries, gold and international equities—letting eligible non-U.S. investors trade diversified exposure permissionlessly.",
+      "importance": "important"
     },
     {
       "id": "https://simonwillison.net/2026/Dec/16/datasette/",
@@ -309,6 +579,16 @@
       "importance": "important"
     },
     {
+      "id": "https://decrypt.co/?p=385215",
+      "title": "xQc’s Rage Coding Session Shows Why AI Prompt Engineering Is Officially Dead",
+      "link": "https://decrypt.co/385215/xqc-rage-coding-ai-prompt-engineering-officially-dead",
+      "source": "Decrypt",
+      "weight": 2,
+      "date": "2026-12-15T22:32:00.000Z",
+      "summary": "The popular streamer is building a Roblox game by yelling at AI agents, threatening to fire them, and throwing money at them. Welcome to rage coding.",
+      "importance": "important"
+    },
+    {
       "id": "https://simonwillison.net/2026/Dec/15/datasette-secrets/",
       "title": "datasette-secrets 0.3a1",
       "link": "https://simonwillison.net/2026/Dec/15/datasette-secrets/",
@@ -316,6 +596,26 @@
       "weight": 1,
       "date": "2026-12-15T22:27:05.000Z",
       "summary": "Release: datasette-secrets 0.3a1 This plugin allows you to manage secrets (API keys and suchlike) directly in the Datasette instance, storing them as encrypted values in your internal.db database. The new release fixes one minor bug and upgrades the UI. Tags: datasette",
+      "importance": "important"
+    },
+    {
+      "id": "https://decrypt.co/?p=385211",
+      "title": "Zcash Is Preparing to Go Quantum-Resistant: Here's How",
+      "link": "https://decrypt.co/385211/zcash-quantum-resistant-upgrade-mainnet",
+      "source": "Decrypt",
+      "weight": 2,
+      "date": "2026-12-15T20:46:03.000Z",
+      "summary": "The Zcash Foundation released Zebra 8.0.0, setting the stage for Thursday's network upgrade, which introduces quantum-resistant signatures for transparent payments and begins retiring the cryptocurrency's older Sapling shielded privacy pool.",
+      "importance": "important"
+    },
+    {
+      "id": "https://decrypt.co/?p=385210",
+      "title": "Nvidia Halts Shipments to China of AI Chips It Is Legally Allowed to Sell",
+      "link": "https://decrypt.co/385210/nvidia-halts-shipments-china-ai-chips",
+      "source": "Decrypt",
+      "weight": 2,
+      "date": "2026-12-15T20:26:28.000Z",
+      "summary": "The chipmaker's retreat puts billions of dollars in potential sales in question, just days before Commerce Secretary Howard Lutnick faces lawmakers over Washington's handling of restrictions on advanced AI chips.",
       "importance": "important"
     },
     {
