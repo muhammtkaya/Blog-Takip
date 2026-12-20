@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T21:03:49.005Z",
+  "generatedAt": "2026-12-20T04:29:15.465Z",
   "count": 290,
   "sources": [
     "Decrypt",
@@ -18,6 +18,36 @@
     "Chips and Cheese"
   ],
   "items": [
+    {
+      "id": "https://chipsandcheese.com/p/amds-venice-soc-navigating-the-data",
+      "title": "AMD’s Venice SoC: Navigating the Data Canals",
+      "link": "https://chipsandcheese.com/p/amds-venice-soc-navigating-the-data",
+      "source": "Chips and Cheese",
+      "weight": 1,
+      "date": "2026-12-20T00:16:17.000Z",
+      "summary": "Hello you fine Internet folks,",
+      "importance": "medium"
+    },
+    {
+      "id": "https://simonwillison.net/2026/Dec/19/datasette-io/",
+      "title": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)",
+      "link": "https://simonwillison.net/2026/Dec/19/datasette-io/",
+      "source": "Simon Willison",
+      "weight": 1,
+      "date": "2026-12-19T23:56:01.000Z",
+      "summary": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19) A behind-the-scenes look at how datasette.io runs on top of Datasette, how the new Advent calendar works, and how the video transcript pages are constructed using MacWhisper and Claude Code. See also The Baked Data architectural pattern and the simonw/datasette.io repository on GitHub. Tags: youtube ",
+      "importance": "medium"
+    },
+    {
+      "id": "https://simonwillison.net/2026/Dec/19/maciej-ceglowski/",
+      "title": "Quoting Maciej Cegłowski",
+      "link": "https://simonwillison.net/2026/Dec/19/maciej-ceglowski/",
+      "source": "Simon Willison",
+      "weight": 1,
+      "date": "2026-12-19T21:53:24.000Z",
+      "summary": "There was a sharp divide between participants who used AI coding assistants in their work, and those who had only interacted with them in text. Anyone who wrote code or massaged data with AI help was completely persuaded that AI was a transformative technology, while participants in the humanities and social sciences were more inclined to dismiss AI as an overhyped engine for turning mass copyrigh",
+      "importance": "medium"
+    },
     {
       "id": "https://blog.bytebytego.com/p/ep237-top-ai-lab-model-families",
       "title": "EP237: Top AI Lab Model Families",
@@ -749,16 +779,6 @@
       "importance": "medium"
     },
     {
-      "id": "https://simonwillison.net/2026/Dec/12/datasette-auth-atproto/",
-      "title": "datasette-auth-atproto 0.1",
-      "link": "https://simonwillison.net/2026/Dec/12/datasette-auth-atproto/",
-      "source": "Simon Willison",
-      "weight": 1,
-      "date": "2026-12-12T23:35:39.000Z",
-      "summary": "Release: datasette-auth-atproto 0.1 A new authentication plugin for Datasette, and the subject of today's advent video . It lets you sign in to any Datasette instance using a Bluesky account or other compatible AT Protocol identifier. The experience feels a lot like OpenAI, even to the point of using a URL-like identifier (my Bluesky/AT Protocol handle is simonwillison.net ) as the identity to kic",
-      "importance": "important"
-    },
-    {
       "id": "https://blog.bytebytego.com/p/ep236-9-popular-mcp-servers-every",
       "title": "EP236: 9 Popular MCP Servers Every Engineer Should Know",
       "link": "https://blog.bytebytego.com/p/ep236-9-popular-mcp-servers-every",
@@ -767,16 +787,6 @@
       "date": "2026-12-12T16:30:42.000Z",
       "summary": "MCP gives your agent access to external tools. This is powerful because more tools often translate to more capability.",
       "importance": "medium"
-    },
-    {
-      "id": "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/",
-      "title": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)",
-      "link": "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/",
-      "source": "Simon Willison",
-      "weight": 1,
-      "date": "2026-12-11T23:52:35.000Z",
-      "summary": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11) The datasette-graphql plugin adds a GraphQL endpoint to Datasette, so you can run GraphQL queries against your data in SQLite. The latest release of that plugin adds support for Datasette Agent , so you can get AI assistance constructing your GraphQL queries. This video demonstrates datasette-graphql a",
-      "importance": "important"
     },
     {
       "id": "https://blog.bytebytego.com/p/domain-driven-design-ddd-demystified-182",
@@ -1736,16 +1746,6 @@
       "weight": 1,
       "date": "2026-08-24T19:50:30.000Z",
       "summary": "All about making things affordable",
-      "importance": "medium"
-    },
-    {
-      "id": "https://chipsandcheese.com/p/hot-chips-2026-cuda-targets-risc",
-      "title": "Hot Chips 2026: CUDA Targets RISC-V",
-      "link": "https://chipsandcheese.com/p/hot-chips-2026-cuda-targets-risc",
-      "source": "Chips and Cheese",
-      "weight": 1,
-      "date": "2026-08-24T16:49:25.000Z",
-      "summary": "CUDA is the most important software framework in the GPU compute world, and Nvidia is looking at supporting CUDA on RISC-V. Terms and conditions may apply.",
       "importance": "medium"
     },
     {
