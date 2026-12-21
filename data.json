@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T21:20:54.286Z",
+  "generatedAt": "2026-12-21T04:55:25.382Z",
   "count": 290,
   "sources": [
     "Decrypt",
@@ -18,6 +18,16 @@
     "Chips and Cheese"
   ],
   "items": [
+    {
+      "id": "https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/",
+      "title": "The <datasette-lite> Web Component (Datasette Advent Day 20)",
+      "link": "https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/",
+      "source": "Simon Willison",
+      "weight": 1,
+      "date": "2026-12-20T22:50:17.000Z",
+      "summary": "The &lt;datasette-lite&gt; Web Component (Datasette Advent Day 20) Datasette Lite runs Datasette entirely in your web browser using Pyodide and WebAssembly - see this previous video for more on how that works. Until recently, self-hosting Datasette Lite on your own site has been an undocumented and convoluted process. I've just released a datasette-lite npm package which turns Datasette Lite into ",
+      "importance": "important"
+    },
     {
       "id": "https://decrypt.co/?p=385402",
       "title": "North Korea Can Drain a Crypto Exchange in Minutes. Cashing Out Still Takes Months",
@@ -766,16 +776,6 @@
       "weight": 0,
       "date": "2026-12-13T17:11:33.000Z",
       "summary": "“If there is one thing we can teach people, it’s that writing evals is probably the most important thing.” — Mike Krieger (Anthropic CPO)",
-      "importance": "medium"
-    },
-    {
-      "id": "https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/",
-      "title": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)",
-      "link": "https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/",
-      "source": "Simon Willison",
-      "weight": 1,
-      "date": "2026-12-12T23:54:53.000Z",
-      "summary": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12) This video introduces the brand new datasette-auth-atproto plugin for Datasette, which adds the ability to \"Sign in with Bluesky\", or any other AT Protocol identity, to your Datasette instance. Unlike datasette-auth-github , this plugin does not require you to first configure an OAuth provider with a ",
       "importance": "medium"
     },
     {
