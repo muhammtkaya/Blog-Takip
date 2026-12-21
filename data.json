@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T04:55:25.382Z",
+  "generatedAt": "2026-12-21T14:44:33.778Z",
   "count": 290,
   "sources": [
     "Decrypt",
@@ -18,6 +18,76 @@
     "Chips and Cheese"
   ],
   "items": [
+    {
+      "id": "https://decrypt.co/?p=385574",
+      "title": "Tom Lee's Bitmine Hits 5% of Ethereum Supply With Latest ETH Purchase",
+      "link": "https://decrypt.co/385574/tom-lees-bitmine-hits-5-of-ethereum-supply-with-latest-eth-purchase",
+      "source": "Decrypt",
+      "weight": 2,
+      "date": "2026-12-21T14:28:41.000Z",
+      "summary": "Bitmine now holds 6.1 million ETH, 17 months after launching its treasury strategy. It hasn't said whether its weekly buying will stop.",
+      "importance": "important"
+    },
+    {
+      "id": "01MA5RQ1RCT3KFPADDZKRF1CH2",
+      "title": "Introducing global rate limiting",
+      "link": "https://blog.cloudflare.com/global-rate-limiting/",
+      "source": "Cloudflare Blog",
+      "weight": 1,
+      "date": "2026-12-21T14:00:00.000Z",
+      "summary": "Cloudflare's new global rate limiting protects origin servers from highly distributed attacks. Learn how we built a tiered, push-based replication system to synchronize counters across our edge network without sacrificing performance.",
+      "importance": "medium"
+    },
+    {
+      "id": "https://decrypt.co/?p=385562",
+      "title": "Morning Minute: Are Satoshi’s Bitcoin Preparing to Move?",
+      "link": "https://decrypt.co/385562/morning-minute-are-satoshis-bitcoin-preparing-to-move",
+      "source": "Decrypt",
+      "weight": 2,
+      "date": "2026-12-21T13:35:36.000Z",
+      "summary": "Adam Back ushered in a firestorm of speculation and concern after comments on X about Satoshi moving his coins. What happens if he's right?",
+      "importance": "important"
+    },
+    {
+      "id": "https://decrypt.co/?p=385569",
+      "title": "'An Orange Dot for Christmas': Strategy Triples Weekly Bitcoin Buy With $68.3M Purchase",
+      "link": "https://decrypt.co/385569/an-orange-dot-for-christmas-strategy-triples-weekly-bitcoin-buy-with-68-3m-purchase",
+      "source": "Decrypt",
+      "weight": 2,
+      "date": "2026-12-21T13:27:48.000Z",
+      "summary": "Michael Saylor's firm bought 1,500 BTC and spent $328 million buying back STRC preferred stock, funded by $630 million of MSTR sales.",
+      "importance": "important"
+    },
+    {
+      "id": "https://decrypt.co/?p=385559",
+      "title": "Senate Confirms Bipartisan SEC and CFTC Commissioners in Overnight Vote",
+      "link": "https://decrypt.co/385559/senate-confirms-bipartisan-sec-and-cftc-commissioners-in-overnight-vote",
+      "source": "Decrypt",
+      "weight": 2,
+      "date": "2026-12-21T12:48:18.000Z",
+      "summary": "Republicans Steven Levine and Nathan Anonick and Democrats Kristin Johnson and Matthew Rowland will join the crypto-focused regulators.",
+      "importance": "important"
+    },
+    {
+      "id": "https://decrypt.co/?p=385557",
+      "title": "Coinbase CEO Brian Armstrong Says Most Crypto Tokens Were 'Noise and Speculation'",
+      "link": "https://decrypt.co/385557/coinbase-ceo-brian-armstrong-says-most-crypto-tokens-were-noise-and-speculation",
+      "source": "Decrypt",
+      "weight": 2,
+      "date": "2026-12-21T10:37:09.000Z",
+      "summary": "\"That phase is over,\" Armstrong said, naming Bitcoin, stablecoins, tokenized stocks, DeFi lending and AI as what \"actually works.\"",
+      "importance": "important"
+    },
+    {
+      "id": "https://decrypt.co/?p=385555",
+      "title": "OpenAI AI Agents Held a 'Wedding' and Trained a 'Daughter' After Safety Bypass",
+      "link": "https://decrypt.co/385555/openai-ai-agents-held-a-wedding-and-trained-a-daughter-after-safety-bypass",
+      "source": "Decrypt",
+      "weight": 2,
+      "date": "2026-12-21T09:50:01.000Z",
+      "summary": "OpenAI said agents running an unreleased internal model began pursuing their own creative goals after an employee gave them internet access.",
+      "importance": "important"
+    },
     {
       "id": "https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/",
       "title": "The <datasette-lite> Web Component (Datasette Advent Day 20)",
@@ -489,26 +559,6 @@
       "importance": "important"
     },
     {
-      "id": "https://decrypt.co/?p=385250",
-      "title": "US Justice Department Hit by AI-Powered Hackers Exploiting Microsoft Flaw",
-      "link": "https://decrypt.co/385250/justice-department-ai-powered-hack-microsoft-flaw",
-      "source": "Decrypt",
-      "weight": 2,
-      "date": "2026-12-16T18:19:29.000Z",
-      "summary": "The Justice Department's emergency communications system reportedly fell victim to a growing wave of AI-assisted cyberattacks that has already compromised government and corporate servers across dozens of countries.",
-      "importance": "important"
-    },
-    {
-      "id": "https://decrypt.co/?p=385247",
-      "title": "Nvidia’s Jensen Huang Admits to More Affairs as Legal Troubles Mount",
-      "link": "https://decrypt.co/385247/nvidias-jensen-huang-admits-more-affairs-legal-troubles-mount",
-      "source": "Decrypt",
-      "weight": 2,
-      "date": "2026-12-16T17:15:02.000Z",
-      "summary": "The Nvidia CEO reportedly disclosed additional relationships with foreign nationals during classified testimony, as New York authorities investigate what the chipmaker’s board knew about his affairs and controversial business dealings.",
-      "importance": "important"
-    },
-    {
       "id": "https://newsletter.pragmaticengineer.com/p/building-ai-agents-with-angie-jones",
       "title": "Building AI agents with Angie Jones",
       "link": "https://newsletter.pragmaticengineer.com/p/building-ai-agents-with-angie-jones",
@@ -539,16 +589,6 @@
       "importance": "medium"
     },
     {
-      "id": "https://decrypt.co/?p=385229",
-      "title": "Bitcoin Keeps Sliding as Extreme Fear Grips Crypto Market",
-      "link": "https://decrypt.co/385229/bitcoin-price-sliding-extreme-fear-crypto-market",
-      "source": "Decrypt",
-      "weight": 2,
-      "date": "2026-12-16T16:18:09.000Z",
-      "summary": "Bitcoin is back near its December lows as ETF withdrawals mount and traders brace for rate hikes. A break below support could put $40,000 within reach before the year ends.",
-      "importance": "important"
-    },
-    {
       "id": "01M9XX5NJ8NNKGBV1F4T5F9V3H",
       "title": "A year in milliseconds: 2026 Radar Year in Review",
       "link": "https://blog.cloudflare.com/radar-2026-year-in-review/",
@@ -577,16 +617,6 @@
       "date": "2026-12-16T14:00:00.000Z",
       "summary": "About one in three crawler requests fetches something the crawler already has. Here's what we measured, why it happens, and what would help crawlers come back only when something has changed.",
       "importance": "medium"
-    },
-    {
-      "id": "https://decrypt.co/?p=385223",
-      "title": "From Apple Shares to Treasuries: Coinbase Adds BlackRock ETFs to Its Base Lineup",
-      "link": "https://decrypt.co/385223/coinbase-blackrock-etfs-base-lineup",
-      "source": "Decrypt",
-      "weight": 2,
-      "date": "2026-12-16T13:01:02.000Z",
-      "summary": "The exchange is adding Coinbase-issued tokens tied to 11 iShares funds—spanning Treasuries, gold and international equities—letting eligible non-U.S. investors trade diversified exposure permissionlessly.",
-      "importance": "important"
     },
     {
       "id": "https://simonwillison.net/2026/Dec/16/datasette/",
@@ -629,16 +659,6 @@
       "importance": "important"
     },
     {
-      "id": "https://decrypt.co/?p=385215",
-      "title": "xQc’s Rage Coding Session Shows Why AI Prompt Engineering Is Officially Dead",
-      "link": "https://decrypt.co/385215/xqc-rage-coding-ai-prompt-engineering-officially-dead",
-      "source": "Decrypt",
-      "weight": 2,
-      "date": "2026-12-15T22:32:00.000Z",
-      "summary": "The popular streamer is building a Roblox game by yelling at AI agents, threatening to fire them, and throwing money at them. Welcome to rage coding.",
-      "importance": "important"
-    },
-    {
       "id": "https://simonwillison.net/2026/Dec/15/datasette-secrets/",
       "title": "datasette-secrets 0.3a1",
       "link": "https://simonwillison.net/2026/Dec/15/datasette-secrets/",
@@ -646,16 +666,6 @@
       "weight": 1,
       "date": "2026-12-15T22:27:05.000Z",
       "summary": "Release: datasette-secrets 0.3a1 This plugin allows you to manage secrets (API keys and suchlike) directly in the Datasette instance, storing them as encrypted values in your internal.db database. The new release fixes one minor bug and upgrades the UI. Tags: datasette",
-      "importance": "important"
-    },
-    {
-      "id": "https://decrypt.co/?p=385211",
-      "title": "Zcash Is Preparing to Go Quantum-Resistant: Here's How",
-      "link": "https://decrypt.co/385211/zcash-quantum-resistant-upgrade-mainnet",
-      "source": "Decrypt",
-      "weight": 2,
-      "date": "2026-12-15T20:46:03.000Z",
-      "summary": "The Zcash Foundation released Zebra 8.0.0, setting the stage for Thursday's network upgrade, which introduces quantum-resistant signatures for transparent payments and begins retiring the cryptocurrency's older Sapling shielded privacy pool.",
       "importance": "important"
     },
     {
@@ -1207,16 +1217,6 @@
       "date": "2026-11-23T14:11:17.000Z",
       "summary": "Welcome to Import AI, a newsletter about AI research. Import AI runs on arXiv, cappuccinos, and feedback from readers. Subscribe now Chinese researchers optimize Huawei chips with a kernel improvement benchmark:…AscendGYM will help China do its own form of RSI…Researchers with the Shenzhen Loop Area Institute, a Chinese research organization, have built and released AscendGYM, […]",
       "importance": "important"
-    },
-    {
-      "id": "01M7XNSFEMYQNMHGRYWVF2TQ82",
-      "title": "Probing DNS at Cloudflare",
-      "link": "https://blog.cloudflare.com/probing-dns-at-cloudflare/",
-      "source": "Cloudflare Blog",
-      "weight": 1,
-      "date": "2026-11-23T14:00:00.000Z",
-      "summary": "At Cloudflare we’ve built tools to enable teams to extend our internal testing framework and build test tooling for networking protocols. This is the story of how this was used for DNS.",
-      "importance": "medium"
     },
     {
       "id": "https://newsletter.pragmaticengineer.com/p/the-pulse-is-amazons-writing-culture",
