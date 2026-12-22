@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T00:17:20.162Z",
+  "generatedAt": "2026-12-22T13:46:01.071Z",
   "count": 290,
   "sources": [
     "Decrypt",
@@ -18,6 +18,36 @@
     "Chips and Cheese"
   ],
   "items": [
+    {
+      "id": "https://decrypt.co/?p=385603",
+      "title": "Morning Minute: Tom Lee’s Bitmine Hits 5% of Ethereum—Now What?",
+      "link": "https://decrypt.co/385603/morning-minute-tom-lees-bitmine-hits-5-of-ethereum-now-what",
+      "source": "Decrypt",
+      "weight": 2,
+      "date": "2026-12-22T13:06:49.000Z",
+      "summary": "Tom Lee's Bitmine finally reached his goal of accumulating 5% of the ETH supply. So what is he focused on next?",
+      "importance": "important"
+    },
+    {
+      "id": "https://decrypt.co/?p=385602",
+      "title": "Galaxy Digital Must Pay BitGo $100M for Scrapping $1.2B Crypto Merger, Judge Rules",
+      "link": "https://decrypt.co/385602/galaxy-must-pay-bitgo-100m-for-scrapping-1-2b-crypto-merger-judge-rules",
+      "source": "Decrypt",
+      "weight": 2,
+      "date": "2026-12-22T12:56:57.000Z",
+      "summary": "The court also found that Galaxy concealed an SEC enforcement letter from BitGo as the two companies renegotiated the terms of their deal.",
+      "importance": "important"
+    },
+    {
+      "id": "https://decrypt.co/?p=385599",
+      "title": "DOJ Seizes 48 Domains Behind 'PO Wealth Sharing' Crypto Ponzi Scheme",
+      "link": "https://decrypt.co/385599/doj-seizes-48-domains-behind-po-wealth-sharing-crypto-ponzi-scheme",
+      "source": "Decrypt",
+      "weight": 2,
+      "date": "2026-12-22T10:05:07.000Z",
+      "summary": "The Scam Center Strike Force said PO Wealth Sharing and Vantapeak charged 20% withdrawal fees and paid early investors with newer deposits.",
+      "importance": "important"
+    },
     {
       "id": "https://simonwillison.net/2026/Dec/21/artificial-analysis/",
       "title": "Quoting Artificial Analysis",
@@ -509,16 +539,6 @@
       "importance": "important"
     },
     {
-      "id": "https://decrypt.co/?p=385273",
-      "title": "Morning Minute: AI Takes Aim at Bitcoin’s Cryptography",
-      "link": "https://decrypt.co/385273/morning-minute-ai-bitcoin-cryptography",
-      "source": "Decrypt",
-      "weight": 2,
-      "date": "2026-12-17T15:27:34.000Z",
-      "summary": "Yet Bitcoin is up 4% overnight despite new cryptography findings and continued outflows. Is it finally time for the Santa Rally?",
-      "importance": "important"
-    },
-    {
       "id": "https://simonwillison.net/2026/Dec/17/datasette-enrichments-re2/",
       "title": "datasette-enrichments-re2 0.2a0",
       "link": "https://simonwillison.net/2026/Dec/17/datasette-enrichments-re2/",
@@ -567,26 +587,6 @@
       "date": "2026-12-16T22:17:40.000Z",
       "summary": "xkcd 3338: Internet Friends Today's xkcd is beautiful, and worth spending some time with (it's a long one). Via Lobste.rs Tags: internet-history , xkcd , ai , generative-ai , llms",
       "importance": "medium"
-    },
-    {
-      "id": "https://decrypt.co/?p=385260",
-      "title": "From Reading Lips to Guessing PINs: GPT-6.3 Astra Is Getting Creepy",
-      "link": "https://decrypt.co/385260/reading-lips-guessing-pins-gpt-6-3-astra-getting-creepy",
-      "source": "Decrypt",
-      "weight": 2,
-      "date": "2026-12-16T22:15:02.000Z",
-      "summary": "Early experiments suggest OpenAI's newest model can infer information hidden from cameras, raising privacy concerns even as blind tests expose the limitations of its much hyped ability to read lips.",
-      "importance": "important"
-    },
-    {
-      "id": "https://decrypt.co/?p=385258",
-      "title": "Chinese Researcher Uses OpenAI to Attack Bitcoin's Cryptography—Should Holders Be Worried?",
-      "link": "https://decrypt.co/385258/chinese-researcher-uses-openai-attack-bitcoin-cryptography",
-      "source": "Decrypt",
-      "weight": 2,
-      "date": "2026-12-16T20:36:03.000Z",
-      "summary": "A Tsinghua researcher says GPT-6.3 Astra found a new way to attack the mathematics behind Bitcoin's signatures without quantum computers. The method is still slower than existing attacks on Bitcoin.",
-      "importance": "important"
     },
     {
       "id": "https://newsletter.pragmaticengineer.com/p/building-ai-agents-with-angie-jones",
