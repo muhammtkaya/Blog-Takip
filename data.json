@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T14:44:33.778Z",
+  "generatedAt": "2026-12-22T00:17:20.162Z",
   "count": 290,
   "sources": [
     "Decrypt",
@@ -19,13 +19,63 @@
   ],
   "items": [
     {
+      "id": "https://simonwillison.net/2026/Dec/21/artificial-analysis/",
+      "title": "Quoting Artificial Analysis",
+      "link": "https://simonwillison.net/2026/Dec/21/artificial-analysis/",
+      "source": "Simon Willison",
+      "weight": 1,
+      "date": "2026-12-21T23:59:32.000Z",
+      "summary": "Anthropic has released Claude Opus 5.6 and Claude Sonnet 5.6, with Opus 5.6 taking the #1 spot on the Artificial Analysis Intelligence Index at less than half the Cost per Task versus Fable 5.2 Claude Opus 5.6 (max) scores 65 on the Intelligence Index, up 3 points from the previous top-scorer Fable 5.2 and up 10 points from Opus 5.5. It is strong at every effort level: Opus 5.6 (low) scores higher",
+      "importance": "important"
+    },
+    {
+      "id": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+      "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+      "link": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+      "source": "Simon Willison",
+      "weight": 1,
+      "date": "2026-12-21T23:47:39.000Z",
+      "summary": "Anthropic released two new models today , presumably their last releases before Christmas. Claude Sonnet 5.6 and Claude Opus 5.6 are priced the same as their predecessors but appear to be major upgrades in terms of capabilities. They're accompanied by a 2x usage limit and a free reset for Anthropic subscribers to use during the holiday period. The release is overshadowed by Anthropic's recent anno",
+      "importance": "important"
+    },
+    {
+      "id": "https://simonwillison.net/2026/Dec/21/datasette-files/",
+      "title": "Datasette Files (Datasette Advent Day 21)",
+      "link": "https://simonwillison.net/2026/Dec/21/datasette-files/",
+      "source": "Simon Willison",
+      "weight": 1,
+      "date": "2026-12-21T20:27:51.000Z",
+      "summary": "Datasette Files (Datasette Advent Day 21) datasette-files is a plugin that adds file storage and management to Datasette. File content is stored in a BLOB table, on the filesystem, or in object storage using plugins like datasette-files-s3 . Files can be attached to existing rows, or you can populate a table automatically with a row for every file in an uploaded batch. You can preview it in your b",
+      "importance": "medium"
+    },
+    {
+      "id": "https://decrypt.co/?p=385515",
+      "title": "Top 10 Best-Performing Crypto Assets of 2026",
+      "link": "https://decrypt.co/385515/top-10-best-performing-crypto-assets-2026",
+      "source": "Decrypt",
+      "weight": 2,
+      "date": "2026-12-21T19:01:03.000Z",
+      "summary": "Bitcoin lost nearly half its value and the median coin in our snapshot fell 65%, but a handful of tokens tied to buybacks, AI, and privacy still posted big gains.",
+      "importance": "important"
+    },
+    {
+      "id": "https://decrypt.co/?p=385280",
+      "title": "Decrypt’s Person of the Year 2026: Jensen Huang, the Man the AI Industry Can’t Afford to Lose",
+      "link": "https://decrypt.co/385280/decrypt-person-year-2026-nvidia-jensen-huang",
+      "source": "Decrypt",
+      "weight": 2,
+      "date": "2026-12-21T17:01:03.000Z",
+      "summary": "From powering the AI boom to rattling global markets with his resignation, Nvidia’s founder demonstrated in 2026 just how much of the technology industry depends on one man in a leather jacket.",
+      "importance": "important"
+    },
+    {
       "id": "https://decrypt.co/?p=385574",
       "title": "Tom Lee's Bitmine Hits 5% of Ethereum Supply With Latest ETH Purchase",
       "link": "https://decrypt.co/385574/tom-lees-bitmine-hits-5-of-ethereum-supply-with-latest-eth-purchase",
       "source": "Decrypt",
       "weight": 2,
       "date": "2026-12-21T14:28:41.000Z",
-      "summary": "Bitmine now holds 6.1 million ETH, 17 months after launching its treasury strategy. It hasn't said whether its weekly buying will stop.",
+      "summary": "Bitmine now holds 6.1 million ETH and has halted its regular buys, 17 months after launching its treasury strategy.",
       "importance": "important"
     },
     {
@@ -539,26 +589,6 @@
       "importance": "important"
     },
     {
-      "id": "https://decrypt.co/?p=385254",
-      "title": "Anthropic Refuses to Share Full AI Safety Report With UK Lawmakers, Even in Confidence",
-      "link": "https://decrypt.co/385254/anthropic-refuses-share-full-ai-safety-report-uk-lawmakers",
-      "source": "Decrypt",
-      "weight": 2,
-      "date": "2026-12-16T19:46:03.000Z",
-      "summary": "The Claude developer offered a private briefing instead, citing commercial and safety risks, as lawmakers seek evidence of how quickly artificial intelligence is accelerating the development of its own successors.",
-      "importance": "important"
-    },
-    {
-      "id": "https://decrypt.co/?p=385253",
-      "title": "Cathie Wood Buys the Dip Again: ARK Adds $16M of Coinbase and Circle at One-Year Lows",
-      "link": "https://decrypt.co/385253/cathie-wood-buys-dip-again-ark-16m-coinbase-circle",
-      "source": "Decrypt",
-      "weight": 2,
-      "date": "2026-12-16T19:17:12.000Z",
-      "summary": "The ARK Innovation ETF added about $16.2 million of Coinbase and Circle on Tuesday, funded by trimming Nvidia, as both crypto-linked stocks hit fresh one-year lows.",
-      "importance": "important"
-    },
-    {
       "id": "https://newsletter.pragmaticengineer.com/p/building-ai-agents-with-angie-jones",
       "title": "Building AI agents with Angie Jones",
       "link": "https://newsletter.pragmaticengineer.com/p/building-ai-agents-with-angie-jones",
@@ -719,16 +749,6 @@
       "importance": "medium"
     },
     {
-      "id": "https://simonwillison.net/2026/Dec/14/sqlite-utils/",
-      "title": "sqlite-utils 4.4",
-      "link": "https://simonwillison.net/2026/Dec/14/sqlite-utils/",
-      "source": "Simon Willison",
-      "weight": 1,
-      "date": "2026-12-14T22:41:58.000Z",
-      "summary": "Release: sqlite-utils 4.4 table.transform() and table.extract() now accept a before_swap= callback. You can use this to inspect or modify the replacement table after the rows have been copied but before it takes the place of the original. ( #1064 ) That feature was suggested by GPT-6.3 Astra to help resolve an edge case in the implementation of column extraction for Datasette . Tags: sqlite-utils ",
-      "importance": "important"
-    },
-    {
       "id": "01M9KZC2XCV7V0ACEXN93AHMQF",
       "title": "Building for the next era: Updates to Cloudflare’s Privacy Policy and Subscription Agreements",
       "link": "https://blog.cloudflare.com/terms-and-privacy-policy-update/",
@@ -757,26 +777,6 @@
       "date": "2026-12-14T14:00:00.000Z",
       "summary": "Programmable Flow Protection is now GA for Magic Transit, letting you filter custom UDP traffic with C programs verified via pfp-verifier. Test logic locally, replay PCAPs, and roll out rules safely for gaming, media, QUIC, and VPNs.",
       "importance": "medium"
-    },
-    {
-      "id": "https://simonwillison.net/2026/Dec/13/shot-scraper-video/",
-      "title": "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)",
-      "link": "https://simonwillison.net/2026/Dec/13/shot-scraper-video/",
-      "source": "Simon Willison",
-      "weight": 1,
-      "date": "2026-12-13T23:45:15.000Z",
-      "summary": "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13) Earlier this year I added the shot-scraper video command to my shot-scraper CLI tool for taking screenshots and interacting with web pages from the terminal. shot-scraper video uses a YAML format to describe a sequence of actions to be taken against a website while recording a video. The format is designed to be",
-      "importance": "medium"
-    },
-    {
-      "id": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
-      "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
-      "link": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
-      "source": "Simon Willison",
-      "weight": 1,
-      "date": "2026-12-13T22:16:51.000Z",
-      "summary": "It's only been generally available for about 48 hours, but it's quickly becoming apparent that one of the most impressive capabilities of OpenAI's new GPT-6.3 Astra is its talent for 2D and 3D animation and modeling. I'll share some of my own experiments and dig into how it achieved these results. 2D animated AI mega-slop Matthew Berman shared his result for the prompt \"Make the most AI-slop video",
-      "importance": "important"
     },
     {
       "id": "https://blog.bytebytego.com/p/free-workshop-how-to-evaluate-an",
