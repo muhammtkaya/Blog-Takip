@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-23T05:34:43.975Z",
-  "count": 280,
+  "generatedAt": "2026-12-23T13:27:49.776Z",
+  "count": 290,
   "sources": [
     "Decrypt",
     "Dan Luu",
@@ -18,6 +18,66 @@
     "Chips and Cheese"
   ],
   "items": [
+    {
+      "id": "https://decrypt.co/?p=385630",
+      "title": "Morning Minute: Claude Calls Zcash 'Most Sophisticated Cryptography Ever'",
+      "link": "https://decrypt.co/385630/morning-minute-claude-calls-zcash-most-sophisticated-cryptography-ever",
+      "source": "Decrypt",
+      "weight": 2,
+      "date": "2026-12-23T13:16:26.000Z",
+      "summary": "Unsurprisingly, ZEC ripped on the back of that news, surging double digits. The rest of crypto followed in its wake (at least briefly).",
+      "importance": "important"
+    },
+    {
+      "id": "https://newsletter.pragmaticengineer.com/p/the-pragmatic-engineer-in-2026",
+      "title": "The Pragmatic Engineer in 2026",
+      "link": "https://newsletter.pragmaticengineer.com/p/the-pragmatic-engineer-in-2026",
+      "source": "Pragmatic Engineer",
+      "weight": 1,
+      "date": "2026-12-23T13:02:41.000Z",
+      "summary": "This year’s most popular articles and podcast episodes – plus some personal favorites. Also, reflections on 12 months in which A LOT changed in tech",
+      "importance": "medium"
+    },
+    {
+      "id": "https://decrypt.co/?p=385612",
+      "title": "Welcome to The Trenches: Decrypt and Phantom's New Meme Coin Situation Room",
+      "link": "https://decrypt.co/385612/welcome-to-the-trenches-decrypt-and-phantoms-new-meme-coin-situation-room",
+      "source": "Decrypt",
+      "weight": 2,
+      "date": "2026-12-23T12:40:51.000Z",
+      "summary": "Live prices, launches and where the money's moving across Solana, Robinhood Chain and Arc. The Trenches is open, brought to you by Phantom.",
+      "importance": "important"
+    },
+    {
+      "id": "https://decrypt.co/?p=385626",
+      "title": "Emirati Royal Gives Away 49% Stake in Trump-Backed World Liberty Financial",
+      "link": "https://decrypt.co/385626/emirati-royal-gives-away-49-stake-in-trump-backed-world-liberty-financial",
+      "source": "Decrypt",
+      "weight": 2,
+      "date": "2026-12-23T11:38:12.000Z",
+      "summary": "The stake goes to a trust run by a former Democratic senator, a day after ProPublica traced $366 million to Trump-linked wallets.",
+      "importance": "important"
+    },
+    {
+      "id": "https://decrypt.co/?p=385624",
+      "title": "Zcash, Bitcoin Surge As Anthropic Highlights Post-Quantum Cryptography Efforts",
+      "link": "https://decrypt.co/385624/zcash-bitcoin-surge-as-anthropic-highlights-post-quantum-cryptography-efforts",
+      "source": "Decrypt",
+      "weight": 2,
+      "date": "2026-12-23T10:43:50.000Z",
+      "summary": "Privacy coin Zcash jumped double digits as the AI firm singled out its cryptography as \"perhaps the most sophisticated\" deployed.",
+      "importance": "important"
+    },
+    {
+      "id": "https://simonwillison.net/2026/Dec/23/boris-cherny/",
+      "title": "Quoting Boris Cherny",
+      "link": "https://simonwillison.net/2026/Dec/23/boris-cherny/",
+      "source": "Simon Willison",
+      "weight": 1,
+      "date": "2026-12-23T10:29:47.000Z",
+      "summary": "When Claude Code launched in February 2025, Claude wrote a low single-digit percentage of the code merged at Anthropic. Fifteen months later, it wrote more than 80%. Today it’s nearly 100% , and I haven’t written a line by hand in over a year. [...] When I started the Claude Code team, we built six-month roadmaps to plot the course for where the product is going. Our first roadmap took 4-6 months ",
+      "importance": "important"
+    },
     {
       "id": "https://simonwillison.net/2026/Dec/22/opentelemetry-traces/",
       "title": "Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22)",
@@ -559,26 +619,6 @@
       "importance": "important"
     },
     {
-      "id": "https://decrypt.co/?p=385337",
-      "title": "Ledger Customer Data Exposed Again, This Time Through Bitcoin Wallet Maker’s Reviews Vendor",
-      "link": "https://decrypt.co/385337/ledger-customer-data-exposed-bitcoin-wallet-yotpo-breach",
-      "source": "Decrypt",
-      "weight": 2,
-      "date": "2026-12-17T22:59:41.000Z",
-      "summary": "Ledger says a breach at its product reviews provider may have exposed which hardware wallet customers bought and when, giving scammers a convincing way to impersonate the company’s support staff.",
-      "importance": "important"
-    },
-    {
-      "id": "https://decrypt.co/?p=385348",
-      "title": "Jack Dorsey's Block to Pay Nearly $1 Billion Over Cash App's Money-Laundering Failures",
-      "link": "https://decrypt.co/385348/jack-dorsey-block-pay-nearly-1-billion-cash-app-money-laundering-failures",
-      "source": "Decrypt",
-      "weight": 2,
-      "date": "2026-12-17T22:41:13.000Z",
-      "summary": "Prosecutors say the Cash App maker willfully gutted its anti-money-laundering controls, letting fraud, trafficking proceeds and illicit Bitcoin flows move through the app for years.",
-      "importance": "important"
-    },
-    {
       "id": "https://simonwillison.net/2026/Dec/17/fits-in-grand-canyon/",
       "title": "UK mountains in the Grand Canyon",
       "link": "https://simonwillison.net/2026/Dec/17/fits-in-grand-canyon/",
@@ -586,16 +626,6 @@
       "weight": 1,
       "date": "2026-12-17T22:32:19.000Z",
       "summary": "Tool: UK mountains in the Grand Canyon When I visited the Grand Canyon in Arizona a few years ago and looked down into the South Rim one of my first thoughts was to ponder if the Brecon Beacons in Wales - the largest mountain range near where I grew up in Gloucestershire - would fit into the hole. Thanks to GPT-6.3 Astra and a whole lot of prompting I now have an answer! It does... if you flip it ",
-      "importance": "important"
-    },
-    {
-      "id": "https://decrypt.co/?p=385333",
-      "title": "Senate Panel Threatens to Compel Nvidia’s Board Chair to Testify Over AI Chip Exports to China",
-      "link": "https://decrypt.co/385333/senate-panel-threatens-nvidia-board-testify-ai-chip-exports-china",
-      "source": "Decrypt",
-      "weight": 2,
-      "date": "2026-12-17T21:35:52.000Z",
-      "summary": "Senators also want to hear from all three directors Nvidia put in charge of overseeing export controls a month ago as lawmakers investigate how restricted American AI chips reach China.",
       "importance": "important"
     },
     {
@@ -607,16 +637,6 @@
       "date": "2026-12-17T21:14:21.000Z",
       "summary": "Datasette Paper, collaborative markdown documents inside of Datasette (Datasette Advent Day 17) Today's Datasette Advent video is the first by a guest presenter: frequent collaborator Alex Garcia demonstrates his collaborative document editing plugin for Datasette, Datasette Paper . This is a really neat plugin! You can edit markdown documents (with multiple authors active at the same time), and y",
       "importance": "medium"
-    },
-    {
-      "id": "https://decrypt.co/?p=385319",
-      "title": "Brazil’s Mercado Bitcoin Reopens Crypto Withdrawals Six Weeks After Hack",
-      "link": "https://decrypt.co/385319/brazil-mercado-bitcoin-reopens-crypto-withdrawals-six-weeks-after-hack",
-      "source": "Decrypt",
-      "weight": 2,
-      "date": "2026-12-17T20:05:41.000Z",
-      "summary": "The Brazilian exchange has cleared Bitcoin, Ethereum, and USDT to leave the platform, with 188 of 220 currencies unrestricted.",
-      "importance": "important"
     },
     {
       "id": "https://newsletter.pragmaticengineer.com/p/the-pulse-why-did-outlook-email-go",
@@ -766,16 +786,6 @@
       "weight": 1,
       "date": "2026-12-15T23:54:07.000Z",
       "summary": "Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15) Fly.io released Sprites 2.0 today - the upgraded version of their Sprites sandboxing product, which I first wrote about back in January . I've been looking for ways to add sandboxed code execution to Datasette Agent , to support things like importing arbitrary data and running data cleanup operations th",
-      "importance": "important"
-    },
-    {
-      "id": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites/",
-      "title": "datasette-agent-sandbox-sprites 0.1a0",
-      "link": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites/",
-      "source": "Simon Willison",
-      "weight": 1,
-      "date": "2026-12-15T22:58:14.000Z",
-      "summary": "Release: datasette-agent-sandbox-sprites 0.1a0 A new plugin for Datasette Agent that lets your agent sessions execute code in a sandbox powered by Fly's new Sprites 2.0 . See today's video demo for details. Tags: datasette-agent , datasette , fly , sandboxing",
       "importance": "important"
     },
     {
@@ -1366,16 +1376,6 @@
       "weight": 1,
       "date": "2026-11-06T19:39:15.000Z",
       "summary": "The Summit is back in San Francisco, for the second year, and registrations are open for February 10, 2027",
-      "importance": "medium"
-    },
-    {
-      "id": "https://newsletter.pragmaticengineer.com/p/scaling-slack-and-github-with-maude",
-      "title": "Scaling Slack and GitHub with Maude Lemaire",
-      "link": "https://newsletter.pragmaticengineer.com/p/scaling-slack-and-github-with-maude",
-      "source": "Pragmatic Engineer",
-      "weight": 1,
-      "date": "2026-11-05T15:58:00.000Z",
-      "summary": "Maude Lemaire shares lessons from scaling Slack and GitHub, improving performance at Cursor, and using AI while keeping engineering judgment in human hands.",
       "importance": "medium"
     },
     {
@@ -2059,6 +2059,16 @@
       "importance": "medium"
     },
     {
+      "id": "http://www.brendangregg.com/blog//2026-02-07/why-i-joined-openai.html",
+      "title": "Why I joined OpenAI",
+      "link": "http://www.brendangregg.com/blog//2026-02-07/why-i-joined-openai.html",
+      "source": "Brendan Gregg",
+      "weight": 0,
+      "date": "2026-02-06T13:00:00.000Z",
+      "summary": "The staggering and fast-growing cost of AI datacenters is a call for performance engineering like no other in history; it's not just about saving costs – it's about saving the planet. I have joined OpenAI to work on this challenge directly, with an initial focus on ChatGPT performance. The scale is extreme and the growth is mind-boggling. As a leader in datacenter performance, I've realized that p",
+      "importance": "important"
+    },
+    {
       "id": "http://antirez.com/news/159",
       "title": "Automatic programming",
       "link": "\nhttp://antirez.com/news/159\n",
@@ -2129,6 +2139,36 @@
       "importance": "medium"
     },
     {
+      "id": "http://www.brendangregg.com/blog//2025-12-05/leaving-intel.html",
+      "title": "Leaving Intel",
+      "link": "http://www.brendangregg.com/blog//2025-12-05/leaving-intel.html",
+      "source": "Brendan Gregg",
+      "weight": 0,
+      "date": "2025-12-04T13:00:00.000Z",
+      "summary": "InnovatiON 2022 AI Flame Graphs GPU Flame Scope Harshad Sane SREcon APAC Cloud strategy Last day I've resigned from Intel and accepted a new opportunity. If you are an Intel employee, you might have seen my fairly long email that summarized what I did in my 3.5 years. Much of this is public: AI flame graphs and released them as open source GPU subsecond-offset heatmap Worked with Linux distros to ",
+      "importance": "important"
+    },
+    {
+      "id": "http://www.brendangregg.com/blog//2025-11-28/ai-virtual-brendans.html",
+      "title": "On \"AI Brendans\" or \"Virtual Brendans\"",
+      "link": "http://www.brendangregg.com/blog//2025-11-28/ai-virtual-brendans.html",
+      "source": "Brendan Gregg",
+      "weight": 0,
+      "date": "2025-11-27T13:00:00.000Z",
+      "summary": "There are now multiple AI performance engineering agents that use or are trained on my work. Some are helper agents that interpret flame graphs or eBPF metrics, sometimes privately called AI Brendan; others have trained on my work to create a virtual Brendan that claims it can tune everything just like the real thing. These virtual Brendans sound like my brain has been uploaded to the cloud by som",
+      "importance": "medium"
+    },
+    {
+      "id": "http://www.brendangregg.com/blog//2025-11-22/intel-is-listening.html",
+      "title": "Intel is listening, don't waste your shot",
+      "link": "http://www.brendangregg.com/blog//2025-11-22/intel-is-listening.html",
+      "source": "Brendan Gregg",
+      "weight": 0,
+      "date": "2025-11-21T13:00:00.000Z",
+      "summary": "Intel's new CEO, Lip-Bu Tan, has made listening to customers a top priority, saying at Intel Vision earlier this year: \"Please be brutally honest with us. This is what I expect of you this week, and I believe harsh feedback is most valuable.\" I'd been in regular meetings with Intel for several years before I joined, and I had been giving them technical direction on various projects, including at t",
+      "importance": "medium"
+    },
+    {
       "id": "http://brooker.co.za/blog/2025/11/20/what-now",
       "title": "What Now? Handling Errors in Large Systems",
       "link": "http://brooker.co.za/blog/2025/11/20/what-now.html",
@@ -2146,6 +2186,16 @@
       "weight": 0,
       "date": "2025-11-18T00:00:00.000Z",
       "summary": "Why Strong Consistency? Eventual consistency makes your life harder. When I started at AWS in 2008, we ran the EC2 control plane on a tree of MySQL databases: a primary to handle writes, a secondary to take over from the primary, a handful of read replicas to scale reads, and some extra replicas for doing latency-insensitive reporting stuff. All of thing was linked together with MySQL’s statement-",
+      "importance": "medium"
+    },
+    {
+      "id": "http://www.brendangregg.com/blog//2025-11-17/third-stage-engineering.html",
+      "title": "Third Stage Engineering",
+      "link": "http://www.brendangregg.com/blog//2025-11-17/third-stage-engineering.html",
+      "source": "Brendan Gregg",
+      "weight": 0,
+      "date": "2025-11-16T13:00:00.000Z",
+      "summary": "The real performance of any computer hardware in production is the result of the hardware, software, and tuning; the investment and sequence of these efforts can be pictured as a three-stage rocket: I recently presented this embarrassingly simple diagram to Intel's executive leadership, and at the time realized the value of sharing it publicly. The Internet is awash with comparisons about Intel (a",
       "importance": "medium"
     },
     {
@@ -2279,6 +2329,16 @@
       "importance": "medium"
     },
     {
+      "id": "http://www.brendangregg.com/blog//2025-08-04/when-to-hire-a-computer-performance-engineering-team-2025-part1.html",
+      "title": "When to Hire a Computer Performance Engineering Team (2025) part 1 of 2",
+      "link": "http://www.brendangregg.com/blog//2025-08-04/when-to-hire-a-computer-performance-engineering-team-2025-part1.html",
+      "source": "Brendan Gregg",
+      "weight": 0,
+      "date": "2025-08-03T14:00:00.000Z",
+      "summary": "As a leader in computer performance I've been asked by companies about how (and why) to form a performance engineering team, and as this is broadly useful I'll share my advice here. Large tech companies in the US hire performance engineers (under that or other titles) to ensure that infrastructure costs and service latency don't grow too high, and that their service is reliable under peak load. A ",
+      "importance": "medium"
+    },
+    {
       "id": "https://semianalysis.com/?p=150443173",
       "title": "Robotics Levels of Autonomy",
       "link": "https://semianalysis.com/2025/07/30/robotics-levels-of-autonomy/",
@@ -2329,6 +2389,16 @@
       "importance": "medium"
     },
     {
+      "id": "http://www.brendangregg.com/blog//2025-05-22/3-years-of-extremely-remote-work.html",
+      "title": "3 Years of Extremely Remote Work",
+      "link": "http://www.brendangregg.com/blog//2025-05-22/3-years-of-extremely-remote-work.html",
+      "source": "Brendan Gregg",
+      "weight": 0,
+      "date": "2025-05-21T14:00:00.000Z",
+      "summary": "In the last 3 years I've attended 77 meetings that began between 1am and 6am, roughly once every two weeks, followed by my usual 7am start, Monday to Saturday. I'm working remotely from Australia for a US firm (Intel) who does not have a local office here. I'm not complaining. I work weird hours, but I don't think I work too many. I'm writing this post because there are some misconceptions and ass",
+      "importance": "medium"
+    },
+    {
       "id": "http://antirez.com/news/152",
       "title": "What I learned during the license switch",
       "link": "\nhttp://antirez.com/news/152\n",
@@ -2346,6 +2416,16 @@
       "weight": 0,
       "date": "2025-05-01T15:55:50.000Z",
       "summary": "Five months ago, I rejoined Redis and quickly started to talk with my colleagues about a possible switch to the AGPL license, only to discover that there was already an ongoing discussion, a very old one, too. Many people, within the company, had the feeling that the AGPL was a better pick than SSPL, and while eventually Redis switched to the SSPL license, the internal discussion continued. I trie",
+      "importance": "medium"
+    },
+    {
+      "id": "http://www.brendangregg.com/blog//2025-05-01/doom-gpu-flame-graphs.html",
+      "title": "Doom GPU Flame Graphs",
+      "link": "http://www.brendangregg.com/blog//2025-05-01/doom-gpu-flame-graphs.html",
+      "source": "Brendan Gregg",
+      "weight": 0,
+      "date": "2025-04-30T14:00:00.000Z",
+      "summary": "AI Flame Graphs are now open source and include Intel Battlemage GPU support, which means it can also generate full-stack GPU flame graphs for providing new insights into gaming performance, especially when coupled with FlameScope (an older open source project of mine). Here's an example of GZDoom, and I'll start with flame scopes for both CPU and GPU utilization, with details annotated: (Here are",
       "importance": "medium"
     },
     {
@@ -2479,6 +2559,16 @@
       "importance": "small"
     },
     {
+      "id": "http://www.brendangregg.com/blog//2024-10-29/ai-flame-graphs.html",
+      "title": "AI Flame Graphs",
+      "link": "http://www.brendangregg.com/blog//2024-10-29/ai-flame-graphs.html",
+      "source": "Brendan Gregg",
+      "weight": 0,
+      "date": "2024-10-28T13:00:00.000Z",
+      "summary": "Imagine halving the resource costs of AI and what that could mean for the planet and the industry -- based on extreme estimates such savings could reduce the total US power usage by over 10% by 20301. At Intel we've been creating a new analyzer tool to help reduce AI costs called AI Flame Graphs: a visualization that shows an AI accelerator or GPU hardware profile along with the full software stac",
+      "importance": "medium"
+    },
+    {
       "id": "https://danluu.com/ballmer/",
       "title": "Steve Ballmer was an underrated CEO",
       "link": "https://danluu.com/ballmer/",
@@ -2517,6 +2607,16 @@
       "date": "2024-08-11T00:00:00.000Z",
       "summary": "About eight years ago, I was playing a game of Codenames where the game state was such that our team would almost certainly lose if we didn't correctly guess all of our remaining words on our turn. From the given clue, we were unable to do this. Although the game is meant to be a word guessing game based on word clues, a teammate suggested that, based on the physical layout of the words that had b",
       "importance": "medium"
+    },
+    {
+      "id": "http://www.brendangregg.com/blog//2024-07-22/no-more-blue-fridays.html",
+      "title": "No More Blue Fridays",
+      "link": "http://www.brendangregg.com/blog//2024-07-22/no-more-blue-fridays.html",
+      "source": "Brendan Gregg",
+      "weight": 0,
+      "date": "2024-07-21T14:00:00.000Z",
+      "summary": "In the future, computers will not crash due to bad software updates, even those updates that involve kernel code. In the future, these updates will push eBPF code. Friday July 19th provided an unprecedented example of the inherent dangers of kernel programming, and has been called the largest outage in the history of information technology. Windows computers around the world encountered blue-scree",
+      "importance": "important"
     },
     {
       "id": "https://www.asianometry.com/p/whats-next-for-asml",
