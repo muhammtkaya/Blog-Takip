@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T13:27:49.776Z",
+  "generatedAt": "2026-12-23T22:45:03.771Z",
   "count": 290,
   "sources": [
     "Decrypt",
@@ -18,6 +18,46 @@
     "Chips and Cheese"
   ],
   "items": [
+    {
+      "id": "https://decrypt.co/?p=385622",
+      "title": "The Year in Ethereum 2026: A Smaller 'Ship of Theseus' Races Quantum and AI Threats",
+      "link": "https://decrypt.co/385622/the-year-in-ethereum-2026-a-smaller-ship-of-theseus-races-quantum-and-ai-threats",
+      "source": "Decrypt",
+      "weight": 2,
+      "date": "2026-12-23T21:01:03.000Z",
+      "summary": "Ethereum's developers spent 2026 planning to rebuild almost the entire protocol, as quantum computing and AI jumped up the threat list.",
+      "importance": "important"
+    },
+    {
+      "id": "01MAJ6J2FRJKHAMR2R7EGAATC3",
+      "title": "Beyond prefill-decode: scaling open-weight multimodal LLMs with TEPD disaggregation",
+      "link": "https://blog.cloudflare.com/tepd-disaggregation/",
+      "source": "Cloudflare Blog",
+      "weight": 1,
+      "date": "2026-12-23T20:11:04.000Z",
+      "summary": "Standard prefill-decode disaggregation falls short for serving multimodal LLMs at scale. Here’s how we disaggregated the tokenizer and vision encoder to enable more efficient routing and greater throughput.",
+      "importance": "medium"
+    },
+    {
+      "id": "https://decrypt.co/?p=385031",
+      "title": "The Year in Bitcoin 2026: War and Cryptography Threats Scare Investors",
+      "link": "https://decrypt.co/385031/the-year-in-bitcoin-2026-war-and-cryptography-threats-scare-investors",
+      "source": "Decrypt",
+      "weight": 2,
+      "date": "2026-12-23T20:01:02.000Z",
+      "summary": "Bitcoin tumbled over the course of the year after war, rising rates, and AI-driven cryptography fears rattled investors.",
+      "importance": "important"
+    },
+    {
+      "id": "https://decrypt.co/?p=385634",
+      "title": "From Screen Price to Wallet: How a Tokenized Stock Swap Actually Works",
+      "link": "https://decrypt.co/385634/from-screen-price-to-wallet-how-a-tokenized-stock-swap-actually-works",
+      "source": "Decrypt",
+      "weight": 2,
+      "date": "2026-12-23T14:34:13.000Z",
+      "summary": "A tokenized stock's swap quote can differ from the share price on screen. Here's why—and how it works, from issuer to solver to wallet.",
+      "importance": "important"
+    },
     {
       "id": "https://decrypt.co/?p=385630",
       "title": "Morning Minute: Claude Calls Zcash 'Most Sophisticated Cryptography Ever'",
@@ -559,36 +599,6 @@
       "importance": "important"
     },
     {
-      "id": "https://decrypt.co/?p=385365",
-      "title": "Why Bitcoin's $40K Zone Is 'A Level to Watch Rather Than a Line to Defend'",
-      "link": "https://decrypt.co/385365/why-bitcoins-40k-zone-is-a-level-to-watch-rather-than-a-line-to-defend",
-      "source": "Decrypt",
-      "weight": 2,
-      "date": "2026-12-18T12:55:58.000Z",
-      "summary": "Large buyers are lining up below Bitcoin's recent lows, Glassnode said, and far fewer holders are dumping coins at a loss than two weeks ago.",
-      "importance": "important"
-    },
-    {
-      "id": "https://decrypt.co/?p=385362",
-      "title": "Bitcoin Developers Drop 'Tripwire' in Revised Quantum-Era Upgrade Plan Dubbed 'Waystone'",
-      "link": "https://decrypt.co/385362/bitcoin-developers-drop-tripwire-in-revised-quantum-era-upgrade-plan-dubbed-waystone",
-      "source": "Decrypt",
-      "weight": 2,
-      "date": "2026-12-18T11:40:30.000Z",
-      "summary": "Pieter Wuille said the revised proposal prioritizes easy adoption of stronger cryptography, after pushback on plans to disable it in future.",
-      "importance": "important"
-    },
-    {
-      "id": "https://decrypt.co/?p=385359",
-      "title": "Lutnick Expects Indictment 'Very Soon' for Alice Huang, Woman at Center of Nvidia Scandal",
-      "link": "https://decrypt.co/385359/lutnick-expects-indictment-very-soon-for-alice-huang-woman-at-center-of-nvidia-scandal",
-      "source": "Decrypt",
-      "weight": 2,
-      "date": "2026-12-18T10:31:02.000Z",
-      "summary": "The Commerce Secretary faced bipartisan anger at a Senate hearing on chip smuggling, as the attorney general distanced himself from it.",
-      "importance": "important"
-    },
-    {
       "id": "https://simonwillison.net/2026/Dec/18/hang-xu/",
       "title": "Quoting Hang Xu",
       "link": "https://simonwillison.net/2026/Dec/18/hang-xu/",
@@ -1086,16 +1096,6 @@
       "weight": 0,
       "date": "2026-12-03T16:30:44.000Z",
       "summary": "In this article, we’ll look at these types of processes in detail.",
-      "importance": "medium"
-    },
-    {
-      "id": "01M8XVW93E0KAJH0HTD8QVZM69",
-      "title": "Project Quantum Leap: Cloudflare will be fully post-quantum in 2027",
-      "link": "https://blog.cloudflare.com/project-quantum-leap/",
-      "source": "Cloudflare Blog",
-      "weight": 1,
-      "date": "2026-12-03T12:13:29.000Z",
-      "summary": "Cloudflare spent almost a decade helping push the industry to post-quantum cryptography. Now that AI-accelerated research has made the move to post-quantum even more urgent we’ve moved our deadline to be fully post-quantum from 2029 to 2027.",
       "importance": "medium"
     },
     {
