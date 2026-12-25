@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T05:26:50.694Z",
+  "generatedAt": "2026-12-25T13:26:02.486Z",
   "count": 290,
   "sources": [
     "Decrypt",
@@ -18,6 +18,16 @@
     "Chips and Cheese"
   ],
   "items": [
+    {
+      "id": "https://simonwillison.net/2026/Dec/25/building-datasette-plugins/",
+      "title": "How I build and release Datasette plugins (Datasette Advent Day 25)",
+      "link": "https://simonwillison.net/2026/Dec/25/building-datasette-plugins/",
+      "source": "Simon Willison",
+      "weight": 1,
+      "date": "2026-12-25T11:31:54.000Z",
+      "summary": "How I build and release Datasette plugins (Datasette Advent Day 25) My full process for building and shipping a new Datasette plugin, using the datasette-plugin cookiecutter template , GitHub Actions, and a little bit of help from Claude Code. The plugin built in the video is datasette-sparklines , which turns JSON arrays of numbers into little inline charts. It's on PyPI and you can try it in Dat",
+      "importance": "important"
+    },
     {
       "id": "https://simonwillison.net/2026/Dec/24/dbshare-town/",
       "title": "Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24)",
@@ -756,16 +766,6 @@
       "weight": 1,
       "date": "2026-12-16T17:06:32.000Z",
       "summary": "Agentic AI Foundation VP Angie Jones explains why roughly 95% AI adoption barely moved shipping speed at Block, and how engineers can build, test, and secure agents of their own.",
-      "importance": "medium"
-    },
-    {
-      "id": "https://simonwillison.net/2026/Dec/16/sighting-420517649/",
-      "title": "California Brown Pelican",
-      "link": "https://simonwillison.net/2026/Dec/16/sighting-420517649/",
-      "source": "Simon Willison",
-      "weight": 1,
-      "date": "2026-12-16T16:35:00.000Z",
-      "summary": "California Brown Pelican, in Pillar Point Harbor, CA, US It's bad news that we still have these glorious pelicans on our local beaches at this time of year. Ocean conditions mean food is scarce, and these birds should have returned to the south end of their range for breeding season. International Bird Rescue wrote about this in A Tough Winter for Brown Pelicans Amid an Already Difficult Year for ",
       "importance": "medium"
     },
     {
