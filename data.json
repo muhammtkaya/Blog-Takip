@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-24T22:39:10.302Z",
-  "count": 280,
+  "generatedAt": "2026-12-25T05:26:50.694Z",
+  "count": 290,
   "sources": [
     "Decrypt",
     "Dan Luu",
@@ -18,6 +18,16 @@
     "Chips and Cheese"
   ],
   "items": [
+    {
+      "id": "https://simonwillison.net/2026/Dec/24/dbshare-town/",
+      "title": "Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24)",
+      "link": "https://simonwillison.net/2026/Dec/24/dbshare-town/",
+      "source": "Simon Willison",
+      "weight": 1,
+      "date": "2026-12-24T22:58:15.000Z",
+      "summary": "Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24) dbshare.town is Alex Garcia's project that supports publishing SQLite databases using the AT Protocol that backs Bluesky. In today's Datasette Advent video Alex shows how it works, its integration with Datasette Lite, and how using AT Protocol means Alex doesn't have to host any of the shared files himself despite opera",
+      "importance": "medium"
+    },
     {
       "id": "https://decrypt.co/?p=385403",
       "title": "The Best AI Large Language Models of 2026",
@@ -797,16 +807,6 @@
       "date": "2026-12-16T14:00:00.000Z",
       "summary": "About one in three crawler requests fetches something the crawler already has. Here's what we measured, why it happens, and what would help crawlers come back only when something has changed.",
       "importance": "medium"
-    },
-    {
-      "id": "https://simonwillison.net/2026/Dec/16/datasette/",
-      "title": "datasette 1.0a49",
-      "link": "https://simonwillison.net/2026/Dec/16/datasette/",
-      "source": "Simon Willison",
-      "weight": 1,
-      "date": "2026-12-16T05:30:37.000Z",
-      "summary": "Release: datasette 1.0a49 I covered the biggest feature in this release in this advent video a couple of days ago: column extraction, allowing you to select one or more columns in a table and extract them out to another table, referenced by a foreign key. The release also features a new API explorer - try that out here - as well as an improved system for tracking and then debugging permission chec",
-      "importance": "important"
     },
     {
       "id": "https://newsletter.pragmaticengineer.com/p/exact-deepdive",
@@ -2059,6 +2059,16 @@
       "importance": "medium"
     },
     {
+      "id": "http://www.brendangregg.com/blog//2026-02-07/why-i-joined-openai.html",
+      "title": "Why I joined OpenAI",
+      "link": "http://www.brendangregg.com/blog//2026-02-07/why-i-joined-openai.html",
+      "source": "Brendan Gregg",
+      "weight": 0,
+      "date": "2026-02-06T13:00:00.000Z",
+      "summary": "The staggering and fast-growing cost of AI datacenters is a call for performance engineering like no other in history; it's not just about saving costs – it's about saving the planet. I have joined OpenAI to work on this challenge directly, with an initial focus on ChatGPT performance. The scale is extreme and the growth is mind-boggling. As a leader in datacenter performance, I've realized that p",
+      "importance": "important"
+    },
+    {
       "id": "http://antirez.com/news/159",
       "title": "Automatic programming",
       "link": "\nhttp://antirez.com/news/159\n",
@@ -2129,6 +2139,36 @@
       "importance": "medium"
     },
     {
+      "id": "http://www.brendangregg.com/blog//2025-12-05/leaving-intel.html",
+      "title": "Leaving Intel",
+      "link": "http://www.brendangregg.com/blog//2025-12-05/leaving-intel.html",
+      "source": "Brendan Gregg",
+      "weight": 0,
+      "date": "2025-12-04T13:00:00.000Z",
+      "summary": "InnovatiON 2022 AI Flame Graphs GPU Flame Scope Harshad Sane SREcon APAC Cloud strategy Last day I've resigned from Intel and accepted a new opportunity. If you are an Intel employee, you might have seen my fairly long email that summarized what I did in my 3.5 years. Much of this is public: AI flame graphs and released them as open source GPU subsecond-offset heatmap Worked with Linux distros to ",
+      "importance": "important"
+    },
+    {
+      "id": "http://www.brendangregg.com/blog//2025-11-28/ai-virtual-brendans.html",
+      "title": "On \"AI Brendans\" or \"Virtual Brendans\"",
+      "link": "http://www.brendangregg.com/blog//2025-11-28/ai-virtual-brendans.html",
+      "source": "Brendan Gregg",
+      "weight": 0,
+      "date": "2025-11-27T13:00:00.000Z",
+      "summary": "There are now multiple AI performance engineering agents that use or are trained on my work. Some are helper agents that interpret flame graphs or eBPF metrics, sometimes privately called AI Brendan; others have trained on my work to create a virtual Brendan that claims it can tune everything just like the real thing. These virtual Brendans sound like my brain has been uploaded to the cloud by som",
+      "importance": "medium"
+    },
+    {
+      "id": "http://www.brendangregg.com/blog//2025-11-22/intel-is-listening.html",
+      "title": "Intel is listening, don't waste your shot",
+      "link": "http://www.brendangregg.com/blog//2025-11-22/intel-is-listening.html",
+      "source": "Brendan Gregg",
+      "weight": 0,
+      "date": "2025-11-21T13:00:00.000Z",
+      "summary": "Intel's new CEO, Lip-Bu Tan, has made listening to customers a top priority, saying at Intel Vision earlier this year: \"Please be brutally honest with us. This is what I expect of you this week, and I believe harsh feedback is most valuable.\" I'd been in regular meetings with Intel for several years before I joined, and I had been giving them technical direction on various projects, including at t",
+      "importance": "medium"
+    },
+    {
       "id": "http://brooker.co.za/blog/2025/11/20/what-now",
       "title": "What Now? Handling Errors in Large Systems",
       "link": "http://brooker.co.za/blog/2025/11/20/what-now.html",
@@ -2146,6 +2186,16 @@
       "weight": 0,
       "date": "2025-11-18T00:00:00.000Z",
       "summary": "Why Strong Consistency? Eventual consistency makes your life harder. When I started at AWS in 2008, we ran the EC2 control plane on a tree of MySQL databases: a primary to handle writes, a secondary to take over from the primary, a handful of read replicas to scale reads, and some extra replicas for doing latency-insensitive reporting stuff. All of thing was linked together with MySQL’s statement-",
+      "importance": "medium"
+    },
+    {
+      "id": "http://www.brendangregg.com/blog//2025-11-17/third-stage-engineering.html",
+      "title": "Third Stage Engineering",
+      "link": "http://www.brendangregg.com/blog//2025-11-17/third-stage-engineering.html",
+      "source": "Brendan Gregg",
+      "weight": 0,
+      "date": "2025-11-16T13:00:00.000Z",
+      "summary": "The real performance of any computer hardware in production is the result of the hardware, software, and tuning; the investment and sequence of these efforts can be pictured as a three-stage rocket: I recently presented this embarrassingly simple diagram to Intel's executive leadership, and at the time realized the value of sharing it publicly. The Internet is awash with comparisons about Intel (a",
       "importance": "medium"
     },
     {
@@ -2279,6 +2329,16 @@
       "importance": "medium"
     },
     {
+      "id": "http://www.brendangregg.com/blog//2025-08-04/when-to-hire-a-computer-performance-engineering-team-2025-part1.html",
+      "title": "When to Hire a Computer Performance Engineering Team (2025) part 1 of 2",
+      "link": "http://www.brendangregg.com/blog//2025-08-04/when-to-hire-a-computer-performance-engineering-team-2025-part1.html",
+      "source": "Brendan Gregg",
+      "weight": 0,
+      "date": "2025-08-03T14:00:00.000Z",
+      "summary": "As a leader in computer performance I've been asked by companies about how (and why) to form a performance engineering team, and as this is broadly useful I'll share my advice here. Large tech companies in the US hire performance engineers (under that or other titles) to ensure that infrastructure costs and service latency don't grow too high, and that their service is reliable under peak load. A ",
+      "importance": "medium"
+    },
+    {
       "id": "https://semianalysis.com/?p=150443173",
       "title": "Robotics Levels of Autonomy",
       "link": "https://semianalysis.com/2025/07/30/robotics-levels-of-autonomy/",
@@ -2329,6 +2389,16 @@
       "importance": "medium"
     },
     {
+      "id": "http://www.brendangregg.com/blog//2025-05-22/3-years-of-extremely-remote-work.html",
+      "title": "3 Years of Extremely Remote Work",
+      "link": "http://www.brendangregg.com/blog//2025-05-22/3-years-of-extremely-remote-work.html",
+      "source": "Brendan Gregg",
+      "weight": 0,
+      "date": "2025-05-21T14:00:00.000Z",
+      "summary": "In the last 3 years I've attended 77 meetings that began between 1am and 6am, roughly once every two weeks, followed by my usual 7am start, Monday to Saturday. I'm working remotely from Australia for a US firm (Intel) who does not have a local office here. I'm not complaining. I work weird hours, but I don't think I work too many. I'm writing this post because there are some misconceptions and ass",
+      "importance": "medium"
+    },
+    {
       "id": "http://antirez.com/news/152",
       "title": "What I learned during the license switch",
       "link": "\nhttp://antirez.com/news/152\n",
@@ -2346,6 +2416,16 @@
       "weight": 0,
       "date": "2025-05-01T15:55:50.000Z",
       "summary": "Five months ago, I rejoined Redis and quickly started to talk with my colleagues about a possible switch to the AGPL license, only to discover that there was already an ongoing discussion, a very old one, too. Many people, within the company, had the feeling that the AGPL was a better pick than SSPL, and while eventually Redis switched to the SSPL license, the internal discussion continued. I trie",
+      "importance": "medium"
+    },
+    {
+      "id": "http://www.brendangregg.com/blog//2025-05-01/doom-gpu-flame-graphs.html",
+      "title": "Doom GPU Flame Graphs",
+      "link": "http://www.brendangregg.com/blog//2025-05-01/doom-gpu-flame-graphs.html",
+      "source": "Brendan Gregg",
+      "weight": 0,
+      "date": "2025-04-30T14:00:00.000Z",
+      "summary": "AI Flame Graphs are now open source and include Intel Battlemage GPU support, which means it can also generate full-stack GPU flame graphs for providing new insights into gaming performance, especially when coupled with FlameScope (an older open source project of mine). Here's an example of GZDoom, and I'll start with flame scopes for both CPU and GPU utilization, with details annotated: (Here are",
       "importance": "medium"
     },
     {
@@ -2479,6 +2559,16 @@
       "importance": "small"
     },
     {
+      "id": "http://www.brendangregg.com/blog//2024-10-29/ai-flame-graphs.html",
+      "title": "AI Flame Graphs",
+      "link": "http://www.brendangregg.com/blog//2024-10-29/ai-flame-graphs.html",
+      "source": "Brendan Gregg",
+      "weight": 0,
+      "date": "2024-10-28T13:00:00.000Z",
+      "summary": "Imagine halving the resource costs of AI and what that could mean for the planet and the industry -- based on extreme estimates such savings could reduce the total US power usage by over 10% by 20301. At Intel we've been creating a new analyzer tool to help reduce AI costs called AI Flame Graphs: a visualization that shows an AI accelerator or GPU hardware profile along with the full software stac",
+      "importance": "medium"
+    },
+    {
       "id": "https://danluu.com/ballmer/",
       "title": "Steve Ballmer was an underrated CEO",
       "link": "https://danluu.com/ballmer/",
@@ -2517,6 +2607,16 @@
       "date": "2024-08-11T00:00:00.000Z",
       "summary": "About eight years ago, I was playing a game of Codenames where the game state was such that our team would almost certainly lose if we didn't correctly guess all of our remaining words on our turn. From the given clue, we were unable to do this. Although the game is meant to be a word guessing game based on word clues, a teammate suggested that, based on the physical layout of the words that had b",
       "importance": "medium"
+    },
+    {
+      "id": "http://www.brendangregg.com/blog//2024-07-22/no-more-blue-fridays.html",
+      "title": "No More Blue Fridays",
+      "link": "http://www.brendangregg.com/blog//2024-07-22/no-more-blue-fridays.html",
+      "source": "Brendan Gregg",
+      "weight": 0,
+      "date": "2024-07-21T14:00:00.000Z",
+      "summary": "In the future, computers will not crash due to bad software updates, even those updates that involve kernel code. In the future, these updates will push eBPF code. Friday July 19th provided an unprecedented example of the inherent dangers of kernel programming, and has been called the largest outage in the history of information technology. Windows computers around the world encountered blue-scree",
+      "importance": "important"
     },
     {
       "id": "https://www.asianometry.com/p/whats-next-for-asml",
