@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T12:44:00.098Z",
+  "generatedAt": "2026-12-26T21:36:03.151Z",
   "count": 290,
   "sources": [
     "Decrypt",
@@ -18,6 +18,26 @@
     "Chips and Cheese"
   ],
   "items": [
+    {
+      "id": "https://decrypt.co/?p=385553",
+      "title": "The Year in XRP 2026: Ripple Becomes a Bank as XRP Breaks Below $1",
+      "link": "https://decrypt.co/385553/year-xrp-2026-ripple-becomes-bank-xrp-breaks-below",
+      "source": "Decrypt",
+      "weight": 2,
+      "date": "2026-12-26T17:01:03.000Z",
+      "summary": "Ripple won a federal bank charter, a Moody's rating and Robinhood's business. XRP holders got a 79% drawdown.",
+      "importance": "important"
+    },
+    {
+      "id": "https://decrypt.co/?p=385526",
+      "title": "Every AI Tool You Need in 2027",
+      "link": "https://decrypt.co/385526/every-ai-tool-you-need-2027",
+      "source": "Decrypt",
+      "weight": 2,
+      "date": "2026-12-26T15:01:03.000Z",
+      "summary": "From autonomous agents that learn your habits to software that runs AI models without an internet connection, these five tools could change how you work, create, and learn in 2027.",
+      "importance": "important"
+    },
     {
       "id": "https://simonwillison.net/2026/Dec/26/sholto-douglas/",
       "title": "Quoting Sholto Douglas, Anthropic",
@@ -76,6 +96,16 @@
       "weight": 1,
       "date": "2026-12-25T11:31:54.000Z",
       "summary": "How I build and release Datasette plugins (Datasette Advent Day 25) My full process for building and shipping a new Datasette plugin, using the datasette-plugin cookiecutter template , GitHub Actions, and a little bit of help from Claude Code. The plugin built in the video is datasette-sparklines , which turns JSON arrays of numbers into little inline charts. It's on PyPI and you can try it in Dat",
+      "importance": "important"
+    },
+    {
+      "id": "https://simonwillison.net/2026/Dec/25/datasette-sparklines/",
+      "title": "datasette-sparklines 0.1",
+      "link": "https://simonwillison.net/2026/Dec/25/datasette-sparklines/",
+      "source": "Simon Willison",
+      "weight": 1,
+      "date": "2026-12-25T08:57:27.000Z",
+      "summary": "Release: datasette-sparklines 0.1 The plugin I built while recording this video . Tags: datasette",
       "importance": "important"
     },
     {
@@ -539,16 +569,6 @@
       "importance": "important"
     },
     {
-      "id": "https://decrypt.co/?p=385402",
-      "title": "North Korea Can Drain a Crypto Exchange in Minutes. Cashing Out Still Takes Months",
-      "link": "https://decrypt.co/385402/north-korea-drain-crypto-exchange-minutes-cashing-takes-months",
-      "source": "Decrypt",
-      "weight": 2,
-      "date": "2026-12-20T15:01:04.000Z",
-      "summary": "Chainalysis says North Korea now moves stolen stablecoins in minutes using cross-chain bridges, mixers and automation—but faster freezes locked up a record share of October's Binance haul.",
-      "importance": "important"
-    },
-    {
       "id": "https://chipsandcheese.com/p/amds-venice-soc-navigating-the-data",
       "title": "AMD’s Venice SoC: Navigating the Data Canals",
       "link": "https://chipsandcheese.com/p/amds-venice-soc-navigating-the-data",
@@ -587,16 +607,6 @@
       "date": "2026-12-19T16:31:17.000Z",
       "summary": "Every top AI lab now offers a family of models, and most of them go beyond text.",
       "importance": "medium"
-    },
-    {
-      "id": "https://decrypt.co/?p=385513",
-      "title": "Base and Arbitrum Race to Quantum-Proof Your Crypto Wallet by 2027",
-      "link": "https://decrypt.co/385513/base-arbitrum-quantum-proof-crypto-wallets-2027",
-      "source": "Decrypt",
-      "weight": 2,
-      "date": "2026-12-19T15:01:03.000Z",
-      "summary": "Ethereum scaling networks Base and Arbitrum are pushing for quantum-resistant upgrades. Here's how the networks are approaching it.",
-      "importance": "important"
     },
     {
       "id": "https://simonwillison.net/2026/Dec/18/search-open-data-portals/",
@@ -746,16 +756,6 @@
       "weight": 1,
       "date": "2026-12-17T00:42:42.000Z",
       "summary": "Release: re2-pyodide v1.1.20261208 Google's re2 library provides a fast and safe regular expression implementation, designed to handle regular expressions from untrusted sources (user-provided expressions, for example) without risk of catastrophic performance edge-cases. It's published as wheels on PyPI for almost every platform, but was missing the Emscripten/Pyodide/WebAssembly build. I shipped ",
-      "importance": "important"
-    },
-    {
-      "id": "https://simonwillison.net/2026/Dec/16/datasette-enrichments/",
-      "title": "Datasette Enrichments (Datasette Advent Day 16)",
-      "link": "https://simonwillison.net/2026/Dec/16/datasette-enrichments/",
-      "source": "Simon Willison",
-      "weight": 1,
-      "date": "2026-12-16T23:54:15.000Z",
-      "summary": "Datasette Enrichments (Datasette Advent Day 16) Datasette Enrichments provides a way to apply row-by-row transformations to a table, for things like Geocoding or extracting data using regular expressions. The latest release adds support for Datasette Agent, so your agent can now suggest and configure enrichments for you to run against your data. Tags: youtube , datasette , enrichments , datasette-",
       "importance": "important"
     },
     {
