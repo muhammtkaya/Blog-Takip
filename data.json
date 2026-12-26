@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T22:39:19.977Z",
+  "generatedAt": "2026-12-26T05:23:01.236Z",
   "count": 290,
   "sources": [
     "Decrypt",
@@ -18,6 +18,16 @@
     "Chips and Cheese"
   ],
   "items": [
+    {
+      "id": "https://simonwillison.net/2026/Dec/26/sholto-douglas/",
+      "title": "Quoting Sholto Douglas, Anthropic",
+      "link": "https://simonwillison.net/2026/Dec/26/sholto-douglas/",
+      "source": "Simon Willison",
+      "weight": 1,
+      "date": "2026-12-26T05:10:47.000Z",
+      "summary": "5.6 is spiky - it is the smartest model available, but it is also too paranoid about rules, laws and guardrails. This obsession is the single greatest thing holding back our internal productivity (see pic 2 ) - we are making progress, but haven't fixed the issue yet. To get the most out of it, you need to regularly clean out the rules it makes for itself, and get it to check that it isn't over-com",
+      "importance": "medium"
+    },
     {
       "id": "https://decrypt.co/?p=385405",
       "title": "The 10 Most-Hyped Crypto Projects of 2026",
@@ -746,16 +756,6 @@
       "weight": 1,
       "date": "2026-12-16T23:54:15.000Z",
       "summary": "Datasette Enrichments (Datasette Advent Day 16) Datasette Enrichments provides a way to apply row-by-row transformations to a table, for things like Geocoding or extracting data using regular expressions. The latest release adds support for Datasette Agent, so your agent can now suggest and configure enrichments for you to run against your data. Tags: youtube , datasette , enrichments , datasette-",
-      "importance": "important"
-    },
-    {
-      "id": "https://simonwillison.net/2026/Dec/16/datasette-enrichments/",
-      "title": "datasette-enrichments 0.7a0",
-      "link": "https://simonwillison.net/2026/Dec/16/datasette-enrichments/",
-      "source": "Simon Willison",
-      "weight": 1,
-      "date": "2026-12-16T22:37:40.000Z",
-      "summary": "Release: datasette-enrichments 0.7a0 Datasette Enrichments provides a platform for enriching tables in Datasette - by performing actions that work against every row in a table or filtered table, such as geocoding. This new release of the base plugin upgrades enrichments for Datasette's new design, in particular by moving the enrichments interface into a modal dialog similar to how insert/update an",
       "importance": "important"
     },
     {
