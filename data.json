@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T05:09:43.428Z",
+  "generatedAt": "2026-12-27T12:55:29.181Z",
   "count": 290,
   "sources": [
     "Decrypt",
@@ -18,6 +18,36 @@
     "Chips and Cheese"
   ],
   "items": [
+    {
+      "id": "https://simonwillison.net/2026/Dec/27/git-repos-static/",
+      "title": "Publishing Git repos with a static site generator",
+      "link": "https://simonwillison.net/2026/Dec/27/git-repos-static/",
+      "source": "Simon Willison",
+      "weight": 1,
+      "date": "2026-12-27T12:25:25.000Z",
+      "summary": "Publishing Git repos with a static site generator Lovely piece of work by Alex Chan, who migrated their public projects from GitHub to their own static hosting by taking advantage of Git's \" dumb protocol \", which supports serving a read-only copy of a repository using static file served over HTTP. Via Lobste.rs Tags: git , open-source",
+      "importance": "medium"
+    },
+    {
+      "id": "https://simonwillison.net/2026/Dec/27/endings-and-beginnings/",
+      "title": "Endings and Beginnings",
+      "link": "https://simonwillison.net/2026/Dec/27/endings-and-beginnings/",
+      "source": "Simon Willison",
+      "weight": 1,
+      "date": "2026-12-27T11:54:04.000Z",
+      "summary": "Endings and Beginnings Armin Ronacher's end-of-year review of the current state of agentic engineering and what needs to come next. There's a lot to think about in this one. I share Armin's concern that the people who have opted out of this new world are the people who's voices and experience are most needed to help guide us all in the right direction: Many of the people I worked with, learned fro",
+      "importance": "medium"
+    },
+    {
+      "id": "https://simonwillison.net/2026/Dec/27/hn-51072289/",
+      "title": "You Can't Force People to Fix Things: An Interview with Colin Percival",
+      "link": "https://simonwillison.net/2026/Dec/27/hn-51072289/",
+      "source": "Simon Willison",
+      "weight": 1,
+      "date": "2026-12-27T10:05:56.000Z",
+      "summary": "My comment on You Can&#x27;t Force People to Fix Things: An Interview with Colin Percival &mdash; Hacker News. Since I started leaning hard into coding agents, I have noticed that my tolerance for technical debt has gone WAY down. It used to be that taking on technical debt was a development time trade off: the whole point of accumulating it was for a short term advantage in exchange for paying it",
+      "importance": "medium"
+    },
     {
       "id": "https://decrypt.co/?p=385553",
       "title": "The Year in XRP 2026: Ripple Becomes a Bank as XRP Breaks Below $1",
@@ -709,16 +739,6 @@
       "importance": "important"
     },
     {
-      "id": "https://simonwillison.net/2026/Dec/17/datasette-paper/",
-      "title": "Datasette Paper, collaborative markdown documents inside of Datasette (Datasette Advent Day 17)",
-      "link": "https://simonwillison.net/2026/Dec/17/datasette-paper/",
-      "source": "Simon Willison",
-      "weight": 1,
-      "date": "2026-12-17T21:14:21.000Z",
-      "summary": "Datasette Paper, collaborative markdown documents inside of Datasette (Datasette Advent Day 17) Today's Datasette Advent video is the first by a guest presenter: frequent collaborator Alex Garcia demonstrates his collaborative document editing plugin for Datasette, Datasette Paper . This is a really neat plugin! You can edit markdown documents (with multiple authors active at the same time), and y",
-      "importance": "medium"
-    },
-    {
       "id": "https://newsletter.pragmaticengineer.com/p/the-pulse-why-did-outlook-email-go",
       "title": "The Pulse: Why did Outlook Email go down for 24 hours?",
       "link": "https://newsletter.pragmaticengineer.com/p/the-pulse-why-did-outlook-email-go",
@@ -737,26 +757,6 @@
       "date": "2026-12-17T16:30:41.000Z",
       "summary": "In this article, we’re going to look at these patterns in more detail.",
       "importance": "medium"
-    },
-    {
-      "id": "https://simonwillison.net/2026/Dec/17/datasette-enrichments-re2/",
-      "title": "datasette-enrichments-re2 0.2a0",
-      "link": "https://simonwillison.net/2026/Dec/17/datasette-enrichments-re2/",
-      "source": "Simon Willison",
-      "weight": 1,
-      "date": "2026-12-17T01:02:01.000Z",
-      "summary": "Release: datasette-enrichments-re2 0.2a0 Enrichment plugin for running regular expression transformations against data stored in SQLite, using Google's re2 library. This version adds hints for Datasette Agent (see recent video ), a preview of the expected edits, and uses my new re2-pyodide library when running in Pyodide/WebAssembly, which means I can link to this demo of the plugin running in Dat",
-      "importance": "important"
-    },
-    {
-      "id": "https://simonwillison.net/2026/Dec/17/re2-pyodide/",
-      "title": "re2-pyodide v1.1.20261208",
-      "link": "https://simonwillison.net/2026/Dec/17/re2-pyodide/",
-      "source": "Simon Willison",
-      "weight": 1,
-      "date": "2026-12-17T00:42:42.000Z",
-      "summary": "Release: re2-pyodide v1.1.20261208 Google's re2 library provides a fast and safe regular expression implementation, designed to handle regular expressions from untrusted sources (user-provided expressions, for example) without risk of catastrophic performance edge-cases. It's published as wheels on PyPI for almost every platform, but was missing the Emscripten/Pyodide/WebAssembly build. I shipped ",
-      "importance": "important"
     },
     {
       "id": "https://newsletter.pragmaticengineer.com/p/building-ai-agents-with-angie-jones",
