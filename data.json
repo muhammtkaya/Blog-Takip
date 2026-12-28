@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T05:41:08.266Z",
+  "generatedAt": "2026-12-28T16:00:28.349Z",
   "count": 290,
   "sources": [
     "Decrypt",
@@ -18,6 +18,26 @@
     "Chips and Cheese"
   ],
   "items": [
+    {
+      "id": "https://decrypt.co/?p=385036",
+      "title": "The Year in Quantum Computing 2026: Forcing Crypto's Hand",
+      "link": "https://decrypt.co/385036/the-year-in-quantum-computing-2026-forcing-cryptos-hand",
+      "source": "Decrypt",
+      "weight": 2,
+      "date": "2026-12-28T15:01:03.000Z",
+      "summary": "In 2026, quantum computers got more reliable and estimates for cracking modern cryptography fell sharply, pushing crypto to prepare.",
+      "importance": "important"
+    },
+    {
+      "id": "https://decrypt.co/?p=385639",
+      "title": "The Year in Stablecoins 2026: Wall Street Moves In as Supply Shrinks",
+      "link": "https://decrypt.co/385639/the-year-in-stablecoins-2026-wall-street-moves-in-as-supply-shrinks",
+      "source": "Decrypt",
+      "weight": 2,
+      "date": "2026-12-28T12:01:03.000Z",
+      "summary": "Regulators finished most of the GENIUS Act rulebook and big banks lined up to issue coins, but stablecoin supply shrank over the year.",
+      "importance": "important"
+    },
     {
       "id": "https://decrypt.co/?p=385032",
       "title": "The Year in Gaming 2026: AI Changes the Game",
@@ -556,26 +576,6 @@
       "weight": 2,
       "date": "2026-12-21T13:35:36.000Z",
       "summary": "Adam Back ushered in a firestorm of speculation and concern after comments on X about Satoshi moving his coins. What happens if he's right?",
-      "importance": "important"
-    },
-    {
-      "id": "https://decrypt.co/?p=385569",
-      "title": "'An Orange Dot for Christmas': Strategy Triples Weekly Bitcoin Buy With $68.3M Purchase",
-      "link": "https://decrypt.co/385569/an-orange-dot-for-christmas-strategy-triples-weekly-bitcoin-buy-with-68-3m-purchase",
-      "source": "Decrypt",
-      "weight": 2,
-      "date": "2026-12-21T13:27:48.000Z",
-      "summary": "Michael Saylor's firm bought 1,500 BTC and spent $328 million buying back STRC preferred stock, funded by $630 million of MSTR sales.",
-      "importance": "important"
-    },
-    {
-      "id": "https://decrypt.co/?p=385559",
-      "title": "Senate Confirms Bipartisan SEC and CFTC Commissioners in Overnight Vote",
-      "link": "https://decrypt.co/385559/senate-confirms-bipartisan-sec-and-cftc-commissioners-in-overnight-vote",
-      "source": "Decrypt",
-      "weight": 2,
-      "date": "2026-12-21T12:48:18.000Z",
-      "summary": "Republicans Steven Levine and Nathan Anonick and Democrats Kristin Johnson and Matthew Rowland will join the crypto-focused regulators.",
       "importance": "important"
     },
     {
