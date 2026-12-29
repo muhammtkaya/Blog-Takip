@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T16:00:28.349Z",
+  "generatedAt": "2026-12-29T01:39:44.988Z",
   "count": 290,
   "sources": [
     "Decrypt",
@@ -18,6 +18,76 @@
     "Chips and Cheese"
   ],
   "items": [
+    {
+      "id": "https://decrypt.co/?p=385712",
+      "title": "Google Moves to Stop Gemini From Helping Users Break Encryption",
+      "link": "https://decrypt.co/385712/google-stop-gemini-helping-users-break-encryption",
+      "source": "Decrypt",
+      "weight": 2,
+      "date": "2026-12-28T22:12:01.000Z",
+      "summary": "Google says Gemini will still help developers secure their software and students study cryptography. It offered no test results showing how well its new models can tell those requests apart.",
+      "importance": "important"
+    },
+    {
+      "id": "https://decrypt.co/?p=385708",
+      "title": "China Takes First Step Toward Sweeping AI Law With New Safety and Liability Rules",
+      "link": "https://decrypt.co/385708/china-ai-law-safety-liability-rules",
+      "source": "Decrypt",
+      "weight": 2,
+      "date": "2026-12-28T20:29:52.000Z",
+      "summary": "China’s 81-article bill would set safety rules from development through deployment, leaving open how far developers’ responsibilities extend once someone overseas downloads and modifies a model like DeepSeek’s V4 Pro.",
+      "importance": "important"
+    },
+    {
+      "id": "https://decrypt.co/?p=385700",
+      "title": "Users Find 'Spyware' in Claude Desktop. Anthropic Calls It a Test",
+      "link": "https://decrypt.co/385700/claude-desktop-spyware-keystrokes-scan-pc-anthropic",
+      "source": "Decrypt",
+      "weight": 2,
+      "date": "2026-12-28T18:56:30.000Z",
+      "summary": "Claude Desktop could count keystrokes and mouse movements and check whether your antivirus was running. Anthropic says it switched off the “experiment” after developers uncovered the hidden Windows device checks.",
+      "importance": "important"
+    },
+    {
+      "id": "https://decrypt.co/?p=385682",
+      "title": "Trump Drops Bombs on Cuba, Bitcoin Drops Below $48,000",
+      "link": "https://decrypt.co/385682/trump-drops-bombs-cuba-bitcoin-drops-below",
+      "source": "Decrypt",
+      "weight": 2,
+      "date": "2026-12-28T17:50:47.000Z",
+      "summary": "Bitcoin is struggling to reclaim $50,000 as US airstrikes on Cuba and fresh restrictions on AI chip exports to China give investors more reasons to dump risky assets before year-end.",
+      "importance": "important"
+    },
+    {
+      "id": "https://decrypt.co/?p=385679",
+      "title": "Mt. Gox Wallets Move $1.66 Billion in Bitcoin, Nearly Emptying the Defunct Exchange's Stash",
+      "link": "https://decrypt.co/385679/mt-gox-wallets-move-billion-bitcoin-nearly-emptying-stash",
+      "source": "Decrypt",
+      "weight": 2,
+      "date": "2026-12-28T16:58:01.000Z",
+      "summary": "Mt. Gox-linked wallets sent about 34,358 BTC to new, unlabeled addresses late Sunday, according to Arkham, which would leave the estate with just 28.8 BTC if the coins have left its control.",
+      "importance": "important"
+    },
+    {
+      "id": "https://blog.bytebytego.com/p/how-metas-andromeda-evaluates-more",
+      "title": "How Meta’s Andromeda Evaluates More Than a Billion Ads per Second",
+      "link": "https://blog.bytebytego.com/p/how-metas-andromeda-evaluates-more",
+      "source": "ByteByteGo",
+      "weight": 0,
+      "date": "2026-12-28T16:30:59.000Z",
+      "summary": "In this article, we’re going to look at how they built Andromeda.",
+      "importance": "medium"
+    },
+    {
+      "id": "https://decrypt.co/?p=385676",
+      "title": "Michael Saylor’s Strategy Raises $300 Million, Buys Zero Bitcoin",
+      "link": "https://decrypt.co/385676/michael-saylor-strategy-raises-300-million-buys-zero-bitcoin",
+      "source": "Decrypt",
+      "weight": 2,
+      "date": "2026-12-28T16:22:15.000Z",
+      "summary": "The world's largest corporate Bitcoin holder raised $300 million selling common shares last week, spending most of the proceeds on preferred stock buybacks and keeping the rest in cash reserves.",
+      "importance": "important"
+    },
     {
       "id": "https://decrypt.co/?p=385036",
       "title": "The Year in Quantum Computing 2026: Forcing Crypto's Hand",
@@ -479,26 +549,6 @@
       "importance": "important"
     },
     {
-      "id": "https://decrypt.co/?p=385602",
-      "title": "Galaxy Digital Must Pay BitGo $100M for Scrapping $1.2B Crypto Merger, Judge Rules",
-      "link": "https://decrypt.co/385602/galaxy-must-pay-bitgo-100m-for-scrapping-1-2b-crypto-merger-judge-rules",
-      "source": "Decrypt",
-      "weight": 2,
-      "date": "2026-12-22T12:56:57.000Z",
-      "summary": "The court also found that Galaxy concealed an SEC enforcement letter from BitGo as the two companies renegotiated the terms of their deal.",
-      "importance": "important"
-    },
-    {
-      "id": "https://decrypt.co/?p=385599",
-      "title": "DOJ Seizes 48 Domains Behind 'PO Wealth Sharing' Crypto Ponzi Scheme",
-      "link": "https://decrypt.co/385599/doj-seizes-48-domains-behind-po-wealth-sharing-crypto-ponzi-scheme",
-      "source": "Decrypt",
-      "weight": 2,
-      "date": "2026-12-22T10:05:07.000Z",
-      "summary": "The Scam Center Strike Force said PO Wealth Sharing and Vantapeak charged 20% withdrawal fees and paid early investors with newer deposits.",
-      "importance": "important"
-    },
-    {
       "id": "https://simonwillison.net/2026/Dec/21/artificial-analysis/",
       "title": "Quoting Artificial Analysis",
       "link": "https://simonwillison.net/2026/Dec/21/artificial-analysis/",
@@ -529,36 +579,6 @@
       "importance": "medium"
     },
     {
-      "id": "https://decrypt.co/?p=385515",
-      "title": "Top 10 Best-Performing Crypto Assets of 2026",
-      "link": "https://decrypt.co/385515/top-10-best-performing-crypto-assets-2026",
-      "source": "Decrypt",
-      "weight": 2,
-      "date": "2026-12-21T19:01:03.000Z",
-      "summary": "Bitcoin lost nearly half its value and the median coin in our snapshot fell 65%, but a handful of tokens tied to buybacks, AI, and privacy still posted big gains.",
-      "importance": "important"
-    },
-    {
-      "id": "https://decrypt.co/?p=385280",
-      "title": "Decrypt’s Person of the Year 2026: Jensen Huang, the Man the AI Industry Can’t Afford to Lose",
-      "link": "https://decrypt.co/385280/decrypt-person-year-2026-nvidia-jensen-huang",
-      "source": "Decrypt",
-      "weight": 2,
-      "date": "2026-12-21T17:01:03.000Z",
-      "summary": "From powering the AI boom to rattling global markets with his resignation, Nvidia’s founder demonstrated in 2026 just how much of the technology industry depends on one man in a leather jacket.",
-      "importance": "important"
-    },
-    {
-      "id": "https://decrypt.co/?p=385574",
-      "title": "Tom Lee's Bitmine Hits 5% of Ethereum Supply With Latest ETH Purchase",
-      "link": "https://decrypt.co/385574/tom-lees-bitmine-hits-5-of-ethereum-supply-with-latest-eth-purchase",
-      "source": "Decrypt",
-      "weight": 2,
-      "date": "2026-12-21T14:28:41.000Z",
-      "summary": "Bitmine now holds 6.1 million ETH and has halted its regular buys, 17 months after launching its treasury strategy.",
-      "importance": "important"
-    },
-    {
       "id": "01MA5RQ1RCT3KFPADDZKRF1CH2",
       "title": "Introducing global rate limiting",
       "link": "https://blog.cloudflare.com/global-rate-limiting/",
@@ -567,16 +587,6 @@
       "date": "2026-12-21T14:00:00.000Z",
       "summary": "Cloudflare's new global rate limiting protects origin servers from highly distributed attacks. Learn how we built a tiered, push-based replication system to synchronize counters across our edge network without sacrificing performance.",
       "importance": "medium"
-    },
-    {
-      "id": "https://decrypt.co/?p=385562",
-      "title": "Morning Minute: Are Satoshi’s Bitcoin Preparing to Move?",
-      "link": "https://decrypt.co/385562/morning-minute-are-satoshis-bitcoin-preparing-to-move",
-      "source": "Decrypt",
-      "weight": 2,
-      "date": "2026-12-21T13:35:36.000Z",
-      "summary": "Adam Back ushered in a firestorm of speculation and concern after comments on X about Satoshi moving his coins. What happens if he's right?",
-      "importance": "important"
     },
     {
       "id": "https://simonwillison.net/2026/Dec/21/safehttpx-evaluation/",
@@ -1156,16 +1166,6 @@
       "weight": 1,
       "date": "2026-12-01T16:17:11.000Z",
       "summary": "Overview of seven key decisions that turned a finance company “AI-native” within two years. Could it be a blueprint for success in the AI era? Deepdive",
-      "importance": "medium"
-    },
-    {
-      "id": "https://blog.bytebytego.com/p/airbnbs-same-day-bug-fix-pipeline",
-      "title": "Airbnb’s Same-Day Bug Fix Pipeline for Prod LLMs",
-      "link": "https://blog.bytebytego.com/p/airbnbs-same-day-bug-fix-pipeline",
-      "source": "ByteByteGo",
-      "weight": 0,
-      "date": "2026-11-30T16:30:57.000Z",
-      "summary": "In this article, we’ll look at how the Airbnb engineering team built such a solution.",
       "importance": "medium"
     },
     {
