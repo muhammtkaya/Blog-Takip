@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T01:39:44.988Z",
+  "generatedAt": "2026-12-29T14:48:19.006Z",
   "count": 290,
   "sources": [
     "Decrypt",
@@ -18,6 +18,26 @@
     "Chips and Cheese"
   ],
   "items": [
+    {
+      "id": "https://decrypt.co/?p=384816",
+      "title": "The Year in Crypto Policy 2026: Clarity Act Stalls as Washington Braces for Change",
+      "link": "https://decrypt.co/384816/the-year-in-crypto-policy-2026-clarity-act-stalls-as-washington-braces-for-change",
+      "source": "Decrypt",
+      "weight": 2,
+      "date": "2026-12-29T12:01:46.000Z",
+      "summary": "Stablecoin rules took shape and regulators stepped in, but crypto's market structure bill stalled in the Senate before the midterms.",
+      "importance": "important"
+    },
+    {
+      "id": "https://decrypt.co/?p=385641",
+      "title": "Who Are Lazarus Group and TraderTraitor? Inside North Korea's Hacking Groups",
+      "link": "https://decrypt.co/resources/who-are-lazarus-group-and-tradertraitor-inside-north-koreas-hacking-groups",
+      "source": "Decrypt",
+      "weight": 2,
+      "date": "2026-12-29T12:01:04.000Z",
+      "summary": "Lazarus Group and TraderTraitor are names for the North Korean hackers behind crypto's biggest thefts. Here's who they are and how they work.",
+      "importance": "important"
+    },
     {
       "id": "https://decrypt.co/?p=385712",
       "title": "Google Moves to Stop Gemini From Helping Users Break Encryption",
@@ -527,26 +547,6 @@
       "date": "2026-12-22T15:35:03.000Z",
       "summary": "Building software factories, organizational change from the inside, & reflections from veteran software engineers – plus links to 36 more essays by hands-on software professionals",
       "importance": "small"
-    },
-    {
-      "id": "https://decrypt.co/?p=385608",
-      "title": "'Leverage Has Not Left the Market' as Bitcoin Holds Near $45K",
-      "link": "https://decrypt.co/385608/leverage-has-not-left-the-market-as-bitcoin-holds-near-45k",
-      "source": "Decrypt",
-      "weight": 2,
-      "date": "2026-12-22T15:18:13.000Z",
-      "summary": "Futures and options positions sit at record highs in coin terms, while most Bitcoin is now held at a loss, according to the analytics firm.",
-      "importance": "important"
-    },
-    {
-      "id": "https://decrypt.co/?p=385603",
-      "title": "Morning Minute: Tom Lee’s Bitmine Hits 5% of Ethereum—Now What?",
-      "link": "https://decrypt.co/385603/morning-minute-tom-lees-bitmine-hits-5-of-ethereum-now-what",
-      "source": "Decrypt",
-      "weight": 2,
-      "date": "2026-12-22T13:06:49.000Z",
-      "summary": "Tom Lee's Bitmine finally reached his goal of accumulating 5% of the ETH supply. So what is he focused on next?",
-      "importance": "important"
     },
     {
       "id": "https://simonwillison.net/2026/Dec/21/artificial-analysis/",
