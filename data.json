@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T13:56:06.480Z",
+  "generatedAt": "2026-12-30T23:27:18.617Z",
   "count": 290,
   "sources": [
     "Decrypt",
@@ -18,6 +18,76 @@
     "Chips and Cheese"
   ],
   "items": [
+    {
+      "id": "https://decrypt.co/?p=385846",
+      "title": "Meta’s AI Chief Apologizes After Leaked Audio Reveals What He Thinks of Human Workers",
+      "link": "https://decrypt.co/385846/meta-ai-chief-apologizes-leaked-audio-reveals",
+      "source": "Decrypt",
+      "weight": 2,
+      "date": "2026-12-30T20:56:52.000Z",
+      "summary": "Alexandr Wang called humans “so stupid” and described a future where AI replaces entrepreneurs and tech giants drain the economy. He says he was asked to be deliberately provocative",
+      "importance": "important"
+    },
+    {
+      "id": "https://decrypt.co/?p=385827",
+      "title": "An Anonymous GitHub User May Have Solved One of Math’s Biggest Problems With Claude",
+      "link": "https://decrypt.co/385827/anonymous-github-user-solved-math-biggest-problems-claude",
+      "source": "Decrypt",
+      "weight": 2,
+      "date": "2026-12-30T18:46:04.000Z",
+      "summary": "An MIT mathematician has already run eight checks on the mysterious submission, with six passing and none failing. Some clues point to Anthropic’s Claude having a hand in the proof.",
+      "importance": "important"
+    },
+    {
+      "id": "https://decrypt.co/?p=385814",
+      "title": "SpaceX Stock Sinks After Musk’s Engineers Get Caught Secretly Using Claude to Train Grok",
+      "link": "https://decrypt.co/385814/spacex-stock-sinks-musk-engineers-secretly-using-claude-train-grok",
+      "source": "Decrypt",
+      "weight": 2,
+      "date": "2026-12-30T17:46:32.000Z",
+      "summary": "SpaceX reportedly cut off employees’ access to Claude in November after Anthropic complained about how engineers were using its AI. Tesla staff lost access for a few days as well.",
+      "importance": "important"
+    },
+    {
+      "id": "https://decrypt.co/?p=385812",
+      "title": "21Shares Is Closing Its Dogecoin, Ethereum and Solana ETFs",
+      "link": "https://decrypt.co/385812/21shares-closing-dogecoin-ethereum-solana-etfs",
+      "source": "Decrypt",
+      "weight": 2,
+      "date": "2026-12-30T17:01:02.000Z",
+      "summary": "The Swiss issuer will liquidate its Dogecoin (TDOG), Ethereum Staking (TETH) and Solana Staking (TSOL) funds by early February, less than a year after launching them to muted demand.",
+      "importance": "important"
+    },
+    {
+      "id": "https://decrypt.co/?p=385809",
+      "title": "Coinbase Confirms Christmas Day Hack Cost It $87.5 Million, Blames It on Solana Deposit Bug in Its Software",
+      "link": "https://decrypt.co/385809/coinbase-hack-cost-87-5-million-solana-bug",
+      "source": "Decrypt",
+      "weight": 2,
+      "date": "2026-12-30T16:36:58.000Z",
+      "summary": "An attacker exploited a bug in the company's Solana deposit software to withdraw the funds, Coinbase says.",
+      "importance": "important"
+    },
+    {
+      "id": "https://blog.bytebytego.com/p/how-doordash-uses-a-transformer-to",
+      "title": "How DoorDash Uses a Transformer to Decide Which Stores We See First",
+      "link": "https://blog.bytebytego.com/p/how-doordash-uses-a-transformer-to",
+      "source": "ByteByteGo",
+      "weight": 0,
+      "date": "2026-12-30T16:31:00.000Z",
+      "summary": "In this article, we’re going to look at how DoorDash developed its first Transformer for homepage store ranking.",
+      "importance": "medium"
+    },
+    {
+      "id": "https://newsletter.pragmaticengineer.com/p/creating-your-own-luck-in-the-tech",
+      "title": "Creating your own luck in the tech industry with swyx",
+      "link": "https://newsletter.pragmaticengineer.com/p/creating-your-own-luck-in-the-tech",
+      "source": "Pragmatic Engineer",
+      "weight": 1,
+      "date": "2026-12-30T16:11:37.000Z",
+      "summary": "Shawn “swyx” Wang shares how learning in public helped him break into software engineering at 30, why he bet early on AI engineering, and what he learned from passing up opportunities at Anthropic and Vercel.",
+      "importance": "medium"
+    },
     {
       "id": "https://simonwillison.net/2026/Dec/30/helen-toner/",
       "title": "Quoting Helen Toner",
@@ -419,16 +489,6 @@
       "importance": "medium"
     },
     {
-      "id": "https://decrypt.co/?p=385403",
-      "title": "The Best AI Large Language Models of 2026",
-      "link": "https://decrypt.co/385403/best-ai-large-language-models-2026",
-      "source": "Decrypt",
-      "weight": 2,
-      "date": "2026-12-24T18:01:03.000Z",
-      "summary": "From building apps with natural language to writing fiction and running autonomous agents, these are our favorite AI models of 2026, including affordable and uncensored alternatives to the industry giants.",
-      "importance": "important"
-    },
-    {
       "id": "https://blog.bytebytego.com/p/the-different-database-shapes-and",
       "title": "The Different Database Shapes and Why They Exist",
       "link": "https://blog.bytebytego.com/p/the-different-database-shapes-and",
@@ -437,26 +497,6 @@
       "date": "2026-12-24T16:30:54.000Z",
       "summary": "In this article, we’re going to look at how different types of databases handle this type of problem.",
       "importance": "medium"
-    },
-    {
-      "id": "https://decrypt.co/?p=385282",
-      "title": "Decrypt's Top 10 WTF Moments in Crypto and Tech 2026",
-      "link": "https://decrypt.co/385282/top-10-wtf-moments-crypto-tech-2026",
-      "source": "Decrypt",
-      "weight": 2,
-      "date": "2026-12-24T16:01:02.000Z",
-      "summary": "From an international affair scandal that shook Wall Street to AI agents finding religion and a $43 billion Bitcoin giveaway, 2026 was anything but a normal year in tech.",
-      "importance": "important"
-    },
-    {
-      "id": "https://decrypt.co/?p=385516",
-      "title": "The Year in Solana 2026: Faster Than Ever, Despite a Brutal Market",
-      "link": "https://decrypt.co/385516/year-in-solana-2026-faster-than-ever-brutal-market",
-      "source": "Decrypt",
-      "weight": 2,
-      "date": "2026-12-24T14:01:03.000Z",
-      "summary": "Solana shipped the biggest upgrade in its history and won over Western Union, but SOL couldn't escape the market's slide.",
-      "importance": "important"
     },
     {
       "id": "https://simonwillison.net/2026/Dec/23/datasette-edit/",
@@ -469,16 +509,6 @@
       "importance": "medium"
     },
     {
-      "id": "https://decrypt.co/?p=385622",
-      "title": "The Year in Ethereum 2026: A Smaller 'Ship of Theseus' Races Quantum and AI Threats",
-      "link": "https://decrypt.co/385622/the-year-in-ethereum-2026-a-smaller-ship-of-theseus-races-quantum-and-ai-threats",
-      "source": "Decrypt",
-      "weight": 2,
-      "date": "2026-12-23T21:01:03.000Z",
-      "summary": "Ethereum's developers spent 2026 planning to rebuild almost the entire protocol, as quantum computing and AI jumped up the threat list.",
-      "importance": "important"
-    },
-    {
       "id": "01MAJ6J2FRJKHAMR2R7EGAATC3",
       "title": "Beyond prefill-decode: scaling open-weight multimodal LLMs with TEPD disaggregation",
       "link": "https://blog.cloudflare.com/tepd-disaggregation/",
@@ -487,16 +517,6 @@
       "date": "2026-12-23T20:11:04.000Z",
       "summary": "Standard prefill-decode disaggregation falls short for serving multimodal LLMs at scale. Here’s how we disaggregated the tokenizer and vision encoder to enable more efficient routing and greater throughput.",
       "importance": "medium"
-    },
-    {
-      "id": "https://decrypt.co/?p=385031",
-      "title": "The Year in Bitcoin 2026: War and Cryptography Threats Scare Investors",
-      "link": "https://decrypt.co/385031/the-year-in-bitcoin-2026-war-and-cryptography-threats-scare-investors",
-      "source": "Decrypt",
-      "weight": 2,
-      "date": "2026-12-23T20:01:02.000Z",
-      "summary": "Bitcoin tumbled over the course of the year after war, rising rates, and AI-driven cryptography fears rattled investors.",
-      "importance": "important"
     },
     {
       "id": "https://newsletter.pragmaticengineer.com/p/the-pragmatic-engineer-in-2026",
@@ -1169,16 +1189,6 @@
       "importance": "medium"
     },
     {
-      "id": "https://blog.bytebytego.com/p/how-pinterest-built-llm-powered-search",
-      "title": "How Pinterest Built LLM-Powered Search in 20 Languages With Minimal Training",
-      "link": "https://blog.bytebytego.com/p/how-pinterest-built-llm-powered-search",
-      "source": "ByteByteGo",
-      "weight": 0,
-      "date": "2026-12-01T16:30:38.000Z",
-      "summary": "In this article, we’ll try to understand the design behind this approach.",
-      "importance": "medium"
-    },
-    {
       "id": "https://newsletter.pragmaticengineer.com/p/inside-ramps-ai-transformation",
       "title": "Inside Ramp's AI Transformation",
       "link": "https://newsletter.pragmaticengineer.com/p/inside-ramps-ai-transformation",
@@ -1387,16 +1397,6 @@
       "date": "2026-11-09T13:31:34.000Z",
       "summary": "Welcome to Import AI, a newsletter about AI research. Import AI runs on arXiv, cappuccinos, and feedback from readers. If you’d like to support this, please subscribe. Subscribe now AI Science startup converts a quantum conjecture into a theorem:…An evocative taste of the singularity…In the same way a few years ago it went from remarkable […]",
       "importance": "important"
-    },
-    {
-      "id": "https://newsletter.pragmaticengineer.com/p/the-pragmatic-summit-2027",
-      "title": "The Pragmatic Summit 2027",
-      "link": "https://newsletter.pragmaticengineer.com/p/the-pragmatic-summit-2027",
-      "source": "Pragmatic Engineer",
-      "weight": 1,
-      "date": "2026-11-06T19:39:15.000Z",
-      "summary": "The Summit is back in San Francisco, for the second year, and registrations are open for February 10, 2027",
-      "importance": "medium"
     },
     {
       "id": "https://streaminglearningcenter.com/?p=22451",
