@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T06:09:15.524Z",
+  "generatedAt": "2027-01-01T19:39:45.454Z",
   "count": 290,
   "sources": [
     "Decrypt",
@@ -18,6 +18,36 @@
     "Chips and Cheese"
   ],
   "items": [
+    {
+      "id": "https://decrypt.co/?p=385838",
+      "title": "Satoshi-Era Wallets Keep Waking Up. Here's Who Moved Their Bitcoin in 2026",
+      "link": "https://decrypt.co/385838/satoshi-era-wallets-waking-up-who-moved-bitcoin-2026",
+      "source": "Decrypt",
+      "weight": 2,
+      "date": "2027-01-01T18:01:03.000Z",
+      "summary": "From a record-breaking batch of 2009 mining rewards to a miner who once called Craig Wright a fraud, Bitcoin's oldest coins moved at an unusual pace in 2026. Here's who moved, and why it may be happening now.",
+      "importance": "important"
+    },
+    {
+      "id": "https://decrypt.co/?p=385787",
+      "title": "Is Your Bitcoin Exposed to Quantum Computers? Here's How to Check",
+      "link": "https://decrypt.co/385787/is-your-bitcoin-exposed-quantum-computers-how-to-check",
+      "source": "Decrypt",
+      "weight": 2,
+      "date": "2027-01-01T16:01:04.000Z",
+      "summary": "Bitcoin's quantum scare cost holders dearly in December. Learn what's at risk, what isn't, and how to check your own wallet for free.",
+      "importance": "important"
+    },
+    {
+      "id": "https://decrypt.co/?p=385226",
+      "title": "Crypto Crystal Ball 2027: Can Crypto Make a Comeback?",
+      "link": "https://decrypt.co/385226/crypto-crystal-ball-2027-can-crypto-make-comeback",
+      "source": "Decrypt",
+      "weight": 2,
+      "date": "2027-01-01T14:01:03.000Z",
+      "summary": "After a brutal 2026, experts say a Bitcoin recovery is possible, but it hinges on the Fed, quantum fears, and how you define a comeback.",
+      "importance": "important"
+    },
     {
       "id": "https://simonwillison.net/2027/Jan/1/ben-collins/",
       "title": "Quoting Ben Collins",
@@ -419,16 +449,6 @@
       "importance": "important"
     },
     {
-      "id": "https://decrypt.co/?p=385030",
-      "title": "The Year in Prediction Markets 2026: Insider Trading Rumbles Regulators and Lawmakers",
-      "link": "https://decrypt.co/385030/the-year-in-prediction-markets-2026-insider-trading-rumbles-regulators-and-lawmakers",
-      "source": "Decrypt",
-      "weight": 2,
-      "date": "2026-12-27T15:01:03.000Z",
-      "summary": "Prediction markets hit record volumes in this year, but insider trading scandals piled on regulatory pressure.",
-      "importance": "important"
-    },
-    {
       "id": "https://simonwillison.net/2026/Dec/27/git-repos-static/",
       "title": "Publishing Git repos with a static site generator",
       "link": "https://simonwillison.net/2026/Dec/27/git-repos-static/",
@@ -457,26 +477,6 @@
       "date": "2026-12-27T10:05:56.000Z",
       "summary": "My comment on You Can&#x27;t Force People to Fix Things: An Interview with Colin Percival &mdash; Hacker News. Since I started leaning hard into coding agents, I have noticed that my tolerance for technical debt has gone WAY down. It used to be that taking on technical debt was a development time trade off: the whole point of accumulating it was for a short term advantage in exchange for paying it",
       "importance": "medium"
-    },
-    {
-      "id": "https://decrypt.co/?p=385553",
-      "title": "The Year in XRP 2026: Ripple Becomes a Bank as XRP Breaks Below $1",
-      "link": "https://decrypt.co/385553/year-xrp-2026-ripple-becomes-bank-xrp-breaks-below",
-      "source": "Decrypt",
-      "weight": 2,
-      "date": "2026-12-26T17:01:03.000Z",
-      "summary": "Ripple won a federal bank charter, a Moody's rating and Robinhood's business. XRP holders got a 79% drawdown.",
-      "importance": "important"
-    },
-    {
-      "id": "https://decrypt.co/?p=385526",
-      "title": "Every AI Tool You Need in 2027",
-      "link": "https://decrypt.co/385526/every-ai-tool-you-need-2027",
-      "source": "Decrypt",
-      "weight": 2,
-      "date": "2026-12-26T15:01:03.000Z",
-      "summary": "From autonomous agents that learn your habits to software that runs AI models without an internet connection, these five tools could change how you work, create, and learn in 2027.",
-      "importance": "important"
     },
     {
       "id": "https://simonwillison.net/2026/Dec/26/sholto-douglas/",
