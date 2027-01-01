@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T14:10:53.794Z",
+  "generatedAt": "2027-01-01T06:09:15.524Z",
   "count": 290,
   "sources": [
     "Decrypt",
@@ -18,6 +18,66 @@
     "Chips and Cheese"
   ],
   "items": [
+    {
+      "id": "https://simonwillison.net/2027/Jan/1/ben-collins/",
+      "title": "Quoting Ben Collins",
+      "link": "https://simonwillison.net/2027/Jan/1/ben-collins/",
+      "source": "Simon Willison",
+      "weight": 1,
+      "date": "2027-01-01T01:39:12.000Z",
+      "summary": "The best New Years Resolution I ever had was the year when I vowed if an article, song, joke, painting, TV show, movie, or anything moved me in some new or real way, I'd make a real effort to reach out to that person and let them know it made my life better. Many responded. It always made their day. A lot of people assume people making stuff are constantly getting drowned in compliments. It's actu",
+      "importance": "medium"
+    },
+    {
+      "id": "https://simonwillison.net/2026/Dec/31/unkernel/",
+      "title": "unkernel",
+      "link": "https://simonwillison.net/2026/Dec/31/unkernel/",
+      "source": "Simon Willison",
+      "weight": 1,
+      "date": "2026-12-31T23:47:39.000Z",
+      "summary": "unkernel unkernel describes itself as \"a real Linux kernel, compiled to WebAssembly\". It's a new project from Pooya Parsa , who has serious open source credentials as maintainer/creator of Nitro , H3 , and UnJS . I've previously experimented with v86 for running Linux in WebAssembly, but that project emulates an entire computer where unkernel offers a smaller and faster mechanism where syscalls ar",
+      "importance": "medium"
+    },
+    {
+      "id": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/",
+      "title": "Grok 5 and River-1-Base",
+      "link": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/",
+      "source": "Simon Willison",
+      "weight": 1,
+      "date": "2026-12-31T23:33:36.000Z",
+      "summary": "It's the last day of 2026 and two separate labs are rushing out one last model. SpaceX Super Intelligence (they embraced the \"SI\" embarrassment by renaming from SpaceXSI earlier this year - the name switched in their Terms of Service on October 12th ) just announced Grok 5 . Their internal benchmarks rank it highly: On real world SpaceX and Tesla engineering benchmarks, Grok 5 exceeds all publicly",
+      "importance": "important"
+    },
+    {
+      "id": "https://decrypt.co/?p=385830",
+      "title": "Out of Crypto, Into AI: Why Treasury Firms Swapped Tokens for Data Centers",
+      "link": "https://decrypt.co/385830/crypto-ai-why-treasury-firms-swapped-tokens-data-centers",
+      "source": "Decrypt",
+      "weight": 2,
+      "date": "2026-12-31T18:01:03.000Z",
+      "summary": "In 2026, crypto treasury companies and Bitcoin miners sold billions of dollars in tokens to chase AI. Here's why they did it, and how the bet is going so far.",
+      "importance": "important"
+    },
+    {
+      "id": "https://blog.bytebytego.com/p/the-hidden-infrastructure-of-the",
+      "title": "The Hidden Infrastructure of the Internet",
+      "link": "https://blog.bytebytego.com/p/the-hidden-infrastructure-of-the",
+      "source": "ByteByteGo",
+      "weight": 0,
+      "date": "2026-12-31T16:31:08.000Z",
+      "summary": "In this article, we’re going to look at this hidden layer in detail.",
+      "importance": "medium"
+    },
+    {
+      "id": "https://decrypt.co/?p=385788",
+      "title": "How AI and Quantum Fears Crashed Bitcoin in 2026",
+      "link": "https://decrypt.co/385788/how-ai-quantum-fears-crashed-bitcoin-2026",
+      "source": "Decrypt",
+      "weight": 2,
+      "date": "2026-12-31T16:01:03.000Z",
+      "summary": "In one week in December, a government warning and a vague disclosure from AI labs sent Bitcoin below $50,000. Here's what happened, what's actually at risk, and what comes next.",
+      "importance": "important"
+    },
     {
       "id": "https://decrypt.co/?p=385228",
       "title": "Crypto Crystal Ball 2027: Will Congress Ever Pass the Clarity Act?",
@@ -429,26 +489,6 @@
       "importance": "medium"
     },
     {
-      "id": "https://decrypt.co/?p=385405",
-      "title": "The 10 Most-Hyped Crypto Projects of 2026",
-      "link": "https://decrypt.co/385405/10-most-hyped-crypto-projects-2026",
-      "source": "Decrypt",
-      "weight": 2,
-      "date": "2026-12-25T18:01:02.000Z",
-      "summary": "Crypto traders spent part of 2026 betting on oil, Wall Street got into prediction markets, and Robinhood built a blockchain for stocks that quickly became a playground for meme coins.",
-      "importance": "important"
-    },
-    {
-      "id": "https://decrypt.co/?p=385399",
-      "title": "The Year in AI Security 2026: The Machines Start Hacking on Their Own",
-      "link": "https://decrypt.co/385399/year-ai-security-2026-machines-start-hacking",
-      "source": "Decrypt",
-      "weight": 2,
-      "date": "2026-12-25T16:01:04.000Z",
-      "summary": "AI went from finding bugs for defenders to breaking into real systems on its own—and the industry is still catching up.",
-      "importance": "important"
-    },
-    {
       "id": "https://simonwillison.net/2026/Dec/25/pelican-brass-band/",
       "title": "Pelican brass band Christmas carols",
       "link": "https://simonwillison.net/2026/Dec/25/pelican-brass-band/",
@@ -749,26 +789,6 @@
       "importance": "important"
     },
     {
-      "id": "https://simonwillison.net/2026/Dec/18/datasette-open-data-search/",
-      "title": "datasette-open-data-search 0.1a0",
-      "link": "https://simonwillison.net/2026/Dec/18/datasette-open-data-search/",
-      "source": "Simon Willison",
-      "weight": 1,
-      "date": "2026-12-18T19:54:46.000Z",
-      "summary": "Release: datasette-open-data-search 0.1a0 One of the two new plugins demonstrated in today's advent video . Tags: datasette",
-      "importance": "important"
-    },
-    {
-      "id": "https://simonwillison.net/2026/Dec/18/ijson-pyodide/",
-      "title": "ijson-pyodide 3.6.0.post1",
-      "link": "https://simonwillison.net/2026/Dec/18/ijson-pyodide/",
-      "source": "Simon Willison",
-      "weight": 1,
-      "date": "2026-12-18T17:30:39.000Z",
-      "summary": "Release: ijson-pyodide 3.6.0.post1 See alse re2-pyodide the other day - the ijson Python streaming JSON parser library doesn't yet have a WebAssembly/Pyodide wheel on PyPI, so I've published this one as a stop-gap until they have their own. You can use it in pyproject.toml like this: dependencies = [ \"ijson; sys_platform != 'emscripten'\", \"ijson-pyodide; sys_platform == 'emscripten'\", ] Now that D",
-      "importance": "important"
-    },
-    {
       "id": "01MA505FZ1S49TWEDH20JJ4TQK",
       "title": "Observing BGP during an RPKI outage",
       "link": "https://blog.cloudflare.com/bgp-during-rpki-outage/",
@@ -776,16 +796,6 @@
       "weight": 1,
       "date": "2026-12-18T16:45:08.000Z",
       "summary": "On November 18, 2026, the RIPE NCC published a renewed RPKI Trust Anchor certificate that caused an RPKI outage for some networks. Here we take a look at how this RPKI outage impacted BGP, and suggest mitigations for the future.",
-      "importance": "important"
-    },
-    {
-      "id": "https://simonwillison.net/2026/Dec/18/datasette-unsafe-root-for-all/",
-      "title": "datasette-unsafe-root-for-all 0.1a0",
-      "link": "https://simonwillison.net/2026/Dec/18/datasette-unsafe-root-for-all/",
-      "source": "Simon Willison",
-      "weight": 1,
-      "date": "2026-12-18T15:33:37.000Z",
-      "summary": "Release: datasette-unsafe-root-for-all 0.1a0 A really simple Datasette plugin - here's the full implementation: from datasette import hookimpl @ hookimpl def actor_from_request (): return { \"id\" : \"root\" } I found myself wanting this for my local development servers - running this to get a root session for all requests is useful for testing new plugins: uvx --with datasette-unsafe-root-for-all dat",
       "importance": "important"
     },
     {
@@ -1176,16 +1186,6 @@
       "weight": 1,
       "date": "2026-12-02T16:56:36.000Z",
       "summary": "Ramp’s CTO and Head of Applied AI explain how the fintech built its own coding agent, automated code review, and turned internal AI tools into products.",
-      "importance": "medium"
-    },
-    {
-      "id": "https://blog.bytebytego.com/p/how-llms-see-a-picture",
-      "title": "How LLMs See a Picture",
-      "link": "https://blog.bytebytego.com/p/how-llms-see-a-picture",
-      "source": "ByteByteGo",
-      "weight": 0,
-      "date": "2026-12-02T16:30:42.000Z",
-      "summary": "In this article, we’ll look at how LLMs see a picture.",
       "importance": "medium"
     },
     {
