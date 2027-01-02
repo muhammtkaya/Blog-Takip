@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T19:39:45.454Z",
+  "generatedAt": "2027-01-02T05:38:11.447Z",
   "count": 290,
   "sources": [
     "Decrypt",
@@ -18,6 +18,26 @@
     "Chips and Cheese"
   ],
   "items": [
+    {
+      "id": "https://chipsandcheese.com/p/qualcomms-sme-implementation",
+      "title": "Qualcomm’s SME Implementation",
+      "link": "https://chipsandcheese.com/p/qualcomms-sme-implementation",
+      "source": "Chips and Cheese",
+      "weight": 1,
+      "date": "2027-01-02T04:56:02.000Z",
+      "summary": "Accelerating matrix multiplication is a hot topic thanks to the machine learning boom.",
+      "importance": "medium"
+    },
+    {
+      "id": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+      "title": "2026 in LLMs: The year of tools in a loop",
+      "link": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+      "source": "Simon Willison",
+      "weight": 1,
+      "date": "2027-01-01T23:58:18.000Z",
+      "summary": "2026 was an extraordinary year for LLMs. The AI labs found a business model which scored Anthropic a trillion dollar IPO. Agents are a useful category of software now. The practice of software development has been transformed almost beyond recognition - saying that 95% of your code was written by AI is no longer surprising. Deep Blue came for mathematics, cryptography, and game development. We're ",
+      "importance": "medium"
+    },
     {
       "id": "https://decrypt.co/?p=385838",
       "title": "Satoshi-Era Wallets Keep Waking Up. Here's Who Moved Their Bitcoin in 2026",
@@ -777,16 +797,6 @@
       "date": "2026-12-18T21:31:00.000Z",
       "summary": "Search open data portals and import data into Datasette (Datasette Advent Day 18) Two new plugins for Datasette Advent today: datasette-import-from-url provides a UI for pasting in a URL to CSV, TSV, and JSON data to import into a table datasette-open-data-search searches Socrata government open data portals for URLs to data, then pre-populates the import-from-url form to kick off those imports. Y",
       "importance": "medium"
-    },
-    {
-      "id": "https://simonwillison.net/2026/Dec/18/datasette-import-from-url/",
-      "title": "datasette-import-from-url 0.1a1",
-      "link": "https://simonwillison.net/2026/Dec/18/datasette-import-from-url/",
-      "source": "Simon Willison",
-      "weight": 1,
-      "date": "2026-12-18T19:58:31.000Z",
-      "summary": "Release: datasette-import-from-url 0.1a1 The other of the two new plugins demonstrated in today's advent video . Tags: datasette",
-      "importance": "important"
     },
     {
       "id": "01MA505FZ1S49TWEDH20JJ4TQK",
@@ -1746,16 +1756,6 @@
       "weight": 1,
       "date": "2026-08-25T01:48:39.000Z",
       "summary": "Hello you fine Internet folks,",
-      "importance": "medium"
-    },
-    {
-      "id": "https://chipsandcheese.com/p/hot-chips-2026-intels-wildcat-lake",
-      "title": "Hot Chips 2026: Intel’s Wildcat Lake",
-      "link": "https://chipsandcheese.com/p/hot-chips-2026-intels-wildcat-lake",
-      "source": "Chips and Cheese",
-      "weight": 1,
-      "date": "2026-08-24T19:50:30.000Z",
-      "summary": "All about making things affordable",
       "importance": "medium"
     },
     {
