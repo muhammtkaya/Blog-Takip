@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02T05:38:11.447Z",
+  "generatedAt": "2027-01-02T13:21:19.720Z",
   "count": 290,
   "sources": [
     "Decrypt",
@@ -18,6 +18,16 @@
     "Chips and Cheese"
   ],
   "items": [
+    {
+      "id": "https://simonwillison.net/2027/Jan/2/trivial/",
+      "title": "No more trivial problems",
+      "link": "https://simonwillison.net/2027/Jan/2/trivial/",
+      "source": "Simon Willison",
+      "weight": 1,
+      "date": "2027-01-02T09:01:52.000Z",
+      "summary": "I used to joke that if a programmer said something was \"trivial\" it meant they knew how to build it, and \"non-trivial\" meant they did not know how to build it. Sadly that joke doesn't work so well any more, because imagination-class models make almost everything \"trivial\" by that definition. Tags: programming , coding-agents",
+      "importance": "medium"
+    },
     {
       "id": "https://chipsandcheese.com/p/qualcomms-sme-implementation",
       "title": "Qualcomm’s SME Implementation",
@@ -786,16 +796,6 @@
       "weight": 0,
       "date": "2026-12-19T16:31:17.000Z",
       "summary": "Every top AI lab now offers a family of models, and most of them go beyond text.",
-      "importance": "medium"
-    },
-    {
-      "id": "https://simonwillison.net/2026/Dec/18/search-open-data-portals/",
-      "title": "Search open data portals and import data into Datasette (Datasette Advent Day 18)",
-      "link": "https://simonwillison.net/2026/Dec/18/search-open-data-portals/",
-      "source": "Simon Willison",
-      "weight": 1,
-      "date": "2026-12-18T21:31:00.000Z",
-      "summary": "Search open data portals and import data into Datasette (Datasette Advent Day 18) Two new plugins for Datasette Advent today: datasette-import-from-url provides a UI for pasting in a URL to CSV, TSV, and JSON data to import into a table datasette-open-data-search searches Socrata government open data portals for URLs to data, then pre-populates the import-from-url form to kick off those imports. Y",
       "importance": "medium"
     },
     {
